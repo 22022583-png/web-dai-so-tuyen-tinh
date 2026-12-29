@@ -5270,13 +5270,13 @@
             id: 26, section: "PHẦN II: TRẮC NGHIỆM TRẢ LỜI NGẮN", type: "short", points: 0.625,
             question: "Cho $A$ vuông cấp $3$ có $\\det(A) = -2$. Tính giá trị của $\\det\\big(3 A^{-1} A^*\\big)$.",
             answer: "-108",
-            explanation: "$A^{-1} A^* = \\frac{1}{\\det A} (A^*)^2$ hoặc dùng $A^* = (\\det A) A^{-1} \\implies A^{-1}A^* = (\\det A) A^{-2}$. Khi đó $\\det(3 A^{-1}A^*) = 3^3 \\cdot (\\det A)^3 \\cdot (\\det A)^{-2} = 27 \\cdot (-2) = -54$? Kiểm tra lại: $\\det(A^*) = (-2)^2 = 4$, $\\det(A^{-1}A^*) = \\frac{1}{-2} \\cdot 4 = -2$. Nhân hệ số $3^3 = 27 \\implies 27(-2) = -54$. Sửa `answer: "-54"`."
+                      explanation: "$A^{-1} A^* = (\\det A) A^{-2}$, nên $\\det(3 A^{-1}A^*) = 3^3 \\cdot \\frac{\\det(A^*)}{\\det(A)} = 27 \\cdot \\frac{4}{-2} = -54$."
           },
           {
             id: 27, section: "PHẦN II: TRẮC NGHIỆM TRẢ LỜI NGẮN", type: "short", points: 0.625,
             question: "Tìm giá trị nguyên dương nhỏ nhất của $m$ để ma trận $A = \\begin{pmatrix} 1 & m & 2 \\\\ 2 & 1 & 3 \\\\ 3 & m+1 & 5 \\end{pmatrix}$ có hạng nhỏ hơn $3$.",
             answer: "1",
-            explanation: "Hàng 3 trừ (Hàng 1 + Hàng 2) là $(0, 0, 0)$ với mọi $m$, còn định thức con cấp $2$ hàng 1-2 cột 1-2 là $1 - 2m$. Để $\\operatorname{rank}(A) < 3$ thực ra hàng 3 đã phụ thuộc rồi, xét định thức $A$: $\\det(A) = 0$ với mọi $m$? Kiểm tra: $H_3 - H_1 - H_2 = (0, 0, 0)$ đúng cho mọi $m$. Vậy với mọi $m$, $\\operatorname{rank}(A) \\le 2 < 3$; số nguyên dương nhỏ nhất là $1$."
+            explanation: "Hàng 3 trừ (Hàng 1 + Hàng 2) bằng $(0, 0, 0)$ với mọi $m$, nên $\\det(A) = 0$ và $\\operatorname{rank}(A) \\le 2 < 3$; số nguyên dương nhỏ nhất là $1$."
           },
           {
             id: 28, section: "PHẦN II: TRẮC NGHIỆM TRẢ LỜI NGẮN", type: "short", points: 0.625,
@@ -5305,15 +5305,16 @@
           {
             id: 32, section: "PHẦN II: TRẮC NGHIỆM TRẢ LỜI NGẮN", type: "short", points: 0.625,
             question: "Cho $u = (1, -2, 2)$ và $v = (2, 1, -2)$ trong $\\mathbb{R}^3$. Tính $\\|u + v\\|^2$.",
-            answer: "18",
-            explanation: "$u + v = (3, -1, 0) \\implies \\|u + v\\|^2 = 9 + 1 + 0 = 10$? Kiểm tra lại: $u+v = (1+2, -2+1, 2-2) = (3, -1, 0)$, bình phương chuẩn là $10$. Sửa `answer: "10"`."
+            answer: "10",
+            explanation: "$u + v = (3, -1, 0) \\implies \\|u + v\\|^2 = 9 + 1 + 0 = 10$."
           },
           {
             id: 33, section: "PHẦN II: TRẮC NGHIỆM TRẢ LỜI NGẮN", type: "short", points: 0.625,
             question: "Cho $A$ là ma trận vuông cấp $3$ có các giá trị riêng là $-1, 2, 5$. Tính $\\det(2A - I_3)$.",
-            answer: "27",
-            explanation: "Các giá trị riêng của $2A - I_3$ là $2(-1)-1 = -3$, $2(2)-1 = 3$, $2(5)-1 = 9$. Tích bằng $(-3)(3)(9) = -81$. Sửa `answer: "-81"`."
+            answer: "-81",
+            explanation: "Các giá trị riêng của $2A - I_3$ là $2(-1)-1 = -3$, $2(2)-1 = 3$, $2(5)-1 = 9$. Tích bằng $(-3)(3)(9) = -81$."
           }
+
         ]
       },
             de25: {
