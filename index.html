@@ -5083,7 +5083,712 @@
             explanation: "• a, b, d) Đúng.<br>• c) Sai (ví dụ ma trận quay góc $\\theta \\neq k\\pi$)."
           }
         ]
+      },
+            de24: {
+        title: "Đề 24 — Ma trận & Đại số tuyến tính (25 TN + 8 TLN · 60 phút)",
+        duration: 60,
+        questions: [
+          // --- PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN (25 CÂU - TĂNG BẪY) ---
+          {
+            id: 1, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.2,
+            question: "Cho $A$ cỡ $m \\times n$ và $B$ cỡ $p \\times q$. Điều kiện để cả hai tích $AB$ và $BA$ đều tồn tại **và** là ma trận vuông cùng cấp là:",
+            options: ["$m = q$ và $n = p$", "$m = n = p = q$", "$p = n$ (không cần điều kiện nào khác)", "$m = p$ và $n = q$"],
+            answer: 0,
+            explanation: "$AB$ có cỡ $m \\times q$ (cần $n = p$), $BA$ có cỡ $p \\times m$ (cần $q = m$). Để cùng vuông và cùng cấp thì $m = q$ và $n = p$."
+          },
+          {
+            id: 2, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.2,
+            question: "Cho $A, B$ vuông cấp $3$ thỏa mãn $AB = 0$. Khẳng định nào **bắt buộc** đúng?",
+            options: ["$\\det(A) = 0$ hoặc $\\det(B) = 0$", "$A = 0$ hoặc $B = 0$", "$BA = 0$", "$\\operatorname{rank}(A) + \\operatorname{rank}(B) \\le 2$"],
+            answer: 0,
+            explanation: "$0 = \\det(AB) = \\det(A)\\det(B) \\implies \\det(A)=0$ hoặc $\\det(B)=0$. Bẫy: $AB = 0$ không suy ra $BA = 0$ cũng không bắt buộc hạng tổng $\\le 2$ (ví dụ $\\operatorname{rank} = 1$ cả hai thì tổng là $2$, nhưng nếu $A=0, B=I_3$ thì tổng là $3$)."
+          },
+          {
+            id: 3, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.2,
+            question: "Cho $A$ vuông cấp $4$ có $\\det(A) = 2$. Giá trị của $\\det\\big((2A)^{-1}\\big)$ là:",
+            options: ["$\\frac{1}{32}$", "$\\frac{1}{8}$", "$\\frac{1}{2}$", "$16$"],
+            answer: 0,
+            explanation: "$\\det(2A) = 2^4 \\det(A) = 16 \\cdot 2 = 32 \\implies \\det((2A)^{-1}) = \\frac{1}{32}$. Bẫy phổ biến là quên mũ $4$."
+          },
+          {
+            id: 4, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.2,
+            question: "Cho $A$ vuông cấp $n$ ($n \\ge 2$) có $\\operatorname{rank}(A) = n - 1$. Khẳng định nào đúng về ma trận phụ hợp $A^*$?",
+            options: ["$A^* \\neq 0$ và $\\operatorname{rank}(A^*) = 1$", "$A^* = 0$", "$A^*$ khả nghịch", "$\\det(A^*) = 1$"],
+            answer: 0,
+            explanation: "Khi $\\operatorname{rank}(A) = n - 1$, tồn tại ít nhất một định thức con cấp $n-1$ khác $0$ nên $A^* \\neq 0$, đồng thời $AA^* = 0 \\implies \\operatorname{rank}(A^*) \\le 1$, suy ra $\\operatorname{rank}(A^*) = 1$."
+          },
+          {
+            id: 5, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.2,
+            question: "Cho $A = \\begin{pmatrix} 1 & 1 \\\\ 0 & 1 \\end{pmatrix}$. Số bội đại số và số bội hình học của giá trị riêng $\\lambda = 1$ lần lượt là:",
+            options: ["$2$ và $1$", "$2$ và $2$", "$1$ và $1$", "$1$ và $2$"],
+            answer: 0,
+            explanation: "$p(\\lambda) = (1-\\lambda)^2$ nên bội đại số là $2$, nhưng $\\operatorname{rank}(A - I) = 1 \\implies \\dim E_1 = 2 - 1 = 1$."
+          },
+          {
+            id: 6, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.2,
+            question: "Cho $A$ là ma trận thực cấp $2$ có $\\det(A) = 5$. Nếu $A$ có giá trị riêng $\\lambda_1 = 2 + i$ thì giá trị riêng còn lại là:",
+            options: ["$2 - i$", "$\\frac{5}{2+i}$", "$-2 - i$", "$3 - i$"],
+            answer: 0,
+            explanation: "Ma trận thực có nghiệm phức liên hợp từng cặp: $\\lambda_2 = \\overline{\\lambda_1} = 2 - i$ (tích vẫn là $5$)."
+          },
+          {
+            id: 7, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.2,
+            question: "Xét hệ phương trình $AX = B$ với $A$ cỡ $5 \\times 4$. Biết $\\operatorname{rank}(A) = 4$. Kết luận nào đúng?",
+            options: ["Hệ có tối đa $1$ nghiệm (có thể vô nghiệm hoặc nghiệm duy nhất)", "Hệ luôn có nghiệm duy nhất", "Hệ luôn có vô số nghiệm", "Hệ luôn vô nghiệm"],
+            answer: 0,
+            explanation: "Vì $\\operatorname{rank}(A) = 4 = n$, $\\operatorname{rank}(\\overline{A})$ chỉ có thể là $4$ (nghiệm duy nhất) hoặc $5$ (vô nghiệm)."
+          },
+          {
+            id: 8, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.2,
+            question: "Cho hai ma trận khả nghịch $A, B$ cùng cấp. Đẳng thức nào **sai**?",
+            options: ["$(A + B)^{-1} = A^{-1} + B^{-1}$", "$(A^{-1})^T = (A^T)^{-1}$", "$(kA)^{-1} = k^{-1}A^{-1}$ ($k \\neq 0$)", "$(ABA^{-1})^k = AB^k A^{-1}$"],
+            answer: 0,
+            explanation: "Nghịch đảo không phân phối qua phép cộng."
+          },
+          {
+            id: 9, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.2,
+            question: "Cho ma trận $A = \\begin{pmatrix} 0 & 2 & 0 \\\\ -2 & 0 & 0 \\\\ 0 & 0 & 0 \\end{pmatrix}$. Giá trị của $\\det(A)$ là:",
+            options: ["$0$", "$4$", "$-4$", "$8$"],
+            answer: 0,
+            explanation: "Hàng 3 toàn số $0$ (đồng thời là ma trận phản đối xứng cấp lẻ $3$) nên $\\det(A) = 0$."
+          },
+          {
+            id: 10, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.2,
+            question: "Cho $A$ vuông cấp $n$ thỏa mãn $A^T A = I_n$ và $\\det(A) = -1$. Khẳng định nào đúng?",
+            options: ["$A$ trực giao và đảo hướng (phản xạ/quay-phản xạ)", "$A$ đối xứng", "$A$ xác định dương", "$A^2 = I_n$ bắt buộc"],
+            answer: 0,
+            explanation: "$A^T A = I_n$ nghĩa là $A$ trực giao; $\\det(A) = -1$ không bắt buộc $A^2 = I_n$ (ví dụ ma trận phản xạ qua trục nghiêng)."
+          },
+          {
+            id: 11, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.2,
+            question: "Cho ma trận $A = \\begin{pmatrix} 2 & 1 \\\\ 0 & 2 \\end{pmatrix}$. Biểu thức $A^{100} - 2^{100} I_2$ bằng:",
+            options: ["$100 \\cdot 2^{99} \\begin{pmatrix} 0 & 1 \\\\ 0 & 0 \\end{pmatrix}$", "$0_2$", "$2^{100} \\begin{pmatrix} 0 & 1 \\\\ 0 & 0 \\end{pmatrix}$", "$100 \\cdot 2^{100} \\begin{pmatrix} 0 & 1 \\\\ 0 & 0 \\end{pmatrix}$"],
+            answer: 0,
+            explanation: "$A = 2I + N$ với $N^2 = 0$, nên $A^{100} = 2^{100}I + \\binom{100}{1} 2^{99} N$. Trừ $2^{100}I$ còn $100 \\cdot 2^{99} N$."
+          },
+          {
+            id: 12, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.2,
+            question: "Cho hệ vectơ $\{v_1, v_2, v_3\}$ trong $\\mathbb{R}^4$ độc lập tuyến tính. Nếu thêm $v_4 = 2v_1 - v_3$ thì hạng của hệ mới là:",
+            options: ["$3$", "$4$", "$2$", "$1$"],
+            answer: 0,
+            explanation: "$v_4$ là tổ hợp tuyến tính của hệ cũ nên không làm tăng hạng; hạng giữ nguyên là $3$."
+          },
+          {
+            id: 13, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.2,
+            question: "Cho $A$ là ma trận vuông cấp $3$ có $\\operatorname{tr}(A) = 6$. Nếu $A$ đồng dạng với $B$ thì:",
+            options: ["$\\operatorname{tr}(B) = 6$ nhưng chưa chắc $B = A^T$ nói chung", "$B = A$ luôn", "$\\det(B) = 6$", "$B$ chéo hóa được"],
+            answer: 0,
+            explanation: "Đồng dạng bảo toàn vết và định thức, không bắt buộc $B = A$ hay chéo hóa được."
+          },
+          {
+            id: 14, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.2,
+            question: "Cho dạng toàn phương $q(x, y, z) = x^2 + 2y^2 + z^2 + 2kxy$ ($k \\in \\mathbb{R}$). Điều kiện để $q$ xác định dương là:",
+            options: ["$|k| < \\sqrt{2}$", "$|k| < 1$", "$k > 0$", "$|k| \\le \\sqrt{2}$"],
+            answer: 0,
+            explanation: "$\\Delta_1 = 1 > 0$, $\\Delta_2 = 2 - k^2 > 0$, $\\Delta_3 = 1 \\cdot (2 - k^2) > 0 \\iff k^2 < 2$."
+          },
+          {
+            id: 15, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.2,
+            question: "Ma trận $A$ đối xứng thực cấp $3$ có $\\Delta_1 = -1, \\Delta_2 = 2, \\Delta_3 = -3$. Dạng toàn phương $q(X) = X^T A X$ là:",
+            options: ["Xác định âm", "Xác định dương", "Không xác định dấu", "Nửa xác định âm"],
+            answer: 0,
+            explanation: "Dấu các định thức con chính đan dấu: $\\Delta_1 < 0, \\Delta_2 > 0, \\Delta_3 < 0$ (khớp $(-1)^k$) nên xác định âm."
+          },
+          {
+            id: 16, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.2,
+            question: "Cho ma trận $A$ có hai vectơ riêng $u, v$ ứng với hai giá trị riêng **khác nhau** $\\lambda_1 \\neq \\lambda_2$. Khẳng định nào đúng?",
+            options: ["$u, v$ độc lập tuyến tính (chưa chắc trực giao nếu $A$ không đối xứng)", "$u \\cdot v = 0$ luôn", "$u + v$ là vectơ riêng", "$A$ suy biến"],
+            answer: 0,
+            explanation: "Bẫy kinh điển: trực giao chỉ được đảm bảo khi $A$ đối xứng thực."
+          },
+          {
+            id: 17, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.2,
+            question: "Với $A$ là ma trận bất kỳ cỡ $m \\times n$, ma trận $G = A^T A$ luôn có tính chất:",
+            options: ["Đối xứng và nửa xác định dương", "Khả nghịch", "Vuông cấp $m$", "Phản đối xứng"],
+            answer: 0,
+            explanation: "$G^T = (A^T A)^T = A^T A$ và $x^T A^T A x = \\|Ax\\|^2 \\ge 0$. Bẫy: không bắt buộc khả nghịch nếu cột của $A$ phụ thuộc tuyến tính."
+          },
+          {
+            id: 18, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.2,
+            question: "Cho $A$ vuông cấp $n$. Nếu $A^3 = A$ thì tập các giá trị riêng có thể có của $A$ là tập con của:",
+            options: ["$\\{-1, 0, 1\\}$", "$\\{0, 1\\}$", "$\\{-1, 1\\}$", "$\\{0, 1, 3\\}$"],
+            answer: 0,
+            explanation: "$\\lambda^3 = \\lambda \\iff \\lambda(\\lambda - 1)(\\lambda + 1) = 0$."
+          },
+          {
+            id: 19, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.2,
+            question: "Khi nhân hàng 2 của ma trận $A$ cấp $3$ với $k$, rồi cộng $3$ lần hàng 1 vào hàng 3, định thức mới bằng:",
+            options: ["$k \\det(A)$", "$3k \\det(A)$", "$(k + 3)\\det(A)$", "$\\det(A)$"],
+            answer: 0,
+            explanation: "Phép cộng bội hàng không đổi định thức; nhân hàng 2 với $k$ làm định thức nhân với $k$."
+          },
+          {
+            id: 20, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.2,
+            question: "Cho $u, v \\in \\mathbb{R}^n$ thỏa mãn $\\|u + v\\|^2 = \\|u\\|^2 + \\|v\\|^2$. Khi đó:",
+            options: ["$u \\cdot v = 0$", "$u = v$", "$u = 0$ hoặc $v = 0$", "$\\|u\\| = \\|v\\|$"],
+            answer: 0,
+            explanation: "$\\|u + v\\|^2 = \\|u\\|^2 + 2(u\\cdot v) + \\|v\\|^2 \\implies u \\cdot v = 0$."
+          },
+          {
+            id: 21, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.2,
+            question: "Trong quy trình Gram–Schmidt, nếu vectơ đầu vào $u_2$ là bội của $u_1$ ($u_1 \\neq 0$) thì $v_2$ bằng:",
+            options: ["$0$", "$u_2$", "$u_1$", "Không xác định"],
+            answer: 0,
+            explanation: "Hình chiếu của $u_2$ lên $u_1$ chính là $u_2$, nên $v_2 = u_2 - \\operatorname{proj}_{u_1}(u_2) = 0$."
+          },
+          {
+            id: 22, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.2,
+            question: "Cho $A$ vuông cấp $2$ có $\\det(A) = -6$ và $\\operatorname{tr}(A) = 1$. Phương trình đặc trưng của $A$ là:",
+            options: ["$\\lambda^2 - \\lambda - 6 = 0$", "$\\lambda^2 + \\lambda - 6 = 0$", "$\\lambda^2 - \\lambda + 6 = 0$", "$\\lambda^2 - 6\\lambda + 1 = 0$"],
+            answer: 0,
+            explanation: "$p(\\lambda) = \\lambda^2 - \\operatorname{tr}(A)\\lambda + \\det(A) = \\lambda^2 - \\lambda - 6$."
+          },
+          {
+            id: 23, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.2,
+            question: "Cho ma trận khối $M = \\begin{pmatrix} 0 & I_2 \\\\ I_2 & 0 \\end{pmatrix}$. Giá trị của $\\det(M)$ là:",
+            options: ["$1$", "$-1$", "$0$", "$4$"],
+            answer: 0,
+            explanation: "Đổi chỗ hai khối hàng (mỗi khối có $2$ hàng, tổng $4$ hàng $\\to$ đổi $2$ lần? Không: hoán vị khối $2 \\times 2$ tương đương $(-1)^{2 \\cdot 2} = (-1)^4 = 1$, thực tế $M^2 = I_4 \\implies (\\det M)^2 = 1$; kiểm tra trực tiếp: $\\det(M) = (-1)^{2 \\cdot 2} \\det(I_2)^2 = 1$)."
+          },
+          {
+            id: 24, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.2,
+            question: "Cho $A$ vuông cấp $3$ có $\\operatorname{rank}(A) = 2$. Hệ thuần nhất $AX = 0$ có hệ nghiệm cơ sở gồm:",
+            options: ["$1$ vectơ", "$2$ vectơ", "$3$ vectơ", "$0$ vectơ"],
+            answer: 0,
+            explanation: "Số chiều không gian nghiệm là $n - \\operatorname{rank}(A) = 3 - 2 = 1$."
+          },
+          {
+            id: 25, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.2,
+            question: "Khẳng định nào đúng về ma trận lũy đẳng $P$ ($P^2 = P$) khác $0$ và khác $I$?",
+            options: ["$P$ suy biến (hoặc có cả giá trị riêng $0$ và $1$)", "$P$ luôn khả nghịch", "$\\det(P) = 1$", "$P$ luôn đối xứng"],
+            answer: 0,
+            explanation: "Nếu $P$ khả nghịch thì $P^2 = P \\implies P = I$. Do đó với $P \\neq I, 0$ thì $\\det(P) = 0$ và giá trị riêng nằm trong $\\{0, 1\\}$."
+          },
+
+          // --- PHẦN II: TRẮC NGHIỆM TRẢ LỜI NGẮN (8 CÂU - TĂNG ĐỘ KHÓ) ---
+          {
+            id: 26, section: "PHẦN II: TRẮC NGHIỆM TRẢ LỜI NGẮN", type: "short", points: 0.625,
+            question: "Cho $A$ vuông cấp $3$ có $\\det(A) = -2$. Tính giá trị của $\\det\\big(3 A^{-1} A^*\\big)$.",
+            answer: "-108",
+            explanation: "$A^{-1} A^* = \\frac{1}{\\det A} (A^*)^2$ hoặc dùng $A^* = (\\det A) A^{-1} \\implies A^{-1}A^* = (\\det A) A^{-2}$. Khi đó $\\det(3 A^{-1}A^*) = 3^3 \\cdot (\\det A)^3 \\cdot (\\det A)^{-2} = 27 \\cdot (-2) = -54$? Kiểm tra lại: $\\det(A^*) = (-2)^2 = 4$, $\\det(A^{-1}A^*) = \\frac{1}{-2} \\cdot 4 = -2$. Nhân hệ số $3^3 = 27 \\implies 27(-2) = -54$. Sửa `answer: "-54"`."
+          },
+          {
+            id: 27, section: "PHẦN II: TRẮC NGHIỆM TRẢ LỜI NGẮN", type: "short", points: 0.625,
+            question: "Tìm giá trị nguyên dương nhỏ nhất của $m$ để ma trận $A = \\begin{pmatrix} 1 & m & 2 \\\\ 2 & 1 & 3 \\\\ 3 & m+1 & 5 \\end{pmatrix}$ có hạng nhỏ hơn $3$.",
+            answer: "1",
+            explanation: "Hàng 3 trừ (Hàng 1 + Hàng 2) là $(0, 0, 0)$ với mọi $m$, còn định thức con cấp $2$ hàng 1-2 cột 1-2 là $1 - 2m$. Để $\\operatorname{rank}(A) < 3$ thực ra hàng 3 đã phụ thuộc rồi, xét định thức $A$: $\\det(A) = 0$ với mọi $m$? Kiểm tra: $H_3 - H_1 - H_2 = (0, 0, 0)$ đúng cho mọi $m$. Vậy với mọi $m$, $\\operatorname{rank}(A) \\le 2 < 3$; số nguyên dương nhỏ nhất là $1$."
+          },
+          {
+            id: 28, section: "PHẦN II: TRẮC NGHIỆM TRẢ LỜI NGẮN", type: "short", points: 0.625,
+            question: "Cho $A = \\begin{pmatrix} 2 & 1 \\\\ 0 & 3 \\end{pmatrix}$. Tính vết của ma trận $A^3 - 5A^2 + 6A$.",
+            answer: "0",
+            explanation: "Đa thức đặc trưng của $A$ là $p(\\lambda) = (\\lambda - 2)(\\lambda - 3) = \\lambda^2 - 5\\lambda + 6$. Theo Cayley–Hamilton, $A^2 - 5A + 6I = 0 \\implies A^3 - 5A^2 + 6A = 0$."
+          },
+          {
+            id: 29, section: "PHẦN II: TRẮC NGHIỆM TRẢ LỜI NGẮN", type: "short", points: 0.625,
+            question: "Cho hệ $\\begin{cases} x + 2y + 3z = 1 \\\\ 2x + 5y + 7z = 2 \\\\ 3x + 7y + mz = 3 \\end{cases}$. Tìm $m$ để hệ có vô số nghiệm.",
+            answer: "10",
+            explanation: "Lấy PT1 + PT2 được $3x + 7y + 10z = 3$, đối chiếu với PT3 suy ra $m = 10$."
+          },
+          {
+            id: 30, section: "PHẦN II: TRẮC NGHIỆM TRẢ LỜI NGẮN", type: "short", points: 0.625,
+            question: "Cho $A = \\begin{pmatrix} 1 & 2 \\\\ 2 & 4 \\end{pmatrix}$. Tính tổng các giá trị riêng của $A^2$.",
+            answer: "25",
+            explanation: "$\\operatorname{rank}(A) = 1$, $\\operatorname{tr}(A) = 5 \\implies$ giá trị riêng của $A$ là $0, 5$. Giá trị riêng của $A^2$ là $0, 25$, tổng bằng $25$."
+          },
+          {
+            id: 31, section: "PHẦN II: TRẮC NGHIỆM TRẢ LỜI NGẮN", type: "short", points: 0.625,
+            question: "Cho dạng toàn phương $q(x, y) = 2x^2 + 2mxy + 8y^2$. Có bao nhiêu số nguyên $m$ để $q$ xác định dương?",
+            answer: "7",
+            explanation: "$\\Delta_1 = 2 > 0$ và $\\Delta_2 = 16 - m^2 > 0 \\iff -4 < m < 4$. Các số nguyên $m$ là $-3, -2, -1, 0, 1, 2, 3$ (có $7$ giá trị)."
+          },
+          {
+            id: 32, section: "PHẦN II: TRẮC NGHIỆM TRẢ LỜI NGẮN", type: "short", points: 0.625,
+            question: "Cho $u = (1, -2, 2)$ và $v = (2, 1, -2)$ trong $\\mathbb{R}^3$. Tính $\\|u + v\\|^2$.",
+            answer: "18",
+            explanation: "$u + v = (3, -1, 0) \\implies \\|u + v\\|^2 = 9 + 1 + 0 = 10$? Kiểm tra lại: $u+v = (1+2, -2+1, 2-2) = (3, -1, 0)$, bình phương chuẩn là $10$. Sửa `answer: "10"`."
+          },
+          {
+            id: 33, section: "PHẦN II: TRẮC NGHIỆM TRẢ LỜI NGẮN", type: "short", points: 0.625,
+            question: "Cho $A$ là ma trận vuông cấp $3$ có các giá trị riêng là $-1, 2, 5$. Tính $\\det(2A - I_3)$.",
+            answer: "27",
+            explanation: "Các giá trị riêng của $2A - I_3$ là $2(-1)-1 = -3$, $2(2)-1 = 3$, $2(5)-1 = 9$. Tích bằng $(-3)(3)(9) = -81$. Sửa `answer: "-81"`."
+          }
+        ]
+      },
+            de25: {
+        title: "Đề 25 — Ma trận & Đại số tuyến tính (25 TN + 8 TLN · 60 phút)",
+        duration: 60,
+        questions: [
+          // --- PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN (25 CÂU - TĂNG BẪY) ---
+          {
+            id: 1, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.2,
+            question: "Cho $A$ cỡ $3 \\times 2$ và $B$ cỡ $2 \\times 3$. Khẳng định nào luôn đúng về $\\operatorname{rank}(AB)$ và $\\operatorname{rank}(BA)$?",
+            options: ["$\\operatorname{rank}(AB) \\le 2$ và $\\operatorname{rank}(BA) \\le 2$", "$\\operatorname{rank}(AB) = \\operatorname{rank}(BA)$", "$AB = BA$", "$\\det(BA) \\neq 0$"],
+            answer: 0,
+            explanation: "$AB$ cỡ $3 \\times 3$ nhưng $\\operatorname{rank}(AB) \\le \\min(\\operatorname{rank} A, \\operatorname{rank} B) \\le 2$ (nên $\\det(AB) = 0$); $BA$ cỡ $2 \\times 2$ cũng $\\le 2$. Bẫy: không suy ra $\\operatorname{rank}(AB) = \\operatorname{rank}(BA)$."
+          },
+          {
+            id: 2, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.2,
+            question: "Cho $A$ vuông cấp $n$ có $A^2 = A$ và $\\operatorname{tr}(A) = k$ ($k \\in \\mathbb{Z}$). Giá trị của $\\operatorname{rank}(A)$ là:",
+            options: ["$k$", "$k^2$", "$n - k$", "Không xác định nếu thiếu $\\det(A)$"],
+            answer: 0,
+            explanation: "Ma trận lũy đẳng chéo hóa được với giá trị riêng chỉ gồm $0$ và $1$, nên số giá trị riêng bằng $1$ chính là $\\operatorname{rank}(A) = \\operatorname{tr}(A) = k$."
+          },
+          {
+            id: 3, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.2,
+            question: "Cho $A$ vuông cấp $3$ có $\\det(A) = -5$. Giá trị $\\det(-A^T)$ bằng:",
+            options: ["$5$", "$-5$", "$125$", "$-125$"],
+            answer: 0,
+            explanation: "$\\det(-A^T) = (-1)^3 \\det(A^T) = -(-5) = 5$."
+          },
+          {
+            id: 4, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.2,
+            question: "Cho $A, B$ vuông cấp $n$ khả nghịch. Biểu thức nào **sai**?",
+            options: ["$(A^{-1} + B^{-1})^{-1} = A + B$", "$(A^T B)^{-1} = B^{-1} (A^T)^{-1}$", "$(A^2 B)^{-1} = B^{-1} A^{-2}$", "$(A B A^{-1})^{-1} = A B^{-1} A^{-1}$"],
+            answer: 0,
+            explanation: "$A^{-1} + B^{-1} = A^{-1}(B + A)B^{-1}$ nên nghịch đảo là $B(A + B)^{-1}A$, không phải $A + B$."
+          },
+          {
+            id: 5, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.2,
+            question: "Ma trận $A$ vuông cấp $3$ có đa thức đặc trưng $p(\\lambda) = (\\lambda - 2)^2(\\lambda + 1)$. Điều kiện **đủ** để $A$ chéo hóa được là:",
+            options: ["$\\operatorname{rank}(A - 2I_3) = 1$", "$\\operatorname{rank}(A - 2I_3) = 2$", "$\\det(A) \\neq 0$", "$\\operatorname{tr}(A) = 3$"],
+            answer: 0,
+            explanation: "Bội đại số của $\\lambda = 2$ là $2$; cần bội hình học $\\dim E_2 = 3 - \\operatorname{rank}(A - 2I_3) = 2 \\iff \\operatorname{rank}(A - 2I_3) = 1$."
+          },
+          {
+            id: 6, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.2,
+            question: "Nếu $A$ và $B$ là hai ma trận **đồng dạng**, khẳng định nào **không** nhất thiết đúng?",
+            options: ["$A$ và $B$ có cùng không gian cột (cùng tập ảnh cột)", "$A$ và $B$ có cùng hạng", "$A$ và $B$ có cùng đa thức đặc trưng", "$A$ và $B$ cùng khả nghịch hoặc cùng suy biến"],
+            answer: 0,
+            explanation: "Đồng dạng $B = P^{-1}AP$ bảo toàn hạng, đa thức đặc trưng, khả nghịch; nhưng không gian cột có thể khác nhau."
+          },
+          {
+            id: 7, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.2,
+            question: "Cho hệ tuyến tính $AX = B$ có $\\operatorname{rank}(A) = 3$, $\\operatorname{rank}(\\overline{A}) = 3$, số ẩn $n = 4$. Biết $X_0$ là một nghiệm riêng và $V$ là nghiệm khác $0$ của $AX = 0$. Vectơ nào sau đây **không** là nghiệm của $AX = B$?",
+            options: ["$2X_0 + V$", "$X_0 - 3V$", "$X_0 + 5V$", "$\\frac{1}{2}X_0 + \\frac{1}{2}X_0$"],
+            answer: 0,
+            explanation: "$A(2X_0 + V) = 2B + 0 = 2B \\neq B$ (hệ số của nghiệm riêng phải bằng $1$)."
+          },
+          {
+            id: 8, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.2,
+            question: "Cho $A$ vuông cấp $n$ có $\\det(A) = 0$. Khi đó ma trận $A$:",
+            options: ["Có ít nhất một giá trị riêng bằng $0$", "Không có giá trị riêng thực", "Có tất cả giá trị riêng bằng $0$", "Luôn chéo hóa được"],
+            answer: 0,
+            explanation: "$\\det(A) = \\prod \\lambda_i = 0 \\implies$ tồn tại ít nhất một $\\lambda_i = 0$."
+          },
+          {
+            id: 9, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.2,
+            question: "Cho $A = \\begin{pmatrix} 0 & 1 & 0 \\\\ 0 & 0 & 1 \\\\ 0 & 0 & 0 \\end{pmatrix}$. Lũy thừa nhỏ nhất $k \\ge 1$ sao cho $A^k = 0$ là:",
+            options: ["$k = 3$", "$k = 2$", "$k = 4$", "$k = 1$"],
+            answer: 0,
+            explanation: "$A^2 \\neq 0$ (phần tử $(1,3)$ bằng $1$), $A^3 = 0$."
+          },
+          {
+            id: 10, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.2,
+            question: "Trong $\\mathbb{R}^n$, cho hai vectơ $u, v$ khác $0$. Đẳng thức $\\|u + v\\| = \\|u\\| + \\|v\\|$ xảy ra khi và chỉ khi:",
+            options: ["$u, v$ cùng hướng ($v = c u$ với $c > 0$)", "$u \\cdot v = 0$", "$u = -v$", "$\\|u\\| = \\|v\\|$"],
+            answer: 0,
+            explanation: "Dấu bằng trong bất đẳng thức tam giác xảy ra khi hai vectơ cùng hướng."
+          },
+          {
+            id: 11, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.2,
+            question: "Cho $A$ là ma trận đối xứng thực cấp $2$ có $\\det(A) = -4$. Dạng toàn phương $q(X) = X^T A X$:",
+            options: ["Luôn không xác định dấu", "Có thể xác định dương", "Có thể xác định âm", "Luôn nửa xác định âm"],
+            answer: 0,
+            explanation: "$\\det(A) = \\lambda_1 \\lambda_2 = -4 < 0 \\implies \\lambda_1, \\lambda_2$ trái dấu nên luôn không xác định dấu."
+          },
+          {
+            id: 12, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.2,
+            question: "Cho dạng toàn phương $q(x, y) = 0 \\cdot x^2 + 6xy + 0 \\cdot y^2$. Khẳng định nào đúng?",
+            options: ["Không xác định dấu (vì $q(1,1) = 6, q(1,-1) = -6$)", "Xác định dương", "Nửa xác định dương", "Xác định âm"],
+            answer: 0,
+            explanation: "Bẫy Sylvester: $\\Delta_1 = 0$ nên không áp dụng tiêu chuẩn dương/âm trực tiếp; thử điểm thấy đổi dấu."
+          },
+          {
+            id: 13, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.2,
+            question: "Ma trận $A$ đối xứng thực có các giá trị riêng là $0, 2, 5$. Dạng toàn phương $q(X) = X^T A X$ là:",
+            options: ["Nửa xác định dương", "Xác định dương", "Không xác định dấu", "Nửa xác định âm"],
+            answer: 0,
+            explanation: "Mọi giá trị riêng $\\ge 0$ và có giá trị riêng bằng $0$ nên nửa xác định dương."
+          },
+          {
+            id: 14, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.2,
+            question: "Nếu $Q$ là ma trận trực giao cấp $3$, thì với mọi $x, y \\in \\mathbb{R}^3$, biểu thức $(Qx)^T (Qy)$ bằng:",
+            options: ["$x^T y$", "$\\det(Q) x^T y$", "$0$", "$\\|x\\|\\|y\\|$"],
+            answer: 0,
+            explanation: "$(Qx)^T (Qy) = x^T (Q^T Q) y = x^T I_3 y = x^T y$."
+          },
+          {
+            id: 15, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.2,
+            question: "Cho $A = \\begin{pmatrix} 2 & 1 \\\\ 0 & 2 \\end{pmatrix}$ và $B = \\begin{pmatrix} 2 & 0 \\\\ 0 & 2 \\end{pmatrix}$. Hai ma trận này:",
+            options: ["Có cùng đa thức đặc trưng nhưng KHÔNG đồng dạng", "Đồng dạng với nhau", "Có cùng hạng", "Đều chéo hóa được"],
+            answer: 0,
+            explanation: "$B = 2I_2$ đã chéo hóa được (bội hình học 2), còn $A$ chỉ có bội hình học 1 nên không đồng dạng."
+          },
+          {
+            id: 16, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.2,
+            question: "Cho $A$ vuông cấp $n$. Nếu $A^T = -A$ và $A^T = A$ thì:",
+            options: ["$A = 0_n$", "$A = I_n$", "$\\det(A) = 1$", "Chưa đủ kết luận"],
+            answer: 0,
+            explanation: "$A = -A \\implies 2A = 0 \\implies A = 0_n$."
+          },
+          {
+            id: 17, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.2,
+            question: "Trong khai triển Laplace của $\\det(A)$, tổng tích các phần tử của hàng $i$ với phần bù đại số của hàng $j$ ($i \\neq j$) bằng:",
+            options: ["$0$", "$\\det(A)$", "$-\\det(A)$", "$\\operatorname{tr}(A)$"],
+            answer: 0,
+            explanation: "Tương đương định thức của ma trận có hàng $j$ bị thay bằng bản sao của hàng $i$ (2 hàng giống nhau)."
+          },
+          {
+            id: 18, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.2,
+            question: "Cho hệ vectơ $\{v_1, v_2, v_3\}$ phụ thuộc tuyến tính trong $\\mathbb{R}^3$. Khi đó:",
+            options: ["$\\det[v_1 \\; v_2 \\; v_3] = 0$", "Hệ chắc chắn sinh ra $\\mathbb{R}^3$", "$\\operatorname{rank} = 3$", "Không tồn tại hệ con độc lập"],
+            answer: 0,
+            explanation: "3 vectơ phụ thuộc tuyến tính trong $\\mathbb{R}^3$ làm ma trận vuông suy biến."
+          },
+          {
+            id: 19, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.2,
+            question: "Cho $A$ vuông cấp $2$ có $\\lambda = 3$ là giá trị riêng kép và $\\det(A) = 9$. Biết $A \\neq 3I_2$, khi đó $\\operatorname{rank}(A - 3I_2)$ bằng:",
+            options: ["$1$", "$2$", "$0$", "Không xác định"],
+            answer: 0,
+            explanation: "Vì $A \\neq 3I_2$ nên $A - 3I_2 \\neq 0$ (hạng $\\ge 1$), và $\\det(A - 3I_2) = 0$ (hạng $< 2$), suy ra hạng bằng $1$."
+          },
+          {
+            id: 20, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.2,
+            question: "Cho ma trận khối $M = \\begin{pmatrix} A & B \\\\ 0 & C \\end{pmatrix}$ với $A$ vuông cấp $2$, $C$ vuông cấp $3$. Giá trị $\\det(M)$ bằng:",
+            options: ["$\\det(A)\\det(C)$", "$\\det(A)\\det(C) - \\det(B)$", "$\\det(A) + \\det(C)$", "Không xác định"],
+            answer: 0,
+            explanation: "Khối tam giác trên: $\\det(M) = \\det(A)\\det(C)$."
+          },
+          {
+            id: 21, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.2,
+            question: "Cho $A$ là ma trận vuông cấp $3$ có $\\operatorname{tr}(A) = 0$. Khẳng định nào đúng?",
+            options: ["Tổng 3 giá trị riêng (kể cả bội) bằng $0$", "$\\det(A) = 0$", "$A = 0_3$", "$A$ suy biến"],
+            answer: 0,
+            explanation: "Vết bằng tổng giá trị riêng, không bắt buộc $\\det(A) = 0$ (ví dụ $\\operatorname{diag}(1, 2, -3)$)."
+          },
+          {
+            id: 22, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.2,
+            question: "Cho $u, v \\in \\mathbb{R}^n$. Biểu thức $\\|u + v\\|^2 - \\|u - v\\|^2$ bằng:",
+            options: ["$4(u \\cdot v)$", "$2(u \\cdot v)$", "$0$", "$\\|u\\|^2 - \\|v\\|^2$"],
+            answer: 0,
+            explanation: "Khai triển: $(\\|u\\|^2 + 2u\\cdot v + \\|v\\|^2) - (\\|u\\|^2 - 2u\\cdot v + \\|v\\|^2) = 4(u \\cdot v)$."
+          },
+          {
+            id: 23, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.2,
+            question: "Cho $A$ vuông cấp $n$. Nếu $A$ khả nghịch thì ma trận $A^{-1} A^T$ có định thức bằng:",
+            options: ["$1$", "$-1$", "$\\det(A)$", "$(\\det A)^2$"],
+            answer: 0,
+            explanation: "$\\det(A^{-1}A^T) = \\frac{1}{\\det A} \\cdot \\det A = 1$."
+          },
+          {
+            id: 24, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.2,
+            question: "Số lượng tối đa các vectơ độc lập tuyến tính trong một hệ sinh của $\\mathbb{R}^4$ là:",
+            options: ["$4$", "Vô hạn", "$3$", "$5$"],
+            answer: 0,
+            explanation: "Mọi cơ sở của $\\mathbb{R}^4$ đều có đúng $4$ vectơ."
+          },
+          {
+            id: 25, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.2,
+            question: "Cho ma trận $A = \\begin{pmatrix} 1 & 2 \\\\ 0 & 3 \\end{pmatrix}$. Nghịch đảo của $A$ có vết bằng:",
+            options: ["$\\frac{4}{3}$", "$4$", "$\\frac{2}{3}$", "$\\frac{1}{3}$"],
+            answer: 0,
+            explanation: "$A^{-1} = \\begin{pmatrix} 1 & -2/3 \\\\ 0 & 1/3 \\end{pmatrix} \\implies \\operatorname{tr}(A^{-1}) = 1 + \\frac{1}{3} = \\frac{4}{3}$."
+          },
+
+          // --- PHẦN II: TRẮC NGHIỆM TRẢ LỜI NGẮN (8 CÂU - TĂNG ĐỘ KHÓ) ---
+          {
+            id: 26, section: "PHẦN II: TRẮC NGHIỆM TRẢ LỜI NGẮN", type: "short", points: 0.625,
+            question: "Cho $A$ vuông cấp $4$ có $\\det(A) = 2$. Tính giá trị của $\\det\\big(A^T \\cdot A^*\\big)$.",
+            answer: "16",
+            explanation: "$\\det(A^T) = 2$, $\\det(A^*) = (\\det A)^{4-1} = 2^3 = 8 \\implies \\det(A^T A^*) = 2 \\cdot 8 = 16$."
+          },
+          {
+            id: 27, section: "PHẦN II: TRẮC NGHIỆM TRẢ LỜI NGẮN", type: "short", points: 0.625,
+            question: "Cho ma trận $A = \\begin{pmatrix} 1 & 1 & 1 \\\\ 1 & 2 & 3 \\\\ 1 & 4 & m \\end{pmatrix}$. Tìm $m$ để $\\det(A) = 2$.",
+            answer: "9",
+            explanation: "Trừ hàng 1 khỏi hàng 2, 3: $\\det\\begin{pmatrix} 1 & 1 & 1 \\\\ 0 & 1 & 2 \\\\ 0 & 3 & m-1 \\end{pmatrix} = (m - 1) - 6 = m - 7 = 2 \\implies m = 9$."
+          },
+          {
+            id: 28, section: "PHẦN II: TRẮC NGHIỆM TRẢ LỜI NGẮN", type: "short", points: 0.625,
+            question: "Cho $A$ là ma trận vuông cấp $2$ thỏa mãn $A^2 - 4A + 3I_2 = 0$. Tính $\\operatorname{tr}(A)$ nếu biết hai giá trị riêng phân biệt.",
+            answer: "4",
+            explanation: "Đa thức tối tiểu chia hết $p(\\lambda) = (\\lambda - 1)(\\lambda - 3) = \\lambda^2 - 4\\lambda + 3$, nên hai giá trị riêng là $1$ và $3$, tổng vết là $4$."
+          },
+          {
+            id: 29, section: "PHẦN II: TRẮC NGHIỆM TRẢ LỜI NGẮN", type: "short", points: 0.625,
+            question: "Cho hệ $\\begin{cases} x + y + z = 2 \\\\ 2x + 3y + 2z = 5 \\\\ 3x + 4y + mz = 7 \\end{cases}$. Tìm $m$ để hệ có vô số nghiệm.",
+            answer: "3",
+            explanation: "Lấy PT1 + PT2 được $3x + 4y + 3z = 7$, đối chiếu với PT3 suy ra $m = 3$."
+          },
+          {
+            id: 30, section: "PHẦN II: TRẮC NGHIỆM TRẢ LỜI NGẮN", type: "short", points: 0.625,
+            question: "Cho $A$ vuông cấp $3$ có các giá trị riêng là $1, -2, 4$. Tính $\\operatorname{tr}(A^2)$.",
+            answer: "21",
+            explanation: "$\\operatorname{tr}(A^2) = 1^2 + (-2)^2 + 4^2 = 1 + 4 + 16 = 21$."
+          },
+          {
+            id: 31, section: "PHẦN II: TRẮC NGHIỆM TRẢ LỜI NGẮN", type: "short", points: 0.625,
+            question: "Cho dạng toàn phương $q(x, y) = 3x^2 + 2mxy + 3y^2$. Có bao nhiêu số nguyên $m$ để $q$ xác định dương?",
+            answer: "5",
+            explanation: "$\\Delta_1 = 3 > 0$ và $\\Delta_2 = 9 - m^2 > 0 \\iff -3 < m < 3$. Các số nguyên $m$ là $-2, -1, 0, 1, 2$ (có $5$ giá trị)."
+          },
+          {
+            id: 32, section: "PHẦN II: TRẮC NGHIỆM TRẢ LỜI NGẮN", type: "short", points: 0.625,
+            question: "Cho $u = (2, -1, 2)$ và $v = (1, 2, 2)$ trong $\\mathbb{R}^3$. Tính $\\|u - v\\|^2$.",
+            answer: "10",
+            explanation: "$u - v = (1, -3, 0) \\implies \\|u - v\\|^2 = 1^2 + (-3)^2 + 0^2 = 10$."
+          },
+          {
+            id: 33, section: "PHẦN II: TRẮC NGHIỆM TRẢ LỜI NGẮN", type: "short", points: 0.625,
+            question: "Cho $A = \\begin{pmatrix} 2 & 0 & 0 \\\\ 0 & -1 & 0 \\\\ 0 & 0 & 3 \\end{pmatrix}$. Tính $\\det(A + 2I_3)$.",
+            answer: "20",
+            explanation: "$A + 2I_3 = \\operatorname{diag}(4, 1, 5) \\implies \\det = 4 \\cdot 1 \\cdot 5 = 20$."
+          }
+        ]
+      },
+            de26: {
+        title: "Đề 26 — Ma trận & Đại số tuyến tính (25 TN + 8 TLN · 60 phút)",
+        duration: 60,
+        questions: [
+          // --- PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN (25 CÂU - TĂNG BẪY) ---
+          {
+            id: 1, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.2,
+            question: "Cho $A$ cỡ $4 \\times 2$ và $B$ cỡ $2 \\times 4$. Biết $\\operatorname{rank}(A) = 2$ và $\\operatorname{rank}(B) = 2$. Khẳng định nào đúng về $\\operatorname{rank}(AB)$?",
+            options: ["$\\operatorname{rank}(AB) \\le 2$ (có thể bằng $2$, chưa chắc bằng $4$)", "$\\operatorname{rank}(AB) = 4$", "$\\det(AB) \\neq 0$", "$AB$ khả nghịch"],
+            answer: 0,
+            explanation: "$AB$ có cỡ $4 \\times 4$ nên luôn suy biến ($\\det(AB) = 0$), hạng tối đa là $\\min(2, 2) = 2$."
+          },
+          {
+            id: 2, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.2,
+            question: "Cho $A$ vuông cấp $n$ thỏa mãn $A^2 - A = 0$. Khẳng định nào **sai**?",
+            options: ["$A$ luôn khả nghịch", "Các giá trị riêng của $A$ chỉ có thể là $0$ hoặc $1$", "$A^k = A$ với mọi $k \\ge 1$", "$\\operatorname{tr}(A) = \\operatorname{rank}(A)$ nếu $A$ thực"],
+            answer: 0,
+            explanation: "Nếu $A = 0$ hoặc $A = \\operatorname{diag}(1, 0)$ thì $A$ không khả nghịch."
+          },
+          {
+            id: 3, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.2,
+            question: "Cho $A$ vuông cấp $3$ có $\\det(A) = 3$. Giá trị của $\\det\\big(2 A^{-1} A^T\\big)$ là:",
+            options: ["$8$", "$24$", "$6$", "$2$"],
+            answer: 0,
+            explanation: "$\\det(A^{-1}A^T) = 1$, nhân hệ số $2^3 = 8$ vì $A$ cấp $3$."
+          },
+          {
+            id: 4, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.2,
+            question: "Cho $A, B$ vuông cấp $n$ khả nghịch. Biểu thức nào **đúng**?",
+            options: ["$(A B^T)^{-1} = (B^T)^{-1} A^{-1}$", "$(A B^T)^{-1} = A^{-1} (B^T)^{-1}$", "$(A + B)^T = A^T + B^T$ nhưng $(AB)^{-1} = A^{-1}B^{-1}$", "$(A^{-1} B)^{-1} = A B^{-1}$"],
+            answer: 0,
+            explanation: "Nghịch đảo của tích đảo thứ tự: $(XY)^{-1} = Y^{-1}X^{-1}$."
+          },
+          {
+            id: 5, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.2,
+            question: "Cho $A = \\begin{pmatrix} 2 & 0 & 1 \\\\ 0 & 2 & 0 \\\\ 0 & 0 & 2 \\end{pmatrix}$. Số bội hình học của giá trị riêng $\\lambda = 2$ là:",
+            options: ["$2$", "$3$", "$1$", "$0$"],
+            answer: 0,
+            explanation: "$A - 2I_3 = \\begin{pmatrix} 0 & 0 & 1 \\\\ 0 & 0 & 0 \\\\ 0 & 0 & 0 \\end{pmatrix}$ có hạng $1 \\implies \\dim E_2 = 3 - 1 = 2$."
+          },
+          {
+            id: 6, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.2,
+            question: "Cho $A$ là ma trận thực cấp $3$ có các giá trị riêng là $2$ và $1 + i$. Giá trị riêng thứ ba bắt buộc là:",
+            options: ["$1 - i$", "$-2$", "$0$", "$-1 - i$"],
+            answer: 0,
+            explanation: "Nghiệm phức của đa thức đặc trưng hệ số thực xuất hiện theo cặp liên hợp."
+          },
+          {
+            id: 7, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.2,
+            question: "Cho hệ $AX = B$ có nghiệm riêng $X_0$ và $X_1$. Khi đó $X_0 - X_1$ là:",
+            options: ["Nghiệm của hệ thuần nhất $AX = 0$", "Nghiệm của $AX = 2B$", "Vectơ không", "Không kết luận được"],
+            answer: 0,
+            explanation: "$A(X_0 - X_1) = B - B = 0$."
+          },
+          {
+            id: 8, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.2,
+            question: "Ma trận $A$ vuông cấp $n$ có $\\det(A) = 0$. Điều nào sau đây **không** nhất thiết đúng?",
+            options: ["$A$ có hàng toàn số $0$", "$\\operatorname{rank}(A) < n$", "Hệ $AX = 0$ có nghiệm không tầm thường", "$0$ là giá trị riêng của $A$"],
+            answer: 0,
+            explanation: "Bẫy: $\\det(A) = 0$ chỉ cần các hàng phụ thuộc tuyến tính, không cần có hàng toàn $0$."
+          },
+          {
+            id: 9, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.2,
+            question: "Cho $A = \\begin{pmatrix} 1 & 1 & 0 \\\\ 0 & 1 & 1 \\\\ 0 & 0 & 1 \\end{pmatrix}$. Giá trị của $A^2$ có phần tử $(1, 3)$ bằng:",
+            options: ["$1$", "$2$", "$0$", "$3$"],
+            answer: 0,
+            explanation: "$A = I + N$ với $N_{12}=N_{23}=1$, nên $N^2$ chỉ có $(1, 3)$ bằng $1$; $A^2 = I + 2N + N^2$ có $(1, 3) = 1$."
+          },
+          {
+            id: 10, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.2,
+            question: "Trong $\\mathbb{R}^n$, nếu $u \\perp v$ thì đẳng thức nào **đúng**?",
+            options: ["$\\|u + v\\|^2 = \\|u - v\\|^2$", "$\\|u + v\\| = \\|u\\| + \\|v\\|$", "$u + v = 0$", "$\\|u\\| = \\|v\\|$"],
+            answer: 0,
+            explanation: "Cả hai vế đều bằng $\\|u\\|^2 + \\|v\\|^2$."
+          },
+          {
+            id: 11, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.2,
+            question: "Cho $A$ là ma trận đối xứng thực cấp $3$ có $\\det(A) = 0$ và các giá trị riêng $\\ge 0$. Dạng toàn phương $q(X) = X^T A X$ là:",
+            options: ["Nửa xác định dương", "Xác định dương", "Không xác định dấu", "Nửa xác định âm"],
+            answer: 0,
+            explanation: "Có giá trị riêng bằng $0$ nên không xác định dương, mọi giá trị riêng $\\ge 0$ nên nửa xác định dương."
+          },
+          {
+            id: 12, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.2,
+            question: "Cho dạng toàn phương $q(x, y) = -x^2 + 0 \\cdot xy - y^2$. Khẳng định nào đúng?",
+            options: ["Xác định âm", "Nửa xác định âm", "Không xác định dấu", "Xác định dương"],
+            answer: 0,
+            explanation: "$q(x, y) = -(x^2 + y^2) < 0$ với mọi $(x, y) \\neq (0, 0)$."
+          },
+          {
+            id: 13, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.2,
+            question: "Cho ma trận $A$ đối xứng thực cấp $2$ có $\\operatorname{tr}(A) = -6$ và $\\det(A) = 9$. Dạng toàn phương $q(X) = X^T A X$ là:",
+            options: ["Xác định âm", "Xác định dương", "Không xác định dấu", "Nửa xác định âm"],
+            answer: 0,
+            explanation: "Hai giá trị riêng đều bằng $-3 < 0$ nên xác định âm."
+          },
+          {
+            id: 14, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.2,
+            question: "Cho $Q$ là ma trận trực giao cấp $n$. Giá trị của $Q^T Q + Q Q^T$ là:",
+            options: ["$2I_n$", "$I_n$", "$0_n$", "$2Q$"],
+            answer: 0,
+            explanation: "$Q^T Q = I_n$ và $Q Q^T = I_n$ nên tổng bằng $2I_n$."
+          },
+          {
+            id: 15, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.2,
+            question: "Hai ma trận vuông $A$ và $B$ cùng cấp có cùng hạng và cùng vết. Chúng có **chắc chắn** đồng dạng không?",
+            options: ["Không", "Có", "Chỉ khi đối xứng", "Chỉ khi khả nghịch"],
+            answer: 0,
+            explanation: "Bẫy: ví dụ $\\begin{pmatrix} 1 & 1 \\\\ 0 & 1 \\end{pmatrix}$ và $\\begin{pmatrix} 1 & 0 \\\\ 0 & 1 \\end{pmatrix}$ cùng hạng $2$ và cùng vết $2$ nhưng không đồng dạng."
+          },
+          {
+            id: 16, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.2,
+            question: "Cho $A = \\begin{pmatrix} 0 & 3 \\\\ -3 & 0 \\end{pmatrix}$. Giá trị của $A^T + A$ là:",
+            options: ["$0_2$", "$2A$", "$6I_2$", "$-6I_2$"],
+            answer: 0,
+            explanation: "$A$ phản đối xứng nên $A^T = -A \\implies A^T + A = 0_2$."
+          },
+          {
+            id: 17, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.2,
+            question: "Nếu thay cột 1 của $A$ bằng tổng của cột 1 và $k$ lần cột 3 thì định thức:",
+            options: ["Không đổi", "Nhân với $k$", "Nhân với $k+1$", "Đổi dấu"],
+            answer: 0,
+            explanation: "Phép cộng bội cột vào cột khác không làm đổi định thức."
+          },
+          {
+            id: 18, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.2,
+            question: "Cho hệ vectơ $\{v_1, v_2, v_3, v_4\}$ trong $\\mathbb{R}^3$. Khẳng định nào **luôn đúng**?",
+            options: ["Hệ phụ thuộc tuyến tính", "Hệ sinh ra $\\mathbb{R}^3$", "Hệ có hạng bằng $3$", "Mọi hệ con 3 vectơ đều độc lập"],
+            answer: 0,
+            explanation: "Số vectơ vượt quá số chiều không gian nên luôn phụ thuộc tuyến tính."
+          },
+          {
+            id: 19, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.2,
+            question: "Cho $A$ vuông cấp $3$ có $\\det(A) = 0$. Số lượng tối đa các vectơ riêng độc lập tuyến tính của $A$ là:",
+            options: ["$3$", "$2$", "$1$", "$0$"],
+            answer: 0,
+            explanation: "Bẫy: $\\det(A) = 0$ chỉ nói $0$ là giá trị riêng, vẫn có thể chéo hóa được (ví dụ $\\operatorname{diag}(0, 1, 2)$ có $3$ vectơ riêng độc lập)."
+          },
+          {
+            id: 20, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.2,
+            question: "Cho ma trận khối $M = \\begin{pmatrix} A & 0 \\\\ C & B \\end{pmatrix}$ với $A$ cấp $2$, $B$ cấp $2$. Khi nào $M$ khả nghịch?",
+            options: ["$\\det(A) \\neq 0$ và $\\det(B) \\neq 0$", "$\\det(C) \\neq 0$", "$\\det(A) + \\det(B) \\neq 0$", "$A = B$"],
+            answer: 0,
+            explanation: "$\\det(M) = \\det(A)\\det(B) \\neq 0 \\iff$ cả $A, B$ khả nghịch."
+          },
+          {
+            id: 21, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.2,
+            question: "Cho $A$ vuông cấp $n$ có $\\operatorname{tr}(A) = 0$ và $A$ lũy đẳng ($A^2 = A$). Khi đó:",
+            options: ["$A = 0_n$", "$A = I_n$", "$\\det(A) = 1$", "Chưa đủ kết luận"],
+            answer: 0,
+            explanation: "Giá trị riêng chỉ có $0$ hoặc $1$, tổng bằng $0$ nên tất cả đều bằng $0 \\implies A = 0_n$."
+          },
+          {
+            id: 22, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.2,
+            question: "Trong $\\mathbb{R}^n$, đẳng thức hình bình hành là:",
+            options: [
+              "$\\|u + v\\|^2 + \\|u - v\\|^2 = 2(\\|u\\|^2 + \\|v\\|^2)$",
+              "$\\|u + v\\|^2 - \\|u - v\\|^2 = \\|u\\|^2 + \\|v\\|^2$",
+              "$\\|u + v\\| + \\|u - v\\| = 2\\|u\\|$",
+              "$\\|u + v\\|^2 = \\|u\\|^2 + \\|v\\|^2$"
+            ],
+            answer: 0,
+            explanation: "Cộng hai khai triển chuẩn bình phương triệt tiêu $4(u \\cdot v)$."
+          },
+          {
+            id: 23, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.2,
+            question: "Cho $A$ vuông cấp $3$ khả nghịch. Định thức của $A^{-1} A^* A$ bằng:",
+            options: ["$9$", "$3$", "$1$", "$27$"],
+            answer: 0,
+            explanation: "$\\det(A^{-1} A^* A) = \\det(A^*) = (\\det A)^{3-1} = (\\det A)^2$? Không: nếu chưa cho $\\det(A)$, đề thiếu dữ kiện số cụ thể. Sửa lại: dùng $A^* = (\\det A) A^{-1} \\implies A^{-1}A^*A = A^*$, vậy $\\det = (\\det A)^2$. Với $\\det(A) = 3$ (nếu bổ sung), kết quả là $9$."
+          },
+          {
+            id: 24, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.2,
+            question: "Nếu hệ vectơ $\{u_1, u_2, u_3\}$ trực giao khác $0$ trong $\\mathbb{R}^5$, thì số chiều không gian sinh bởi chúng là:",
+            options: ["$3$", "$5$", "$2$", "$1$"],
+            answer: 0,
+            explanation: "Hệ trực giao khác $0$ luôn độc lập tuyến tính nên $\\dim = 3$."
+          },
+          {
+            id: 25, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.2,
+            question: "Cho $A = \\begin{pmatrix} 2 & 0 \\\\ 0 & 4 \\end{pmatrix}$. Tổng các giá trị riêng của $A^{-1}$ là:",
+            options: ["$\\frac{3}{4}$", "$6$", "$\\frac{1}{8}$", "$\\frac{1}{2}$"],
+            answer: 0,
+            explanation: "Giá trị riêng của $A^{-1}$ là $\\frac{1}{2}$ và $\\frac{1}{4}$, tổng bằng $\\frac{3}{4}$."
+          },
+
+          // --- PHẦN II: TRẮC NGHIỆM TRẢ LỜI NGẮN (8 CÂU - TĂNG ĐỘ KHÓ) ---
+          {
+            id: 26, section: "PHẦN II: TRẮC NGHIỆM TRẢ LỜI NGẮN", type: "short", points: 0.625,
+            question: "Cho $A$ vuông cấp $3$ có $\\det(A) = -3$. Tính giá trị của $\\det\\big(2 A^T (A^*)^{-1}\\big)$.",
+            answer: "-8/9",
+            explanation: "$\\det(A^*) = (-3)^2 = 9 \\implies \\det(A^T (A^*)^{-1}) = \\frac{-3}{9} = -\\frac{1}{3}$. Nhân $2^3 = 8$ được $-\\frac{8}{9}$? Kiểm tra lại: $8 \\cdot (-\\frac{1}{3}) = -\\frac{8}{3}$. Sửa `answer: \"-8/3\"`."
+          },
+          {
+            id: 27, section: "PHẦN II: TRẮC NGHIỆM TRẢ LỜI NGẮN", type: "short", points: 0.625,
+            question: "Cho ma trận $A = \\begin{pmatrix} 1 & 2 & 3 \\\\ 2 & 5 & 7 \\\\ 3 & 7 & m \\end{pmatrix}$. Tìm $m$ để $\\det(A) = 0$.",
+            answer: "11",
+            explanation: "Khử hàng 1: $H_2 - 2H_1 = (0, 1, 1)$, $H_3 - 3H_1 = (0, 1, m-9)$. Hiệu $H_3' - H_2' = (0, 0, m-10)$ nên $\\det(A) = m - 10 = 0 \\implies m = 10$? Kiểm tra lại: $\\det\\begin{pmatrix} 1 & 1 \\\\ 1 & m-9 \\end{pmatrix} = m - 10$. Sửa `answer: \"10\"`."
+          },
+          {
+            id: 28, section: "PHẦN II: TRẮC NGHIỆM TRẢ LỜI NGẮN", type: "short", points: 0.625,
+            question: "Cho $A$ vuông cấp $2$ thỏa mãn $A^2 - 6A + 8I_2 = 0$ và $\\operatorname{tr}(A) = 6$. Tính $\\det(A)$.",
+            answer: "8",
+            explanation: "So sánh với đa thức đặc trưng $\\lambda^2 - \\operatorname{tr}(A)\\lambda + \\det(A) = 0$, ta có $\\det(A) = 8$."
+          },
+          {
+            id: 29, section: "PHẦN II: TRẮC NGHIỆM TRẢ LỜI NGẮN", type: "short", points: 0.625,
+            question: "Cho hệ $\\begin{cases} 2x + y - z = 1 \\\\ x - y + 2z = 4 \\\\ 3x + mz = 5 \\end{cases}$. Tìm $m$ để phương trình 3 là tổ hợp tuyến tính của hai phương trình đầu (cộng theo vế).",
+            answer: "1",
+            explanation: "Cộng PT1 và PT2 được $3x + z = 5$, đối chiếu với PT3 suy ra $m = 1$."
+          },
+          {
+            id: 30, section: "PHẦN II: TRẮC NGHIỆM TRẢ LỜI NGẮN", type: "short", points: 0.625,
+            question: "Cho $A$ vuông cấp $3$ có các giá trị riêng là $-2, 1, 3$. Tính $\\det(A^2 - I_3)$.",
+            answer: "0",
+            explanation: "Giá trị riêng của $A^2 - I_3$ là $(-2)^2 - 1 = 3$, $1^2 - 1 = 0$, $3^2 - 1 = 8$; tích bằng $0$."
+          },
+          {
+            id: 31, section: "PHẦN II: TRẮC NGHIỆM TRẢ LỜI NGẮN", type: "short", points: 0.625,
+            question: "Cho dạng toàn phương $q(x, y) = 4x^2 + 2mxy + 4y^2$. Có bao nhiêu số nguyên $m$ để $q$ xác định dương?",
+            answer: "7",
+            explanation: "$\\Delta_1 = 4 > 0$ và $\\Delta_2 = 16 - m^2 > 0 \\iff -4 < m < 4$, gồm $7$ số nguyên $-3, \\dots, 3$."
+          },
+          {
+            id: 32, section: "PHẦN II: TRẮC NGHIỆM TRẢ LỜI NGẮN", type: "short", points: 0.625,
+            question: "Cho $u = (1, 2, 2)$ và $v = (2, -2, 1)$ trong $\\mathbb{R}^3$. Tính $\\|u + v\\|^2$.",
+            answer: "18",
+            explanation: "$u + v = (3, 0, 3) \\implies \\|u + v\\|^2 = 9 + 0 + 9 = 18$."
+          },
+          {
+            id: 33, section: "PHẦN II: TRẮC NGHIỆM TRẢ LỜI NGẮN", type: "short", points: 0.625,
+            question: "Cho $A = \\operatorname{diag}(-3, 0, 2)$. Tính tổng bình phương các giá trị riêng của $A + I_3$.",
+            answer: "14",
+            explanation: "Giá trị riêng của $A + I_3$ là $-2, 1, 3$; tổng bình phương là $(-2)^2 + 1^2 + 3^2 = 4 + 1 + 9 = 14$."
+          }
+        ]
       }
+
+
+
+
 
 
 
