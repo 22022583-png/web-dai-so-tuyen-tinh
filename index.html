@@ -7823,27 +7823,1290 @@
             explanation: "$R^2 = r^2 = 0,6^2 = 0,36 = 36\\%$."
           }
         ]
+      },
+            de36: {
+        title: "Đề 36 — Thống kê & Xác suất (40 TN · 60 phút)",
+        duration: 60,
+        questions: [
+          {
+            id: 1, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Cho hai biến cố $A, B$ bất kỳ với $P(A) = 0,5$, $P(B) = 0,4$ và $P(A \\cup B) = 0,7$. Giá trị của $P(A \\cap B)$ là:",
+            options: ["$0,2$", "$0,9$", "$0,1$", "$0,3$"],
+            answer: 0,
+            explanation: "$P(A \\cap B) = P(A) + P(B) - P(A \\cup B) = 0,5 + 0,4 - 0,7 = 0,2$."
+          },
+          {
+            id: 2, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Trong một dãy $5$ phép thử Bernoulli độc lập có xác suất thành công $p = 0,5$, xác suất thu được **đúng $0$ lần** thành công là:",
+            options: ["$1/32$", "$5/32$", "$1/16$", "$1/2$"],
+            answer: 0,
+            explanation: "$P(X = 0) = C_5^0 (0,5)^0 (0,5)^5 = (1/2)^5 = 1/32$."
+          },
+          {
+            id: 3, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Nếu $X \\sim B(16, 0.25)$ thì độ lệch chuẩn của $X$ bằng:",
+            options: ["$\\sqrt{3}$", "$3$", "$4$", "$2$"],
+            answer: 0,
+            explanation: "$\\operatorname{Var}(X) = 16 \\cdot 0,25 \\cdot 0,75 = 3 \\implies \\sigma_X = \\sqrt{3}$."
+          },
+          {
+            id: 4, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Cho biến ngẫu nhiên rời rạc $X$ chỉ nhận hai giá trị $0$ và $1$ với $P(X = 1) = p$. Khi đó $E(X^2)$ bằng:",
+            options: ["$p$", "$p^2$", "$1 - p$", "$p(1-p)$"],
+            answer: 0,
+            explanation: "$X$ chỉ nhận $0$ và $1$ nên $X^2 = X$, suy ra $E(X^2) = E(X) = p$."
+          },
+          {
+            id: 5, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Với biến ngẫu nhiên $X$ và hằng số $c$, khẳng định nào **đúng**?",
+            options: ["$\\operatorname{Var}(X + c) = \\operatorname{Var}(X)$", "$\\operatorname{Var}(X + c) = \\operatorname{Var}(X) + c$", "$\\operatorname{Var}(X + c) = \\operatorname{Var}(X) + c^2$", "$E(X + c) = E(X)$"],
+            answer: 0,
+            explanation: "Cộng thêm hằng số chỉ tịnh tiến phân bố nên không làm thay đổi độ phân tán (phương sai)."
+          },
+          {
+            id: 6, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Cho $X \\sim N(50, 16)$. Xác suất $P(X > 50)$ bằng:",
+            options: ["$0,5$", "$0$", "$0,8413$", "$1$"],
+            answer: 0,
+            explanation: "Phân phối chuẩn đối xứng quanh trung bình $\\mu = 50$ nên $P(X > 50) = 0,5$."
+          },
+          {
+            id: 7, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Dữ liệu **thứ cấp** trong nghiên cứu thống kê là:",
+            options: ["Dữ liệu đã được thu thập, công bố sẵn từ nguồn khác", "Dữ liệu do người nghiên cứu tự khảo sát trực tiếp", "Dữ liệu chỉ gồm biến định lượng", "Dữ liệu không có sai số"],
+            answer: 0,
+            explanation: "Dữ liệu sơ cấp do tự thu thập mới, còn thứ cấp là dữ liệu có sẵn."
+          },
+          {
+            id: 8, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Trong bảng tần suất, tổng tất cả các tần suất $f_i$ của mọi nhóm luôn bằng:",
+            options: ["$1$", "$n$", "$100$", "$0$"],
+            answer: 0,
+            explanation: "Tần suất là $n_i / n$, nên $\\sum f_i = (\\sum n_i)/n = 1$."
+          },
+          {
+            id: 9, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Với mẫu $n = 20$ từ quần thể chuẩn có $\\sigma^2$ chưa biết, khi tìm khoảng tin cậy $95\\%$ cho $\\mu$, giá trị tới hạn dùng là:",
+            options: ["$t_{0,025; 19}$", "$t_{0,05; 19}$", "$t_{0,025; 20}$", "$z_{0,025}$"],
+            answer: 0,
+            explanation: "Mẫu nhỏ $\\sigma^2$ chưa biết dùng $t_{\\alpha/2; n-1} = t_{0,025; 19}$."
+          },
+          {
+            id: 10, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Khi ước lượng trung bình $\\mu$ với $\\sigma$ đã biết, nếu muốn giảm độ rộng khoảng tin cậy đi $3$ lần (giữ nguyên độ tin cậy), cỡ mẫu $n$ cần:",
+            options: ["Tăng $9$ lần", "Tăng $3$ lần", "Tăng $6$ lần", "Giảm $3$ lần"],
+            answer: 0,
+            explanation: "Độ rộng tỷ lệ nghịch với $\\sqrt{n}$, nên giảm $3$ lần thì $n$ phải tăng $3^2 = 9$ lần."
+          },
+          {
+            id: 11, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Khoảng tin cậy $95\\%$ cho tỷ lệ $p$ là $[0,18; 0,26]$. Tỷ lệ mẫu $f$ là:",
+            options: ["$0,22$", "$0,04$", "$0,08$", "$0,44$"],
+            answer: 0,
+            explanation: "Tâm của khoảng tin cậy là $f = (0,18 + 0,26)/2 = 0,22$."
+          },
+          {
+            id: 12, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Một mẫu cỡ $n = 25$ có $\\bar{x} = 40$, $\\sigma = 5$. Với $z_{0,025} = 1,96$, bán kính sai số ước lượng $\\mu$ là:",
+            options: ["$1,96$", "$0,98$", "$3,92$", "$9,80$"],
+            answer: 0,
+            explanation: "$\\varepsilon = 1,96 \\cdot \\frac{5}{\\sqrt{25}} = 1,96$."
+          },
+          {
+            id: 13, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Trong bài toán xác định cỡ mẫu tối thiểu ước lượng $\\mu$ với sai số tối đa $\\varepsilon$ và $\\sigma$ đã biết, công thức là:",
+            options: ["$n \\ge \\left(\\frac{z_{\\alpha/2}\\sigma}{\\varepsilon}\\right)^2$", "$n \\ge \\frac{z_{\\alpha/2}\\sigma}{\\varepsilon}$", "$n \\ge \\left(\\frac{\\varepsilon}{z_{\\alpha/2}\\sigma}\\right)^2$", "$n \\ge z_{\\alpha/2}\\sigma\\varepsilon$"],
+            answer: 0,
+            explanation: "Từ $z_{\\alpha/2}\\frac{\\sigma}{\\sqrt{n}} \\le \\varepsilon$ suy ra $n \\ge (z_{\\alpha/2}\\sigma/\\varepsilon)^2$."
+          },
+          {
+            id: 14, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Khoảng ước lượng **không đối xứng** quanh điểm ước lượng thường gặp khi ước lượng tham số nào sau đây?",
+            options: ["Phương sai $\\sigma^2$", "Trung bình $\\mu$ khi $\\sigma$ đã biết", "Trung bình $\\mu$ khi $\\sigma$ chưa biết", "Hiệu hai trung bình $\\mu_1 - \\mu_2$"],
+            answer: 0,
+            explanation: "Ước lượng $\\sigma^2$ dùng phân phối $\\chi^2$ không đối xứng."
+          },
+          {
+            id: 15, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Nếu một khoảng tin cậy $95\\%$ cho $p$ là $[0,42; 0,58]$ thì bán kính sai số bằng:",
+            options: ["$0,08$", "$0,16$", "$0,50$", "$0,42$"],
+            answer: 0,
+            explanation: "$\\varepsilon = (0,58 - 0,42)/2 = 0,08$."
+          },
+          {
+            id: 16, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Trong kiểm định giả thuyết, giả thuyết $H_0$ luôn chứa dấu nào?",
+            options: ["Dấu bằng ($=$, $\\le$ hoặc $\\ge$)", "Dấu khác ($\\neq$)", "Dấu lớn hơn nghiêm ngặt ($>$)", "Dấu nhỏ hơn nghiêm ngặt ($<$)"],
+            answer: 0,
+            explanation: "Giả thuyết không $H_0$ luôn đại diện cho trạng thái cân bằng/không khác biệt nên chứa dấu bằng."
+          },
+          {
+            id: 17, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Lực kiểm định (power of a test) được định nghĩa bằng:",
+            options: ["$1 - \\beta$", "$1 - \\alpha$", "$\\alpha + \\beta$", "$\\alpha / \\beta$"],
+            answer: 0,
+            explanation: "Lực kiểm định là xác suất bác bỏ đúng $H_0$ khi $H_1$ đúng, bằng $1 - \\beta$."
+          },
+          {
+            id: 18, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Trong kiểm định phía phải mức $\\alpha = 0,05$ với thống kê $Z$, giá trị tới hạn $z_{0,05}$ là:",
+            options: ["$1,645$", "$1,96$", "$2,33$", "$2,58$"],
+            answer: 0,
+            explanation: "Đuôi phải $0,05$ của chuẩn tắc ứng với $1,645$."
+          },
+          {
+            id: 19, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Kiểm định $H_0: \\mu = 200$ với $n = 100, \\sigma = 20, \\bar{x} = 194$. Giá trị thống kê $Z$ bằng:",
+            options: ["$-3$", "$3$", "$-0,3$", "$-6$"],
+            answer: 0,
+            explanation: "$Z = \\frac{194 - 200}{20/10} = \\frac{-6}{2} = -3$."
+          },
+          {
+            id: 20, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Trong kiểm định 1 mẫu cho tỷ lệ $p$ với $H_0: p = 0,2$, $n = 400$, $f = 0,24$. Giá trị thống kê $Z$ bằng:",
+            options: ["$2$", "$1$", "$0,04$", "$4$"],
+            answer: 0,
+            explanation: "$\\sqrt{0,2 \\cdot 0,8 / 400} = \\sqrt{0,0004} = 0,02$, nên $Z = (0,24 - 0,20)/0,02 = 2$."
+          },
+          {
+            id: 21, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Khi so sánh hai trung bình của hai mẫu chuẩn độc lập có $n_1 = 10, n_2 = 15$ và $\\sigma_X = \\sigma_Y = \\sigma$ chưa biết, phân phối của thống kê $T$ dưới $H_0$ là:",
+            options: ["$t_{23}$", "$t_{24}$", "$t_{25}$", "$N(0,1)$"],
+            answer: 0,
+            explanation: "Bậc tự do là $n_1 + n_2 - 2 = 10 + 15 - 2 = 23$."
+          },
+          {
+            id: 22, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Nếu $p\\text{-value} = 0,003$, kết luận nào đúng ở cả mức $\\alpha = 0,05$ và $\\alpha = 0,01$?",
+            options: ["Bác bỏ $H_0$ ở cả hai mức", "Chỉ bác bỏ $H_0$ ở mức $0,05$", "Không bác bỏ $H_0$ ở cả hai mức", "Chưa đủ thông tin"],
+            answer: 0,
+            explanation: "$0,003$ nhỏ hơn cả $0,01$ lẫn $0,05$ nên bác bỏ $H_0$ ở cả hai mức."
+          },
+          {
+            id: 23, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Trong kiểm định so sánh hai trung bình có $\\sigma_1 = 4, \\sigma_2 = 3, n_1 = n_2 = 25$, độ lệch chuẩn của $\\bar{X}_1 - \\bar{X}_2$ là:",
+            options: ["$1$", "$5$", "$0,2$", "$2$"],
+            answer: 0,
+            explanation: "$\\sqrt{16/25 + 9/25} = \\sqrt{25/25} = 1$."
+          },
+          {
+            id: 24, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Một kiểm định hai phía có giá trị thống kê $Z_{qs} = -2,1$. Ở mức $\\alpha = 0,05$ ($z_{0,025} = 1,96$), ta:",
+            options: ["Bác bỏ $H_0$", "Chưa bác bỏ $H_0$", "Phải đổi sang phía trái", "Không có kết luận"],
+            answer: 0,
+            explanation: "$|Z_{qs}| = 2,1 > 1,96$ nên rơi vào miền bác bỏ."
+          },
+          {
+            id: 25, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Hai mẫu có $n_1 = 80, f_1 = 0,5$ và $n_2 = 120, f_2 = 0,25$. Tỷ lệ gộp $\\hat{p}$ bằng:",
+            options: ["$0,35$", "$0,375$", "$0,40$", "$0,25$"],
+            answer: 0,
+            explanation: "$\\hat{p} = (80 \\cdot 0,5 + 120 \\cdot 0,25)/200 = (40 + 30)/200 = 0,35$."
+          },
+          {
+            id: 26, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Kiểm định $H_0: \\mu \\le 10$ đối với $H_1: \\mu > 10$ là bài toán kiểm định:",
+            options: ["Phía phải", "Phía trái", "Hai phía", "Khoảng tin cậy"],
+            answer: 0,
+            explanation: "Đối thuyết $H_1: \\mu > 10$ xác định kiểm định phía phải."
+          },
+          {
+            id: 27, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Trong mô hình hồi quy tuyến tính đơn $Y = \\beta_0 + \\beta_1 X + \\varepsilon$, phần dư $e_i$ được tính bằng:",
+            options: ["$y_i - \\hat{y}_i$", "$\\hat{y}_i - \\bar{y}$", "$y_i - \\bar{y}$", "$x_i - \\bar{x}$"],
+            answer: 0,
+            explanation: "Phần dư là chênh lệch giữa giá trị quan sát $y_i$ và giá trị dự báo $\\hat{y}_i$."
+          },
+          {
+            id: 28, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Phương pháp bình phương bé nhất (OLS) tìm $\\hat{\\beta}_0, \\hat{\\beta}_1$ sao cho đại lượng nào nhỏ nhất?",
+            options: ["$SSE = \\sum (y_i - \\hat{y}_i)^2$", "$SSR = \\sum (\\hat{y}_i - \\bar{y})^2$", "$SST = \\sum (y_i - \\bar{y})^2$", "$\\sum |x_i - \\bar{x}|$"],
+            answer: 0,
+            explanation: "OLS cực tiểu hóa tổng bình phương các phần dư $SSE$."
+          },
+          {
+            id: 29, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Nếu $n = 20$ cặp quan sát trong hồi quy đơn và $SSE = 54$, ước lượng không chệch $\\hat{\\sigma}^2$ bằng:",
+            options: ["$3$", "$2,7$", "$2,84$", "$5,4$"],
+            answer: 0,
+            explanation: "$\\hat{\\sigma}^2 = \\frac{SSE}{n - 2} = \\frac{54}{18} = 3$."
+          },
+          {
+            id: 30, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Khi kiểm định $H_0: \\beta_1 = 0$ trong hồi quy đơn, ta đang kiểm tra xem:",
+            options: ["$X$ có ảnh hưởng tuyến tính đến $Y$ hay không", "$\\beta_0$ có bằng $0$ hay không", "$X$ có phân phối chuẩn không", "$SSE$ có bằng $0$ không"],
+            answer: 0,
+            explanation: "Nếu $\\beta_1 = 0$ thì không tồn tại mối liên hệ tuyến tính giữa $X$ và $Y$."
+          },
+          {
+            id: 31, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Trong hồi quy đơn, nếu $SST = 200$ và $SSE = 40$, hệ số xác định $R^2$ bằng:",
+            options: ["$0,8$", "$0,2$", "$0,6$", "$5,0$"],
+            answer: 0,
+            explanation: "$R^2 = 1 - \\frac{SSE}{SST} = 1 - \\frac{40}{200} = 0,8$."
+          },
+          {
+            id: 32, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Nếu $r = 0,7$, hệ số xác định $R^2$ bằng:",
+            options: ["$0,49$", "$0,70$", "$0,30$", "$0,84$"],
+            answer: 0,
+            explanation: "Trong hồi quy tuyến tính đơn, $R^2 = r^2 = 0,7^2 = 0,49$."
+          },
+          {
+            id: 33, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Cho đường hồi quy $\\hat{y} = -3 + 4x$. Tại $x = 2$, giá trị dự báo $\\hat{y}$ bằng:",
+            options: ["$5$", "$11$", "$-5$", "$1$"],
+            answer: 0,
+            explanation: "$\\hat{y} = -3 + 4(2) = 5$."
+          },
+          {
+            id: 34, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Cho $\\bar{x} = 4, \\bar{y} = 14$ và $\\hat{\\beta}_1 = 2,5$. Hệ số chặn $\\hat{\\beta}_0$ bằng:",
+            options: ["$4$", "$24$", "$10$", "$1,5$"],
+            answer: 0,
+            explanation: "$\\hat{\\beta}_0 = 14 - 2,5(4) = 4$."
+          },
+          {
+            id: 35, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Nếu $S_{xy} = -60$ và $S_{xx} = 30$, hệ số góc $\\hat{\\beta}_1$ bằng:",
+            options: ["$-2$", "$2$", "$-0,5$", "$0,5$"],
+            answer: 0,
+            explanation: "$\\hat{\\beta}_1 = -60 / 30 = -2$."
+          },
+          {
+            id: 36, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Khoảng tin cậy cho $E(Y \\mid x_0)$ đạt độ rộng **nhỏ nhất** khi:",
+            options: ["$x_0 = \\bar{x}$", "$x_0 = 0$", "$x_0 = \\max(x_i)$", "$x_0 = \\min(x_i)$"],
+            answer: 0,
+            explanation: "Số hạng $(x_0 - \\bar{x})^2 / S_{xx}$ triệt tiêu khi $x_0 = \\bar{x}$."
+          },
+          {
+            id: 37, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Trong khoảng tin cậy cho $\\beta_1$, sai số chuẩn của $\\hat{\\beta}_1$ được tính bằng:",
+            options: ["$\\frac{\\hat{\\sigma}}{\\sqrt{S_{xx}}}$", "$\\frac{\\hat{\\sigma}}{\\sqrt{n}}$", "$\\hat{\\sigma} \\sqrt{S_{xx}}$", "$\\frac{S_{xx}}{\\hat{\\sigma}}$"],
+            answer: 0,
+            explanation: "$SE(\\hat{\\beta}_1) = \\sqrt{\\hat{\\sigma}^2 / S_{xx}} = \\hat{\\sigma} / \\sqrt{S_{xx}}$."
+          },
+          {
+            id: 38, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Ngoại suy (dự báo tại $x_0$ nằm rất xa miền dữ liệu quan sát) có rủi ro chính là:",
+            options: ["Mô hình tuyến tính có thể không còn đúng ngoài miền dữ liệu", "Không tính được $\\hat{y}$", "$R^2$ tự động bằng $0$", "Đường hồi quy đổi dấu"],
+            answer: 0,
+            explanation: "Quan hệ tuyến tính chỉ được kiểm chứng trong phạm vi giá trị $X$ đã thu thập."
+          },
+          {
+            id: 39, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Với mẫu hồi quy có $n = 14$, khoảng tin cậy $95\\%$ cho $\\sigma^2$ sử dụng phân vị của phân phối:",
+            options: ["$\\chi^2_{12}$", "$\\chi^2_{13}$", "$t_{12}$", "$N(0,1)$"],
+            answer: 0,
+            explanation: "Bậc tự do là $n - 2 = 14 - 2 = 12$."
+          },
+          {
+            id: 40, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Trong hồi quy tuyến tính đơn, đẳng thức phân rã phương sai nào **đúng**?",
+            options: ["$SST = SSR + SSE$", "$SSE = SST + SSR$", "$SSR = SST + SSE$", "$SST = SSR \\cdot SSE$"],
+            answer: 0,
+            explanation: "Tổng biến thiên bằng biến thiên do hồi quy giải thích cộng biến thiên phần dư."
+          }
+        ]
+      },
+            de37: {
+        title: "Đề 37 — Thống kê & Xác suất (40 TN · 60 phút)",
+        duration: 60,
+        questions: [
+          {
+            id: 1, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Cho hai biến cố $A, B$ xung khắc với $P(A) = 0,3$ và $P(B) = 0,45$. Xác suất $P(A \\cup B)$ bằng:",
+            options: ["$0,75$", "$0,135$", "$0,615$", "$0,15$"],
+            answer: 0,
+            explanation: "Hai biến cố xung khắc có $P(A \\cap B) = 0$, nên $P(A \\cup B) = P(A) + P(B) = 0,3 + 0,45 = 0,75$."
+          },
+          {
+            id: 2, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Trong một dãy $4$ phép thử Bernoulli độc lập với xác suất thành công $p = 0,5$, xác suất có **ít nhất $1$ lần** thành công là:",
+            options: ["$15/16$", "$1/16$", "$1/4$", "$3/4$"],
+            answer: 0,
+            explanation: "$P(X \\ge 1) = 1 - P(X = 0) = 1 - (0,5)^4 = 1 - 1/16 = 15/16$."
+          },
+          {
+            id: 3, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Cho $X \\sim B(25, 0.2)$. Giá trị kỳ vọng $E(X)$ và phương sai $\\operatorname{Var}(X)$ lần lượt là:",
+            options: ["$5$ và $4$", "$5$ và $5$", "$4$ và $5$", "$5$ và $2$"],
+            answer: 0,
+            explanation: "$E(X) = 25 \\cdot 0,2 = 5$ và $\\operatorname{Var}(X) = 25 \\cdot 0,2 \\cdot 0,8 = 4$."
+          },
+          {
+            id: 4, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Biến ngẫu nhiên $X$ có $E(X) = 10$ và $\\operatorname{Var}(X) = 9$. Khi đó $\\operatorname{Var}(3X - 4)$ bằng:",
+            options: ["$81$", "$27$", "$77$", "$23$"],
+            answer: 0,
+            explanation: "$\\operatorname{Var}(3X - 4) = 3^2 \\operatorname{Var}(X) = 9 \\cdot 9 = 81$."
+          },
+          {
+            id: 5, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Cho $X \\sim N(40, 25)$. Biến chuẩn hóa $Z = \\frac{X - 40}{5}$ nhận giá trị bằng $2$ khi $X$ bằng:",
+            options: ["$50$", "$42$", "$90$", "$30$"],
+            answer: 0,
+            explanation: "$\\frac{X - 40}{5} = 2 \\implies X = 40 + 10 = 50$."
+          },
+          {
+            id: 6, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Nếu $A$ là một biến cố có $P(A) = 0,28$ thì xác suất của biến cố đối $P(\\bar{A})$ bằng:",
+            options: ["$0,72$", "$0,28$", "$0,62$", "$1,28$"],
+            answer: 0,
+            explanation: "$P(\\bar{A}) = 1 - P(A) = 1 - 0,28 = 0,72$."
+          },
+          {
+            id: 7, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Trong thống kê mô tả, đại lượng đo hiệu số giữa giá trị lớn nhất và giá trị nhỏ nhất của mẫu là:",
+            options: ["Khoảng biến thiên (range)", "Trung vị", "Độ lệch chuẩn", "Phương sai mẫu"],
+            answer: 0,
+            explanation: "Khoảng biến thiên $R = x_{\\max} - x_{\\min}$."
+          },
+          {
+            id: 8, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Phát biểu nào đúng về **phương pháp lấy mẫu ngẫu nhiên đơn giản**?",
+            options: ["Mọi tập con cùng kích thước $n$ đều có cơ hội được chọn như nhau", "Chỉ chọn các phần tử có giá trị gần trung bình", "Không thể dùng trong khảo sát thực tế", "Luôn cho $s = 0$"],
+            answer: 0,
+            explanation: "Đây là định nghĩa cốt lõi của lấy mẫu ngẫu nhiên đơn giản."
+          },
+          {
+            id: 9, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Cho mẫu cỡ $n = 15$ từ quần thể chuẩn có $\\sigma^2$ chưa biết. Khoảng tin cậy $90\\%$ cho $\\mu$ dùng giá trị tới hạn:",
+            options: ["$t_{0,05; 14}$", "$t_{0,10; 14}$", "$t_{0,05; 15}$", "$z_{0,05}$"],
+            answer: 0,
+            explanation: "Mức tin cậy $90\\%$ có $\\alpha = 0,10 \\implies \\alpha/2 = 0,05$ và $df = 15 - 1 = 14$."
+          },
+          {
+            id: 10, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Một mẫu cỡ $n = 49$ có $\\bar{x} = 70$, $\\sigma = 14$. Với $z_{0,025} = 1,96$, bán kính sai số ước lượng $\\mu$ là:",
+            options: ["$3,92$", "$1,96$", "$0,56$", "$7,84$"],
+            answer: 0,
+            explanation: "$\\varepsilon = 1,96 \\cdot \\frac{14}{\\sqrt{49}} = 1,96 \\cdot 2 = 3,92$."
+          },
+          {
+            id: 11, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Khoảng tin cậy $95\\%$ cho $\\mu$ là $[24,5; 35,5]$. Điểm ước lượng $\\bar{x}$ và bán kính sai số $\\varepsilon$ lần lượt là:",
+            options: ["$30,0$ và $5,5$", "$30,0$ và $11,0$", "$29,5$ và $5,5$", "$30,5$ và $5,0$"],
+            answer: 0,
+            explanation: "$\\bar{x} = (24,5 + 35,5)/2 = 30,0$ và $\\varepsilon = (35,5 - 24,5)/2 = 5,5$."
+          },
+          {
+            id: 12, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Khi ước lượng tỷ lệ $p$, nếu cỡ mẫu $n$ tăng lên $4$ lần (giữ nguyên $f$ và mức tin cậy), bán kính sai số $\\varepsilon$:",
+            options: ["Giảm một nửa", "Giảm $4$ lần", "Tăng gấp đôi", "Không đổi"],
+            answer: 0,
+            explanation: "$\\varepsilon = z_{\\alpha/2}\\sqrt{\\frac{f(1-f)}{n}}$ tỷ lệ nghịch với $\\sqrt{n}$."
+          },
+          {
+            id: 13, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Trong bài toán xác định cỡ mẫu ước lượng tỷ lệ $p$ với sai số tối đa $\\varepsilon$ khi chưa biết $p$, công thức là:",
+            options: ["$n \\ge \\frac{z_{\\alpha/2}^2 \\cdot 0,25}{\\varepsilon^2}$", "$n \\ge \\frac{z_{\\alpha/2} \\cdot 0,5}{\\varepsilon}$", "$n \\ge \\frac{z_{\\alpha/2}^2}{\\varepsilon}$", "$n \\ge \\frac{0,25 \\cdot \\varepsilon^2}{z_{\\alpha/2}^2}$"],
+            answer: 0,
+            explanation: "Thay $p(1-p) \\le 0,25$ vào bất đẳng thức $z_{\\alpha/2}\\sqrt{p(1-p)/n} \\le \\varepsilon$."
+          },
+          {
+            id: 14, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Mẫu cỡ $n = 250$ có $50$ sản phẩm đạt loại A. Tỷ lệ mẫu $f$ là:",
+            options: ["$0,2$", "$0,5$", "$0,25$", "$0,05$"],
+            answer: 0,
+            explanation: "$f = 50 / 250 = 0,2$."
+          },
+          {
+            id: 15, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Nếu khoảng tin cậy $95\\%$ cho $\\mu$ là $[9,2; 12,8]$, ta có bác bỏ $H_0: \\mu = 10$ trong kiểm định hai phía mức $\\alpha = 0,05$ không?",
+            options: ["Không, vì $10$ nằm trong khoảng tin cậy", "Có, vì $10$ khác $11$", "Có, vì độ rộng lớn hơn $2$", "Chưa đủ thông tin"],
+            answer: 0,
+            explanation: "$10 \\in [9,2; 12,8]$ nên chưa đủ cơ sở bác bỏ $H_0: \\mu = 10$ ở mức $5\\%$."
+          },
+          {
+            id: 16, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Khi muốn kiểm tra xem tuổi thọ trung bình có **thấp hơn** $1000$ giờ hay không, cặp giả thuyết đúng là:",
+            options: ["$H_0: \\mu \\ge 1000$, $H_1: \\mu < 1000$", "$H_0: \\mu = 1000$, $H_1: \\mu > 1000$", "$H_0: \\mu < 1000$, $H_1: \\mu \\ge 1000$", "$H_0: \\mu = 1000$, $H_1: \\mu \\neq 1000$"],
+            answer: 0,
+            explanation: "Mệnh đề cần chứng minh (thấp hơn $1000$) luôn được đặt ở đối thuyết $H_1$."
+          },
+          {
+            id: 17, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Nếu một kiểm định có lực kiểm định là $0,82$, xác suất mắc sai lầm loại II $\\beta$ bằng:",
+            options: ["$0,18$", "$0,82$", "$0,05$", "$0,09$"],
+            answer: 0,
+            explanation: "$\\beta = 1 - \\text{power} = 1 - 0,82 = 0,18$."
+          },
+          {
+            id: 18, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Trong kiểm định hai phía mức $\\alpha = 0,01$ với thống kê chuẩn tắc $Z$, giá trị tới hạn $z_{0,005}$ xấp xỉ:",
+            options: ["$2,58$", "$1,96$", "$1,645$", "$2,33$"],
+            answer: 0,
+            explanation: "Phân vị đuôi phải $0,005$ của $N(0, 1)$ là $2,576 \\approx 2,58$."
+          },
+          {
+            id: 19, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Kiểm định $H_0: \\mu = 50$ với $n = 16, \\sigma = 8, \\bar{x} = 46$. Giá trị thống kê $Z$ bằng:",
+            options: ["$-2$", "$2$", "$-0,5$", "$-4$"],
+            answer: 0,
+            explanation: "$Z = \\frac{46 - 50}{8/4} = \\frac{-4}{2} = -2$."
+          },
+          {
+            id: 20, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Kiểm định $H_0: p = 0,5$ với $n = 400$, $f = 0,55$. Giá trị thống kê $Z$ bằng:",
+            options: ["$2$", "$1$", "$0,5$", "$4$"],
+            answer: 0,
+            explanation: "$\\sqrt{0,5 \\cdot 0,5 / 400} = 0,025$, nên $Z = (0,55 - 0,50)/0,025 = 2$."
+          },
+          {
+            id: 21, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Khi so sánh hai trung bình của hai mẫu chuẩn độc lập có $n_1 = 8, n_2 = 12$ và $\\sigma_X = \\sigma_Y = \\sigma$ chưa biết, bậc tự do của phân phối Student $t$ là:",
+            options: ["$18$", "$19$", "$20$", "$7$"],
+            answer: 0,
+            explanation: "$df = n_1 + n_2 - 2 = 8 + 12 - 2 = 18$."
+          },
+          {
+            id: 22, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Nếu $p\\text{-value} = 0,03$, kết luận nào đúng?",
+            options: ["Bác bỏ $H_0$ ở mức $5\\%$, không bác bỏ ở mức $1\\%$", "Bác bỏ $H_0$ ở cả mức $5\\%$ và $1\\%$", "Không bác bỏ $H_0$ ở cả hai mức", "Chưa thể kết luận"],
+            answer: 0,
+            explanation: "Vì $0,01 < 0,03 < 0,05$ nên chỉ bác bỏ $H_0$ ở mức $5\\%$."
+          },
+          {
+            id: 23, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Hai mẫu có $n_1 = 50, f_1 = 0,4$ và $n_2 = 150, f_2 = 0,2$. Tỷ lệ gộp $\\hat{p}$ bằng:",
+            options: ["$0,25$", "$0,30$", "$0,20$", "$0,35$"],
+            answer: 0,
+            explanation: "$\\hat{p} = (50 \\cdot 0,4 + 150 \\cdot 0,2)/200 = (20 + 30)/200 = 0,25$."
+          },
+          {
+            id: 24, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Một kiểm định phía trái có $Z_{qs} = -1,2$. Ở mức $\\alpha = 0,05$ ($z_{0,05} = 1,645$), ta:",
+            options: ["Chưa đủ cơ sở bác bỏ $H_0$", "Bác bỏ $H_0$", "Chấp nhận $H_1$", "Đổi sang kiểm định phía phải"],
+            answer: 0,
+            explanation: "Miền bác bỏ là $Z < -1,645$; vì $-1,2 > -1,645$ nên chưa bác bỏ $H_0$."
+          },
+          {
+            id: 25, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Trong kiểm định so sánh hai trung bình có $\\sigma_1 = 6, \\sigma_2 = 8, n_1 = n_2 = 100$, độ lệch chuẩn của $\\bar{X}_1 - \\bar{X}_2$ là:",
+            options: ["$1$", "$10$", "$0,1$", "$14$"],
+            answer: 0,
+            explanation: "$\\sqrt{36/100 + 64/100} = \\sqrt{100/100} = 1$."
+          },
+          {
+            id: 26, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Khi bác bỏ $H_0$ trong một kiểm định thống kê mà thực tế $H_0$ lại đúng, ta đã mắc:",
+            options: ["Sai lầm loại I", "Sai lầm loại II", "Sai số làm tròn", "Sai số chọn mẫu có hệ thống"],
+            answer: 0,
+            explanation: "Bác bỏ nhầm $H_0$ đúng chính là sai lầm loại I."
+          },
+          {
+            id: 27, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Trong hồi quy tuyến tính đơn $Y = \\beta_0 + \\beta_1 X + \\varepsilon$, nếu $\\beta_1 > 0$ thì quan hệ giữa $X$ và $Y$ là:",
+            options: ["Đồng biến (tương quan dương)", "Nghịch biến (tương quan âm)", "Không có quan hệ tuyến tính", "Hằng số"],
+            answer: 0,
+            explanation: "Hệ số góc dương cho biết $X$ tăng thì giá trị trung bình của $Y$ tăng."
+          },
+          {
+            id: 28, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Nếu mẫu hồi quy đơn có $n = 16$ và $SSE = 28$, ước lượng $\\hat{\\sigma}^2$ bằng:",
+            options: ["$2$", "$1,75$", "$1,87$", "$4$"],
+            answer: 0,
+            explanation: "$\\hat{\\sigma}^2 = \\frac{SSE}{n - 2} = \\frac{28}{14} = 2$."
+          },
+          {
+            id: 29, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Cho mô hình hồi quy $\\hat{y} = 10 - 0,5x$. Khi $x$ tăng $6$ đơn vị thì $\\hat{y}$:",
+            options: ["Giảm $3$ đơn vị", "Tăng $3$ đơn vị", "Giảm $0,5$ đơn vị", "Tăng $7$ đơn vị"],
+            answer: 0,
+            explanation: "$\\Delta \\hat{y} = -0,5 \\cdot 6 = -3$."
+          },
+          {
+            id: 30, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Trong hồi quy đơn, nếu $R^2 = 0,81$ và $r < 0$, hệ số tương quan $r$ bằng:",
+            options: ["$-0,9$", "$0,9$", "$-0,81$", "$0,19$"],
+            answer: 0,
+            explanation: "$r = -\\sqrt{R^2} = -\\sqrt{0,81} = -0,9$."
+          },
+          {
+            id: 31, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Nếu $SSR = 150$ và $SST = 200$ thì hệ số xác định $R^2$ bằng:",
+            options: ["$0,75$", "$0,25$", "$0,50$", "$1,33$"],
+            answer: 0,
+            explanation: "$R^2 = \\frac{SSR}{SST} = \\frac{150}{200} = 0,75$."
+          },
+          {
+            id: 32, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Đường hồi quy OLS luôn thỏa mãn điều kiện nào đối với phần dư $e_i$?",
+            options: ["$\\sum e_i = 0$ và $\\sum x_i e_i = 0$", "$e_i = 0$ với mọi $i$", "$\\sum e_i^2 = 0$", "$\\sum e_i = n$"],
+            answer: 0,
+            explanation: "Hai phương trình chuẩn OLS cho $\\sum e_i = 0$ và $\\sum x_i e_i = 0$."
+          },
+          {
+            id: 33, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Cho $\\bar{x} = 8, \\bar{y} = 20$ và $\\hat{\\beta}_1 = 1,25$. Hệ số chặn $\\hat{\\beta}_0$ bằng:",
+            options: ["$10$", "$30$", "$12$", "$1,25$"],
+            answer: 0,
+            explanation: "$\\hat{\\beta}_0 = \\bar{y} - \\hat{\\beta}_1 \\bar{x} = 20 - 1,25(8) = 10$."
+          },
+          {
+            id: 34, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Nếu $S_{xy} = 90$ và $S_{xx} = 45$, hệ số góc $\\hat{\\beta}_1$ bằng:",
+            options: ["$2$", "$0,5$", "$45$", "$-2$"],
+            answer: 0,
+            explanation: "$\\hat{\\beta}_1 = 90 / 45 = 2$."
+          },
+          {
+            id: 35, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Khoảng dự báo cho $Y_0$ tại $x_0$ so với khoảng tin cậy cho $E(Y \\mid x_0)$ có cùng mức tin cậy thì:",
+            options: ["Luôn rộng hơn vì có thêm phương sai cá thể $\\hat{\\sigma}^2$", "Luôn hẹp hơn", "Bằng nhau tại $x_0 = \\bar{x}$", "Không phụ thuộc cỡ mẫu $n$"],
+            answer: 0,
+            explanation: "Khoảng dự báo tính cả sai số dự báo của một quan sát đơn lẻ nên luôn rộng hơn."
+          },
+          {
+            id: 36, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Khi ước lượng $\\beta_1$ trong hồi quy đơn với $n = 25$, giá trị tới hạn $t_{\\alpha/2, n-2}$ có bậc tự do là:",
+            options: ["$23$", "$24$", "$25$", "$22$"],
+            answer: 0,
+            explanation: "$df = n - 2 = 25 - 2 = 23$."
+          },
+          {
+            id: 37, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Cho đường hồi quy $\\hat{y} = 3,5 + 1,5x$. Tại $x = 6$, giá trị $\\hat{y}$ bằng:",
+            options: ["$12,5$", "$9,0$", "$5,0$", "$11,5$"],
+            answer: 0,
+            explanation: "$\\hat{y} = 3,5 + 1,5(6) = 12,5$."
+          },
+          {
+            id: 38, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Nếu $SSE = 0$ trong một mô hình hồi quy tuyến tính đơn (với $SST > 0$), giá trị $R^2$ bằng:",
+            options: ["$1$", "$0$", "$0,5$", "$-1$"],
+            answer: 0,
+            explanation: "$R^2 = 1 - SSE/SST = 1 - 0 = 1$, mọi điểm nằm đúng trên đường thẳng hồi quy."
+          },
+          {
+            id: 39, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Khoảng tin cậy cho $\\sigma^2$ trong hồi quy đơn với $n = 10$ sử dụng phân vị của phân phối:",
+            options: ["$\\chi^2_8$", "$\\chi^2_9$", "$t_8$", "$N(0, 1)$"],
+            answer: 0,
+            explanation: "Bậc tự do của $\\chi^2$ trong hồi quy đơn là $n - 2 = 10 - 2 = 8$."
+          },
+          {
+            id: 40, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Cho $S_{xx} = 100$ và $\\hat{\\sigma}^2 = 16$. Sai số chuẩn $SE(\\hat{\\beta}_1)$ bằng:",
+            options: ["$0,4$", "$0,16$", "$4$", "$2,5$"],
+            answer: 0,
+            explanation: "$SE(\\hat{\\beta}_1) = \\sqrt{16 / 100} = 4 / 10 = 0,4$."
+          }
+        ]
+      },
+            de38: {
+        title: "Đề 38 — Ma trận & Đại số tuyến tính (25 TN + 8 TLN · 60 phút)",
+        duration: 60,
+        questions: [
+          // --- PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN (25 CÂU - TĂNG BẪY) ---
+          {
+            id: 1, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.2,
+            question: "Cho $A, B$ vuông cấp $n$ thỏa mãn $A^2 = A$ và $B^2 = B$ (ma trận lũy đẳng). Khẳng định nào **không** nhất thiết đúng?",
+            options: ["$(A + B)^2 = A + B$", "$\\det(A) \\in \\{0, 1\\}$", "$(I_n - A)^2 = I_n - A$", "Các giá trị riêng của $A$ thuộc $\\{0, 1\\}$"],
+            answer: 0,
+            explanation: "$(A + B)^2 = A^2 + AB + BA + B^2 = A + B + AB + BA$; chỉ bằng $A + B$ khi $AB + BA = 0$."
+          },
+          {
+            id: 2, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.2,
+            question: "Cho $A$ vuông cấp $n$ thỏa mãn $A^2 - 5A + 2I_n = 0$. Ma trận nghịch đảo $A^{-1}$ bằng:",
+            options: ["$\\frac{1}{2}(5I_n - A)$", "$5I_n - A$", "$\\frac{1}{2}(A - 5I_n)$", "$A$ không khả nghịch"],
+            answer: 0,
+            explanation: "$A(5I_n - A) = 2I_n \\implies A \\cdot \\frac{1}{2}(5I_n - A) = I_n$."
+          },
+          {
+            id: 3, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.2,
+            question: "Cho $A$ vuông cấp $3$ có $\\det(A) = 2$. Giá trị của $\\det\\big((-A)^* (2A)^{-1}\\big)$ là:",
+            options: ["$\\frac{1}{4}$", "$-\\frac{1}{4}$", "$\\frac{1}{2}$", "$4$"],
+            answer: 0,
+            explanation: "$\\det(-A) = (-1)^3 \\cdot 2 = -2$, nên $\\det((-A)^*) = (-2)^2 = 4$. Còn $\\det(2A) = 2^3 \\cdot 2 = 16$, nên kết quả là $4/16 = 1/4$."
+          },
+          {
+            id: 4, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.2,
+            question: "Cho $A$ cỡ $3 \\times 5$ và $B$ cỡ $5 \\times 3$. Khẳng định nào **luôn đúng** về ma trận $BA$?",
+            options: ["$BA$ vuông cấp $5$ và $\\det(BA) = 0$", "$BA$ vuông cấp $3$", "$BA$ luôn khả nghịch", "$\\operatorname{rank}(BA) = 5$"],
+            answer: 0,
+            explanation: "$BA$ có cỡ $5 \\times 5$, nhưng $\\operatorname{rank}(BA) \\le \\min(\\operatorname{rank} B, \\operatorname{rank} A) \\le 3 < 5$, nên $\\det(BA) = 0$."
+          },
+          {
+            id: 5, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.2,
+            question: "Cho ma trận $A = \\begin{pmatrix} 7 & 2 & 0 \\\\ 0 & 7 & 0 \\\\ 0 & 0 & 7 \\end{pmatrix}$. Số chiều của không gian riêng $E_7$ là:",
+            options: ["$2$", "$1$", "$3$", "$0$"],
+            answer: 0,
+            explanation: "$A - 7I_3$ chỉ có $1$ phần tử khác $0$ nên $\\operatorname{rank}(A - 7I_3) = 1 \\implies \\dim E_7 = 3 - 1 = 2$."
+          },
+          {
+            id: 6, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.2,
+            question: "Cho $A$ vuông thực cấp $3$ có đa thức đặc trưng $p(\\lambda) = -(\\lambda - 1)(\\lambda - 3)^2$. Để $A$ chéo hóa được thì điều kiện cần và đủ là:",
+            options: ["$\\operatorname{rank}(A - 3I_3) = 1$", "$\\operatorname{rank}(A - 3I_3) = 2$", "$\\det(A) = 9$", "$\\operatorname{tr}(A) = 7$"],
+            answer: 0,
+            explanation: "Giá trị riêng $\\lambda = 3$ có bội đại số $2$, nên $A$ chéo hóa được khi và chỉ khi bội hình học bằng $2$, tức $3 - \\operatorname{rank}(A - 3I_3) = 2 \\iff \\operatorname{rank}(A - 3I_3) = 1$."
+          },
+          {
+            id: 7, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.2,
+            question: "Cho hệ tuyến tính $AX = B$ với $A$ cỡ $4 \\times 5$. Biết $\\operatorname{rank}(A) = \\operatorname{rank}(\\overline{A}) = 3$. Số ẩn tự do của hệ là:",
+            options: ["$2$", "$1$", "$3$", "$0$"],
+            answer: 0,
+            explanation: "Số ẩn tự do bằng $n - \\operatorname{rank}(A) = 5 - 3 = 2$."
+          },
+          {
+            id: 8, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.2,
+            question: "Cho $A$ vuông cấp $n$ có tổng các phần tử trên mỗi hàng đều bằng $3$. Khẳng định nào **luôn đúng**?",
+            options: ["$3$ là một giá trị riêng của $A$", "$\\det(A) = 3^n$", "$\\operatorname{tr}(A) = 3n$", "$A - 3I_n = 0_n$"],
+            answer: 0,
+            explanation: "Với vectơ $e = (1, 1, \\dots, 1)^T \\neq 0$, ta có $Ae = 3e$, nên $3$ là một giá trị riêng của $A$."
+          },
+          {
+            id: 9, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.2,
+            question: "Cho $A = \\begin{pmatrix} 1 & 0 \\\\ -3 & 1 \\end{pmatrix}$. Giá trị của $A^8$ là:",
+            options: [
+              "$\\begin{pmatrix} 1 & 0 \\\\ -24 & 1 \\end{pmatrix}$",
+              "$\\begin{pmatrix} 1 & 0 \\\\ 24 & 1 \\end{pmatrix}$",
+              "$\\begin{pmatrix} 1 & 0 \\\\ -3 & 1 \\end{pmatrix}$",
+              "$\\begin{pmatrix} 8 & 0 \\\\ -24 & 8 \\end{pmatrix}$"
+            ],
+            answer: 0,
+            explanation: "$A = I - 3N$ với $N^2 = 0$, nên $A^8 = I - 8(3N) = I - 24N$."
+          },
+          {
+            id: 10, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.2,
+            question: "Trong $\\mathbb{R}^n$, cho hai vectơ đơn vị $u, v$ trực giao nhau. Giá trị của $\\|u + 2v\\|^2$ là:",
+            options: ["$5$", "$9$", "$3$", "$1$"],
+            answer: 0,
+            explanation: "$\\|u + 2v\\|^2 = \\|u\\|^2 + 4\\|v\\|^2 = 1 + 4 = 5$."
+          },
+          {
+            id: 11, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.2,
+            question: "Cho $A$ là ma trận đối xứng thực cấp $3$ có các giá trị riêng là $0, 2, 5$. Dạng toàn phương $q(X) = X^T A X$ là:",
+            options: ["Nửa xác định dương", "Xác định dương", "Không xác định dấu", "Nửa xác định âm"],
+            answer: 0,
+            explanation: "Mọi giá trị riêng $\\ge 0$ và có giá trị riêng $0$ nên nửa xác định dương."
+          },
+          {
+            id: 12, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.2,
+            question: "Cho dạng toàn phương $q(x, y, z) = -x^2 - 2xy - y^2$. Xét trong $\\mathbb{R}^3$, dạng toàn phương này là:",
+            options: ["Nửa xác định âm", "Xác định âm", "Không xác định dấu", "Nửa xác định dương"],
+            answer: 0,
+            explanation: "$q(x, y, z) = -(x + y)^2 \\le 0$ với mọi $(x, y, z)$, và bằng $0$ tại $(1, -1, 0) \\neq (0, 0, 0)$."
+          },
+          {
+            id: 13, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.2,
+            question: "Ma trận $A$ đối xứng thực cấp $3$ có $\\Delta_1 = -1, \\Delta_2 = -2, \\Delta_3 = -3$. Dạng toàn phương $q(X) = X^T A X$ là:",
+            options: ["Không xác định dấu", "Xác định âm", "Xác định dương", "Nửa xác định âm"],
+            answer: 0,
+            explanation: "Không thỏa tiêu chuẩn xác định dương ($\\Delta_1 < 0$) cũng không thỏa xác định âm ($\\Delta_2 < 0$)."
+          },
+          {
+            id: 14, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.2,
+            question: "Nếu $Q$ là ma trận trực giao cấp $n$ thì $Q^{-1}$ luôn:",
+            options: ["Bằng $Q^T$ và trực giao", "Đối xứng", "Phản đối xứng", "Có định thức bằng $0$"],
+            answer: 0,
+            explanation: "Theo định nghĩa, $Q^T Q = I_n \\implies Q^{-1} = Q^T$, và $(Q^T)^T Q^T = I_n$."
+          },
+          {
+            id: 15, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.2,
+            question: "Hai ma trận vuông cùng cấp $A, B$ đồng dạng thì đại lượng nào sau đây **không** nhất thiết bằng nhau?",
+            options: ["Các vectơ riêng", "Định thức", "Vết", "Đa thức đặc trưng"],
+            answer: 0,
+            explanation: "Hai ma trận đồng dạng có cùng đa thức đặc trưng, vết, định thức và giá trị riêng, nhưng vectơ riêng bị biến đổi bởi ma trận chuyển cơ sở $P$."
+          },
+          {
+            id: 16, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.2,
+            question: "Cho $A$ là ma trận vuông cấp $n$ đối xứng ($A^T = A$). Với mọi $x, y \\in \\mathbb{R}^n$, ta luôn có:",
+            options: ["$(Ax) \\cdot y = x \\cdot (Ay)$", "$Ax = y$", "$\\|Ax\\| = \\|x\\|$", "$Ax \\cdot x > 0$"],
+            answer: 0,
+            explanation: "$(Ax)^T y = x^T A^T y = x^T A y = x \\cdot (Ay)$."
+          },
+          {
+            id: 17, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.2,
+            question: "Cho ma trận $A$ vuông cấp $3$ có $\\det(A) = -4$. Nếu thay hàng 2 bằng (hàng 2 cộng $5$ lần hàng 1), định thức mới là:",
+            options: ["$-4$", "$-20$", "$4$", "$1$"],
+            answer: 0,
+            explanation: "Phép cộng bội một hàng vào hàng khác không làm thay đổi định thức."
+          },
+          {
+            id: 18, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.2,
+            question: "Trong $\\mathbb{R}^n$, mọi hệ gồm $n$ vectơ độc lập tuyến tính đều:",
+            options: ["Là một cơ sở của $\\mathbb{R}^n$", "Là hệ trực chuẩn", "Chứa vectơ không", "Có hạng nhỏ hơn $n$"],
+            answer: 0,
+            explanation: "Trong không gian $n$ chiều, mọi hệ $n$ vectơ độc lập tuyến tính tự động là một cơ sở."
+          },
+          {
+            id: 19, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.2,
+            question: "Cho $A$ vuông cấp $n$ có $\\lambda = 4$ là giá trị riêng. Khi đó $A^2 - 16I_n$:",
+            options: ["Suy biến", "Khả nghịch", "Bằng $0_n$", "Có định thức bằng $16$"],
+            answer: 0,
+            explanation: "$4^2 - 16 = 0$ là giá trị riêng của $A^2 - 16I_n$ nên $\\det(A^2 - 16I_n) = 0$."
+          },
+          {
+            id: 20, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.2,
+            question: "Cho ma trận khối $M = \\begin{pmatrix} 3I_2 & C \\\\ 0 & -I_3 \\end{pmatrix}$. Giá trị của $\\det(M)$ bằng:",
+            options: ["$-9$", "$9$", "$-3$", "$3$"],
+            answer: 0,
+            explanation: "$\\det(3I_2) = 3^2 = 9$, $\\det(-I_3) = (-1)^3 = -1$, nên $\\det(M) = 9 \\cdot (-1) = -9$."
+          },
+          {
+            id: 21, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.2,
+            question: "Cho $A$ vuông cấp $2$ có $\\operatorname{tr}(A) = 6$ và $\\det(A) = 9$. Khi đó $A$ thỏa mãn:",
+            options: ["$(A - 3I_2)^2 = 0_2$", "$A = 3I_2$ bắt buộc", "$A^2 = 9I_2$", "$A$ suy biến"],
+            answer: 0,
+            explanation: "Đa thức đặc trưng $p(\\lambda) = \\lambda^2 - 6\\lambda + 9 = (\\lambda - 3)^2$, theo Cayley–Hamilton thì $(A - 3I_2)^2 = 0_2$."
+          },
+          {
+            id: 22, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.2,
+            question: "Trong $\\mathbb{R}^n$, nếu $u \\cdot v = \\|u\\|\\|v\\|$ (với $u, v \\neq 0$) thì:",
+            options: ["$u$ và $v$ cùng hướng", "$u$ và $v$ trực giao", "$u$ và $v$ ngược hướng", "$\\|u\\| = \\|v\\|$"],
+            answer: 0,
+            explanation: "$\\cos\\theta = 1 \\implies \\theta = 0^\\circ$, nên hai vectơ cùng hướng."
+          },
+          {
+            id: 23, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.2,
+            question: "Cho $A$ là ma trận đối xứng thực xác định âm cấp $2$. Khẳng định nào sau đây **đúng**?",
+            options: ["$\\operatorname{tr}(A) < 0$ và $\\det(A) > 0$", "$\\operatorname{tr}(A) < 0$ và $\\det(A) < 0$", "$\\operatorname{tr}(A) > 0$ và $\\det(A) > 0$", "$\\det(A) = 0$"],
+            answer: 0,
+            explanation: "Hai giá trị riêng đều âm nên tổng ($\\operatorname{tr} A$) âm và tích ($\\det A$) dương."
+          },
+          {
+            id: 24, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.2,
+            question: "Trong $\\mathbb{R}^3$, cho hệ trực chuẩn $\\{u_1, u_2, u_3\\}$. Nếu $v = u_1 + 2u_2 - 2u_3$ thì $v \\cdot u_2$ bằng:",
+            options: ["$2$", "$1$", "$-2$", "$3$"],
+            answer: 0,
+            explanation: "Với hệ trực chuẩn, tích vô hướng $v \\cdot u_2$ chính là tọa độ thứ $2$ của $v$."
+          },
+          {
+            id: 25, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.2,
+            question: "Cho $A = \\begin{pmatrix} 1 & 2 \\\\ 0 & 4 \\end{pmatrix}$. Giá trị của $\\operatorname{tr}(A^{-1})$ là:",
+            options: ["$\\frac{5}{4}$", "$5$", "$\\frac{1}{4}$", "$\\frac{3}{4}$"],
+            answer: 0,
+            explanation: "Hai giá trị riêng của $A$ là $1$ và $4$, nên giá trị riêng của $A^{-1}$ là $1$ và $1/4$; tổng vết là $5/4$."
+          },
+
+          // --- PHẦN II: TRẮC NGHIỆM TRẢ LỜI NGẮN (8 CÂU - TĂNG ĐỘ KHÓ) ---
+          {
+            id: 26, section: "PHẦN II: TRẮC NGHIỆM TRẢ LỜI NGẮN", type: "short", points: 0.625,
+            question: "Cho $A$ vuông cấp $3$ có $\\det(A) = -2$. Tính giá trị của $\\det\\big(3 A^* (A^T)^{-1}\\big)$.",
+            answer: "-54",
+            explanation: "$\\det(A^*) = (-2)^2 = 4$, $\\det((A^T)^{-1}) = -1/2$, nên $\\det(3 A^* (A^T)^{-1}) = 3^3 \\cdot 4 \\cdot (-1/2) = 27 \\cdot (-2) = -54$."
+          },
+          {
+            id: 27, section: "PHẦN II: TRẮC NGHIỆM TRẢ LỜI NGẮN", type: "short", points: 0.625,
+            question: "Cho ma trận $A = \\begin{pmatrix} 1 & 1 & 2 \\\\ 2 & 3 & 5 \\\\ 4 & 5 & m \\end{pmatrix}$. Tìm $m$ để $\\det(A) = 0$.",
+            answer: "9",
+            explanation: "Hàng 3 trừ (2 lần Hàng 1 + Hàng 2) được $(0, 0, m - 9)$, nên $\\det(A) = m - 9 = 0 \\implies m = 9$."
+          },
+          {
+            id: 28, section: "PHẦN II: TRẮC NGHIỆM TRẢ LỜI NGẮN", type: "short", points: 0.625,
+            question: "Cho $A$ vuông cấp $2$ có hai giá trị riêng là $-1$ và $4$. Tính $\\operatorname{tr}(A^2 - 2A)$.",
+            answer: "11",
+            explanation: "Giá trị riêng của $A^2 - 2A$ là $(-1)^2 - 2(-1) = 3$ và $4^2 - 2(4) = 8$. Tổng vết bằng $3 + 8 = 11$."
+          },
+          {
+            id: 29, section: "PHẦN II: TRẮC NGHIỆM TRẢ LỜI NGẮN", type: "short", points: 0.625,
+            question: "Cho hệ $\\begin{cases} x + y + 2z = 4 \\\\ 2x - y + z = 2 \\\\ 3x + mz = 6 \\end{cases}$. Tìm $m$ để phương trình 3 là tổng của hai phương trình đầu.",
+            answer: "3",
+            explanation: "Cộng PT1 và PT2 được $3x + 3z = 6$, đối chiếu với PT3 suy ra $m = 3$."
+          },
+          {
+            id: 30, section: "PHẦN II: TRẮC NGHIỆM TRẢ LỜI NGẮN", type: "short", points: 0.625,
+            question: "Cho $A$ vuông cấp $3$ có các giá trị riêng là $1, -2, 4$. Tính $\\det(A + 2I_3)$.",
+            answer: "0",
+            explanation: "Vì $-2$ là giá trị riêng của $A$ nên $\\det(A + 2I_3) = 0$."
+          },
+          {
+            id: 31, section: "PHẦN II: TRẮC NGHIỆM TRẢ LỜI NGẮN", type: "short", points: 0.625,
+            question: "Cho dạng toàn phương $q(x, y) = 9x^2 + 2mxy + 4y^2$. Có bao nhiêu số nguyên $m$ để $q$ xác định dương?",
+            answer: "11",
+            explanation: "$\\Delta_1 = 9 > 0$ và $\\Delta_2 = 36 - m^2 > 0 \\iff -6 < m < 6$. Các số nguyên từ $-5$ đến $5$ có $11$ giá trị."
+          },
+          {
+            id: 32, section: "PHẦN II: TRẮC NGHIỆM TRẢ LỜI NGẮN", type: "short", points: 0.625,
+            question: "Cho $u = (2, -1, 3)$ và $v = (2, 1, -3)$ trong $\\mathbb{R}^3$. Tính $\\|u + v\\|^2$.",
+            answer: "16",
+            explanation: "$u + v = (4, 0, 0) \\implies \\|u + v\\|^2 = 4^2 + 0^2 + 0^2 = 16$."
+          },
+          {
+            id: 33, section: "PHẦN II: TRẮC NGHIỆM TRẢ LỜI NGẮN", type: "short", points: 0.625,
+            question: "Cho $A = \\operatorname{diag}(2, -1, 3)$. Tính $\\det(A^2 + I_3)$.",
+            answer: "100",
+            explanation: "$A^2 + I_3 = \\operatorname{diag}(5, 2, 10) \\implies \\det(A^2 + I_3) = 5 \\cdot 2 \\cdot 10 = 100$."
+          }
+        ]
+      },
+            de39: {
+        title: "Đề 39 — Ma trận & Đại số tuyến tính (25 TN + 8 TLN · 60 phút)",
+        duration: 60,
+        questions: [
+          // --- PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN (25 CÂU - TĂNG BẪY) ---
+          {
+            id: 1, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.2,
+            question: "Cho $A, B$ vuông cấp $n$ thỏa mãn $A^3 = 0_n$. Khẳng định nào **đúng** về ma trận $I_n - A$?",
+            options: ["Khả nghịch và $(I_n - A)^{-1} = I_n + A + A^2$", "Không khả nghịch", "Lũy linh bậc 3", "Có định thức bằng $0$"],
+            answer: 0,
+            explanation: "$(I_n - A)(I_n + A + A^2) = I_n - A^3 = I_n$, nên $I_n - A$ luôn khả nghịch với nghịch đảo $I_n + A + A^2$."
+          },
+          {
+            id: 2, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.2,
+            question: "Cho $A$ vuông cấp $n$ thỏa mãn $A^2 + 3A - I_n = 0$. Ma trận nghịch đảo $A^{-1}$ bằng:",
+            options: ["$A + 3I_n$", "$3I_n - A$", "$-A - 3I_n$", "$A$ không khả nghịch"],
+            answer: 0,
+            explanation: "$A(A + 3I_n) = I_n$, nên $A^{-1} = A + 3I_n$."
+          },
+          {
+            id: 3, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.2,
+            question: "Cho $A$ vuông cấp $3$ có $\\det(A) = -1$. Giá trị của $\\det\\big(2 A^* A^{-1}\\big)$ là:",
+            options: ["$-8$", "$8$", "$-2$", "$2$"],
+            answer: 0,
+            explanation: "$\\det(A^*) = (-1)^2 = 1$, $\\det(A^{-1}) = -1$, nên $\\det(2 A^* A^{-1}) = 2^3 \\cdot 1 \\cdot (-1) = -8$."
+          },
+          {
+            id: 4, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.2,
+            question: "Cho $A, B$ vuông cấp $n$ thỏa mãn $AB = I_n$. Khẳng định nào **sai**?",
+            options: ["$A$ và $B$ phải là ma trận đối xứng", "$BA = I_n$", "$\\det(A)\\det(B) = 1$", "$\\operatorname{rank}(B) = n$"],
+            answer: 0,
+            explanation: "Với ma trận vuông, $AB = I_n$ suy ra $BA = I_n$ và cả hai khả nghịch, nhưng không bắt buộc phải đối xứng."
+          },
+          {
+            id: 5, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.2,
+            question: "Cho ma trận $A = \\begin{pmatrix} -2 & 1 & 0 \\\\ 0 & -2 & 1 \\\\ 0 & 0 & -2 \\end{pmatrix}$. Số bội đại số và bội hình học của $\\lambda = -2$ lần lượt là:",
+            options: ["$3$ và $1$", "$3$ và $2$", "$3$ và $3$", "$1$ và $3$"],
+            answer: 0,
+            explanation: "$A + 2I_3$ có hạng $2$, nên bội hình học là $3 - 2 = 1$, trong khi bội đại số là $3$."
+          },
+          {
+            id: 6, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.2,
+            question: "Cho $A$ vuông cấp $2$ có đa thức đặc trưng $p(\\lambda) = \\lambda^2 - 4\\lambda + 5$. Trên $\\mathbb{R}$, ma trận $A$:",
+            options: ["Không có giá trị riêng thực và không chéo hóa được trên $\\mathbb{R}$", "Có hai giá trị riêng thực phân biệt", "Có giá trị riêng kép $\\lambda = 2$", "Suy biến"],
+            answer: 0,
+            explanation: "Biệt thức $\\Delta = 16 - 20 = -4 < 0$, nên không có nghiệm thực."
+          },
+          {
+            id: 7, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.2,
+            question: "Cho hệ tuyến tính $AX = B$ với $A$ cỡ $4 \\times 6$. Biết hệ có nghiệm, số ẩn tự do tối thiểu của hệ là:",
+            options: ["$2$", "$4$", "$0$", "$1$"],
+            answer: 0,
+            explanation: "$\\operatorname{rank}(A) \\le 4 \\implies n - \\operatorname{rank}(A) \\ge 6 - 4 = 2$."
+          },
+          {
+            id: 8, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.2,
+            question: "Cho $A$ vuông cấp $n$ có tổng các phần tử trên mỗi cột đều bằng $-2$. Khẳng định nào **luôn đúng**?",
+            options: ["$-2$ là một giá trị riêng của $A$", "$\\det(A) = (-2)^n$", "$\\operatorname{tr}(A) = -2n$", "$A$ đối xứng"],
+            answer: 0,
+            explanation: "Tổng mỗi hàng của $A^T$ bằng $-2$ nên $-2$ là giá trị riêng của $A^T$, do đó cũng là giá trị riêng của $A$."
+          },
+          {
+            id: 9, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.2,
+            question: "Cho $A = \\begin{pmatrix} 1 & -2 \\\\ 0 & 1 \\end{pmatrix}$. Giá trị của $A^{10}$ là:",
+            options: [
+              "$\\begin{pmatrix} 1 & -20 \\\\ 0 & 1 \\end{pmatrix}$",
+              "$\\begin{pmatrix} 1 & 20 \\\\ 0 & 1 \\end{pmatrix}$",
+              "$\\begin{pmatrix} 1 & 1024 \\\\ 0 & 1 \\end{pmatrix}$",
+              "$\\begin{pmatrix} 10 & -20 \\\\ 0 & 10 \\end{pmatrix}$"
+            ],
+            answer: 0,
+            explanation: "$A = I - 2N$ với $N^2 = 0$, nên $A^{10} = I - 10(2N) = I - 20N$."
+          },
+          {
+            id: 10, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.2,
+            question: "Trong $\\mathbb{R}^n$, nếu $u$ và $v$ trực giao và $\\|u\\| = 3, \\|v\\| = 4$, thì $\\|u - v\\|$ bằng:",
+            options: ["$5$", "$1$", "$7$", "$25$"],
+            answer: 0,
+            explanation: "$\\|u - v\\|^2 = \\|u\\|^2 + \\|v\\|^2 = 9 + 16 = 25 \\implies \\|u - v\\| = 5$."
+          },
+          {
+            id: 11, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.2,
+            question: "Cho $A$ đối xứng thực cấp $2$ có $\\det(A) = -6$ và $\\operatorname{tr}(A) = 1$. Dạng toàn phương $q(X) = X^T A X$ là:",
+            options: ["Không xác định dấu", "Xác định dương", "Xác định âm", "Nửa xác định dương"],
+            answer: 0,
+            explanation: "Tích hai giá trị riêng bằng $-6 < 0$ nên hai giá trị riêng trái dấu ($3$ và $-2$)."
+          },
+          {
+            id: 12, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.2,
+            question: "Cho dạng toàn phương $q(x, y, z) = 3x^2 + 5y^2 + z^2$. Khẳng định nào đúng?",
+            options: ["Xác định dương", "Nửa xác định dương", "Không xác định dấu", "Xác định âm"],
+            answer: 0,
+            explanation: "Mọi hệ số trên dạng chính tắc đều dương nghiêm ngặt ($3, 5, 1 > 0$)."
+          },
+          {
+            id: 13, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.2,
+            question: "Ma trận $A$ đối xứng thực cấp $3$ có $\\Delta_1 = -3, \\Delta_2 = 4, \\Delta_3 = -2$. Dạng toàn phương $q(X) = X^T A X$ là:",
+            options: ["Xác định âm", "Xác định dương", "Không xác định dấu", "Nửa xác định âm"],
+            answer: 0,
+            explanation: "Các định thức con chính đan dấu: $\\Delta_1 < 0, \\Delta_2 > 0, \\Delta_3 < 0$, thỏa tiêu chuẩn Sylvester xác định âm."
+          },
+          {
+            id: 14, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.2,
+            question: "Cho $Q$ là ma trận trực giao cấp $n$. Khi đó $\\det(Q^2)$ luôn bằng:",
+            options: ["$1$", "$-1$", "$\\pm 1$", "$0$"],
+            answer: 0,
+            explanation: "$\\det(Q) = \\pm 1 \\implies \\det(Q^2) = (\\det Q)^2 = 1$."
+          },
+          {
+            id: 15, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.2,
+            question: "Nếu $A$ và $B$ đồng dạng ($B = P^{-1}AP$), thì $\\operatorname{tr}(B - A)$ bằng:",
+            options: ["$0$", "$1$", "$\\operatorname{tr}(P)$", "Chưa xác định"],
+            answer: 0,
+            explanation: "Hai ma trận đồng dạng có cùng vết nên $\\operatorname{tr}(B) = \\operatorname{tr}(A) \\implies \\operatorname{tr}(B - A) = 0$."
+          },
+          {
+            id: 16, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.2,
+            question: "Cho $A$ là ma trận vuông cấp $5$ phản đối xứng thực ($A^T = -A$). Khẳng định nào **luôn đúng**?",
+            options: ["$\\det(A) = 0$", "$\\det(A) = 1$", "$A$ khả nghịch", "$\\operatorname{tr}(A) = 5$"],
+            answer: 0,
+            explanation: "Ma trận phản đối xứng cấp lẻ luôn suy biến ($\\det A = 0$)."
+          },
+          {
+            id: 17, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.2,
+            question: "Cho ma trận $A$ vuông cấp $4$ có $\\det(A) = 3$. Giá trị của $\\det(-A)$ là:",
+            options: ["$3$", "$-3$", "$81$", "$-81$"],
+            answer: 0,
+            explanation: "$\\det(-A) = (-1)^4 \\det(A) = 1 \\cdot 3 = 3$."
+          },
+          {
+            id: 18, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.2,
+            question: "Trong $\\mathbb{R}^3$, hệ vectơ nào sau đây chắc chắn **phụ thuộc tuyến tính**?",
+            options: ["Hệ gồm $4$ vectơ bất kỳ", "Hệ gồm $2$ vectơ khác $0$", "Hệ gồm $3$ vectơ trực chuẩn", "Hệ chuẩn tắc $\\{e_1, e_2, e_3\\}$"],
+            answer: 0,
+            explanation: "Số vectơ lớn hơn số chiều không gian ($4 > 3$) nên luôn phụ thuộc tuyến tính."
+          },
+          {
+            id: 19, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.2,
+            question: "Cho $A$ vuông cấp $n$ có $\\lambda = -1$ là giá trị riêng. Khi đó $A^2 - I_n$:",
+            options: ["Suy biến", "Khả nghịch", "Bằng $0_n$", "Có định thức bằng $(-1)^n$"],
+            answer: 0,
+            explanation: "$(-1)^2 - 1 = 0$ là giá trị riêng của $A^2 - I_n$ nên $\\det(A^2 - I_n) = 0$."
+          },
+          {
+            id: 20, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.2,
+            question: "Cho ma trận khối $M = \\begin{pmatrix} 2I_3 & C \\\\ 0 & 4I_2 \\end{pmatrix}$. Giá trị của $\\det(M)$ bằng:",
+            options: ["$128$", "$32$", "$16$", "$8$"],
+            answer: 0,
+            explanation: "$\\det(2I_3) = 2^3 = 8$, $\\det(4I_2) = 4^2 = 16$, nên $\\det(M) = 8 \\cdot 16 = 128$."
+          },
+          {
+            id: 21, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.2,
+            question: "Cho $A$ vuông cấp $2$ có $\\operatorname{tr}(A) = -2$ và $\\det(A) = 1$. Khi đó $A$ thỏa mãn:",
+            options: ["$(A + I_2)^2 = 0_2$", "$A = -I_2$ bắt buộc", "$A^2 = I_2$", "$A$ suy biến"],
+            answer: 0,
+            explanation: "Đa thức đặc trưng $p(\\lambda) = \\lambda^2 + 2\\lambda + 1 = (\\lambda + 1)^2$, theo Cayley–Hamilton thì $(A + I_2)^2 = 0_2$."
+          },
+          {
+            id: 22, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.2,
+            question: "Trong $\\mathbb{R}^n$, nếu $u$ và $v$ trực giao thì đẳng thức nào **đúng**?",
+            options: ["$\\|u + v\\|^2 = \\|u\\|^2 + \\|v\\|^2$", "$\\|u + v\\| = \\|u\\| + \\|v\\|$", "$u + v = 0$", "$\\|u - v\\| = 0$"],
+            answer: 0,
+            explanation: "Đây là định lý Pythagoras trong không gian Euclid $\\mathbb{R}^n$."
+          },
+          {
+            id: 23, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.2,
+            question: "Cho $A$ vuông cấp $n$ đối xứng thực. Nếu mọi giá trị riêng của $A$ đều bằng $1$ thì $A$ là:",
+            options: ["$I_n$", "$0_n$", "$-I_n$", "Ma trận phản đối xứng"],
+            answer: 0,
+            explanation: "Ma trận đối xứng thực luôn chéo hóa được trực giao: $A = Q I_n Q^T = I_n$."
+          },
+          {
+            id: 24, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.2,
+            question: "Nếu $\\{u_1, u_2, u_3\\}$ là một cơ sở trực chuẩn của $\\mathbb{R}^3$ và $v = 3u_1 - 4u_2$, thì $\\|v\\|$ bằng:",
+            options: ["$5$", "$7$", "$1$", "$25$"],
+            answer: 0,
+            explanation: "$\\|v\\| = \\sqrt{3^2 + (-4)^2 + 0^2} = \\sqrt{25} = 5$."
+          },
+          {
+            id: 25, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.2,
+            question: "Cho $A = \\begin{pmatrix} 5 & 0 \\\\ 0 & -1 \\end{pmatrix}$. Giá trị của $\\det(A^{-1})$ là:",
+            options: ["$-\\frac{1}{5}$", "$-5$", "$\\frac{1}{5}$", "$5$"],
+            answer: 0,
+            explanation: "$\\det(A^{-1}) = \\frac{1}{\\det(A)} = \\frac{1}{-5} = -\\frac{1}{5}$."
+          },
+
+          // --- PHẦN II: TRẮC NGHIỆM TRẢ LỜI NGẮN (8 CÂU - TĂNG ĐỘ KHÓ) ---
+          {
+            id: 26, section: "PHẦN II: TRẮC NGHIỆM TRẢ LỜI NGẮN", type: "short", points: 0.625,
+            question: "Cho $A$ vuông cấp $3$ có $\\det(A) = 2$. Tính giá trị của $\\det\\big(A^* (2A^T)^{-1}\\big)$.",
+            answer: "1/4",
+            explanation: "$\\det(A^*) = 2^2 = 4$, $\\det(2A^T) = 2^3 \\cdot 2 = 16$, nên $\\det(A^*(2A^T)^{-1}) = 4/16 = 1/4$."
+          },
+          {
+            id: 27, section: "PHẦN II: TRẮC NGHIỆM TRẢ LỜI NGẮN", type: "short", points: 0.625,
+            question: "Cho ma trận $A = \\begin{pmatrix} 1 & 2 & 1 \\\\ 2 & 5 & 3 \\\\ 4 & 9 & m \\end{pmatrix}$. Tìm $m$ để $\\det(A) = 0$.",
+            answer: "5",
+            explanation: "Hàng 3 trừ (2 lần Hàng 1 + Hàng 2) được $(0, 0, m - 5)$, nên $\\det(A) = m - 5 = 0 \\implies m = 5$."
+          },
+          {
+            id: 28, section: "PHẦN II: TRẮC NGHIỆM TRẢ LỜI NGẮN", type: "short", points: 0.625,
+            question: "Cho $A$ vuông cấp $2$ có hai giá trị riêng là $-2$ và $3$. Tính $\\operatorname{tr}(A^2 + A)$.",
+            answer: "14",
+            explanation: "Giá trị riêng của $A^2 + A$ là $(-2)^2 + (-2) = 2$ và $3^2 + 3 = 12$. Tổng vết bằng $2 + 12 = 14$."
+          },
+          {
+            id: 29, section: "PHẦN II: TRẮC NGHIỆM TRẢ LỜI NGẮN", type: "short", points: 0.625,
+            question: "Cho hệ $\\begin{cases} 2x - y + 3z = 5 \\\\ x + y - z = 2 \\\\ 3x + mz = 7 \\end{cases}$. Tìm $m$ để phương trình 3 là tổng của hai phương trình đầu.",
+            answer: "2",
+            explanation: "Cộng PT1 và PT2 được $3x + 2z = 7$, đối chiếu với PT3 suy ra $m = 2$."
+          },
+          {
+            id: 30, section: "PHẦN II: TRẮC NGHIỆM TRẢ LỜI NGẮN", type: "short", points: 0.625,
+            question: "Cho $A$ vuông cấp $3$ có các giá trị riêng là $-1, 2, 5$. Tính $\\det(A^2 - I_3)$.",
+            answer: "0",
+            explanation: "Vì $-1$ là giá trị riêng của $A$ nên $(-1)^2 - 1 = 0$ là giá trị riêng của $A^2 - I_3$, suy ra $\\det(A^2 - I_3) = 0$."
+          },
+          {
+            id: 31, section: "PHẦN II: TRẮC NGHIỆM TRẢ LỜI NGẮN", type: "short", points: 0.625,
+            question: "Cho dạng toàn phương $q(x, y) = 4x^2 + 2mxy + 25y^2$. Có bao nhiêu số nguyên $m$ để $q$ xác định dương?",
+            answer: "19",
+            explanation: "$\\Delta_1 = 4 > 0$ và $\\Delta_2 = 100 - m^2 > 0 \\iff -10 < m < 10$. Các số nguyên từ $-9$ đến $9$ có $19$ giá trị."
+          },
+          {
+            id: 32, section: "PHẦN II: TRẮC NGHIỆM TRẢ LỜI NGẮN", type: "short", points: 0.625,
+            question: "Cho $u = (1, -3, 2)$ và $v = (2, 3, -2)$ trong $\\mathbb{R}^3$. Tính $\\|u + v\\|^2$.",
+            answer: "9",
+            explanation: "$u + v = (3, 0, 0) \\implies \\|u + v\\|^2 = 3^2 + 0^2 + 0^2 = 9$."
+          },
+          {
+            id: 33, section: "PHẦN II: TRẮC NGHIỆM TRẢ LỜI NGẮN", type: "short", points: 0.625,
+            question: "Cho $A = \\operatorname{diag}(1, -2, 3)$. Tính $\\det(2A - I_3)$.",
+            answer: "-25",
+            explanation: "$2A - I_3 = \\operatorname{diag}(1, -5, 5) \\implies \\det(2A - I_3) = 1 \\cdot (-5) \\cdot 5 = -25$."
+          }
+        ]
+      },
+            de40: {
+        title: "Đề 40 — Ma trận & Đại số tuyến tính (25 TN + 8 TLN · 60 phút)",
+        duration: 60,
+        questions: [
+          // --- PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN (25 CÂU - TĂNG BẪY) ---
+          {
+            id: 1, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.2,
+            question: "Cho $A$ vuông cấp $n$ thỏa mãn $A^2 = 0_n$ (lũy linh bậc $2$). Khẳng định nào **đúng** về ma trận $I_n + A$?",
+            options: ["Khả nghịch và $(I_n + A)^{-1} = I_n - A$", "Không khả nghịch", "Bằng $I_n$ bắt buộc", "Có định thức bằng $0$"],
+            answer: 0,
+            explanation: "$(I_n + A)(I_n - A) = I_n - A^2 = I_n$, nên $I_n + A$ khả nghịch với nghịch đảo $I_n - A$."
+          },
+          {
+            id: 2, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.2,
+            question: "Cho $A$ vuông cấp $n$ thỏa mãn $A^2 - 6A + 5I_n = 0$. Ma trận nghịch đảo $A^{-1}$ bằng:",
+            options: ["$\\frac{1}{5}(6I_n - A)$", "$6I_n - A$", "$\\frac{1}{5}(A - 6I_n)$", "$A$ không khả nghịch"],
+            answer: 0,
+            explanation: "$A(6I_n - A) = 5I_n \\implies A \\cdot \\frac{1}{5}(6I_n - A) = I_n$."
+          },
+          {
+            id: 3, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.2,
+            question: "Cho $A$ vuông cấp $3$ có $\\det(A) = 3$. Giá trị của $\\det\\big((A^*)^{-1}\\big)$ là:",
+            options: ["$\\frac{1}{9}$", "$9$", "$\\frac{1}{3}$", "$\\frac{1}{27}$"],
+            answer: 0,
+            explanation: "$\\det(A^*) = 3^{3-1} = 9$, nên $\\det((A^*)^{-1}) = 1/9$."
+          },
+          {
+            id: 4, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.2,
+            question: "Cho $A$ cỡ $2 \\times 4$ và $B$ cỡ $4 \\times 2$. Khẳng định nào **luôn đúng** về ma trận $BA$?",
+            options: ["$BA$ vuông cấp $4$ và suy biến", "$BA$ vuông cấp $2$", "$BA$ luôn khả nghịch", "$\\operatorname{rank}(BA) = 4$"],
+            answer: 0,
+            explanation: "$BA$ cỡ $4 \\times 4$, nhưng $\\operatorname{rank}(BA) \\le 2 < 4$, nên $\\det(BA) = 0$."
+          },
+          {
+            id: 5, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.2,
+            question: "Cho ma trận $A = \\begin{pmatrix} 8 & 0 & 0 \\\\ 0 & 8 & 3 \\\\ 0 & 0 & 8 \\end{pmatrix}$. Số chiều của không gian riêng $E_8$ là:",
+            options: ["$2$", "$1$", "$3$", "$0$"],
+            answer: 0,
+            explanation: "$A - 8I_3$ chỉ có $1$ phần tử khác $0$ nên $\\operatorname{rank}(A - 8I_3) = 1 \\implies \\dim E_8 = 3 - 1 = 2$."
+          },
+          {
+            id: 6, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.2,
+            question: "Cho $A$ vuông cấp $3$ có đa thức đặc trưng $p(\\lambda) = -(\\lambda - 2)(\\lambda - 4)(\\lambda + 1)$. Giá trị của $\\operatorname{tr}(A)$ là:",
+            options: ["$5$", "$7$", "$-8$", "$8$"],
+            answer: 0,
+            explanation: "Tổng các giá trị riêng bằng vết của ma trận: $2 + 4 + (-1) = 5$."
+          },
+          {
+            id: 7, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.2,
+            question: "Cho hệ tuyến tính $AX = B$ với $A$ cỡ $3 \\times 5$. Biết $\\operatorname{rank}(A) = 2$ và $\\operatorname{rank}(\\overline{A}) = 3$. Kết luận đúng về hệ là:",
+            options: ["Hệ vô nghiệm", "Hệ có nghiệm duy nhất", "Hệ có $3$ ẩn tự do", "Hệ có $2$ ẩn tự do"],
+            answer: 0,
+            explanation: "Theo định lý Kronecker–Capelli, vì $\\operatorname{rank}(A) < \\operatorname{rank}(\\overline{A})$ nên hệ vô nghiệm."
+          },
+          {
+            id: 8, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.2,
+            question: "Cho $A$ vuông cấp $n$ có tổng các phần tử trên mỗi hàng đều bằng $4$. Giá trị nào chắc chắn là giá trị riêng của $A^2$?",
+            options: ["$16$", "$4$", "$8$", "$2$"],
+            answer: 0,
+            explanation: "$4$ là giá trị riêng của $A$, nên $4^2 = 16$ là giá trị riêng của $A^2$."
+          },
+          {
+            id: 9, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.2,
+            question: "Cho $A = \\begin{pmatrix} 1 & 0 \\\\ 4 & 1 \\end{pmatrix}$. Giá trị của $A^6$ là:",
+            options: [
+              "$\\begin{pmatrix} 1 & 0 \\\\ 24 & 1 \\end{pmatrix}$",
+              "$\\begin{pmatrix} 1 & 0 \\\\ 4 & 1 \\end{pmatrix}$",
+              "$\\begin{pmatrix} 1 & 0 \\\\ 10 & 1 \\end{pmatrix}$",
+              "$\\begin{pmatrix} 6 & 0 \\\\ 24 & 6 \\end{pmatrix}$"
+            ],
+            answer: 0,
+            explanation: "$A = I + 4N$ với $N^2 = 0$, nên $A^6 = I + 6(4N) = I + 24N$."
+          },
+          {
+            id: 10, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.2,
+            question: "Trong $\\mathbb{R}^n$, nếu $u$ và $v$ trực giao và $\\|u\\| = 6, \\|v\\| = 8$, thì $\\|u + v\\|$ bằng:",
+            options: ["$10$", "$14$", "$2$", "$100$"],
+            answer: 0,
+            explanation: "$\\|u + v\\|^2 = 6^2 + 8^2 = 100 \\implies \\|u + v\\| = 10$."
+          },
+          {
+            id: 11, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.2,
+            question: "Cho $A$ đối xứng thực cấp $3$ có các giá trị riêng là $-1, 0, 2$. Dạng toàn phương $q(X) = X^T A X$ là:",
+            options: ["Không xác định dấu", "Nửa xác định dương", "Nửa xác định âm", "Xác định dương"],
+            answer: 0,
+            explanation: "Có cả giá trị riêng âm ($-1$) và giá trị riêng dương ($2$) nên không xác định dấu."
+          },
+          {
+            id: 12, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.2,
+            question: "Cho dạng toàn phương $q(x, y, z) = -2x^2 - 3y^2 - 4z^2$. Khẳng định nào đúng?",
+            options: ["Xác định âm", "Nửa xác định âm", "Không xác định dấu", "Xác định dương"],
+            answer: 0,
+            explanation: "Mọi hệ số trên dạng chính tắc đều âm nghiêm ngặt ($-2, -3, -4 < 0$)."
+          },
+          {
+            id: 13, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.2,
+            question: "Ma trận $A$ đối xứng thực cấp $3$ có $\\Delta_1 = 2, \\Delta_2 = 3, \\Delta_3 = 0$. Khẳng định nào sau đây **đúng**?",
+            options: ["$A$ không thể xác định dương", "$A$ xác định dương", "$A$ xác định âm", "$A$ khả nghịch"],
+            answer: 0,
+            explanation: "Vì $\\Delta_3 = \\det(A) = 0$ nên $0$ là một giá trị riêng, do đó $A$ không thể xác định dương."
+          },
+          {
+            id: 14, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.2,
+            question: "Cho $Q$ là ma trận trực giao cấp $n$. Giá trị của $\\|Q^T x\\|$ luôn bằng:",
+            options: ["$\\|x\\|$", "$n\\|x\\|$", "$\\|x\\|^2$", "$0$"],
+            answer: 0,
+            explanation: "$Q^T$ cũng là ma trận trực giao nên bảo toàn chuẩn Euclid."
+          },
+          {
+            id: 15, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.2,
+            question: "Nếu $A$ và $B$ đồng dạng ($B = P^{-1}AP$), thì $\\det(B) - \\det(A)$ bằng:",
+            options: ["$0$", "$1$", "$\\det(P)$", "$-1$"],
+            answer: 0,
+            explanation: "Hai ma trận đồng dạng có cùng định thức nên hiệu bằng $0$."
+          },
+          {
+            id: 16, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.2,
+            question: "Cho $A$ là ma trận vuông cấp $n$ đối xứng ($A^T = A$). Với mọi $k \\in \\mathbb{N}^*$, ma trận $A^k$ luôn:",
+            options: ["Đối xứng", "Phản đối xứng", "Trực giao", "Khả nghịch"],
+            answer: 0,
+            explanation: "$(A^k)^T = (A^T)^k = A^k$."
+          },
+          {
+            id: 17, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.2,
+            question: "Cho ma trận $A$ vuông cấp $3$ có $\\det(A) = 4$. Giá trị của $\\det(-2A)$ là:",
+            options: ["$-32$", "$32$", "$-8$", "$8$"],
+            answer: 0,
+            explanation: "$\\det(-2A) = (-2)^3 \\det(A) = (-8) \\cdot 4 = -32$."
+          },
+          {
+            id: 18, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.2,
+            question: "Trong $\\mathbb{R}^4$, số vectơ của một cơ sở bất kỳ luôn bằng:",
+            options: ["$4$", "$3$", "$5$", "$2$"],
+            answer: 0,
+            explanation: "Mọi cơ sở của không gian $4$ chiều đều có đúng $4$ vectơ."
+          },
+          {
+            id: 19, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.2,
+            question: "Cho $A$ vuông cấp $n$ có $\\lambda = 0$ là giá trị riêng. Khẳng định nào **luôn đúng**?",
+            options: ["$A$ suy biến ($\\det A = 0$)", "$A = 0_n$", "$A$ khả nghịch", "$\\operatorname{tr}(A) = 0$"],
+            answer: 0,
+            explanation: "$\\det(A - 0I_n) = \\det(A) = 0$, nên $A$ suy biến."
+          },
+          {
+            id: 20, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.2,
+            question: "Cho ma trận khối $M = \\begin{pmatrix} -I_2 & C \\\\ 0 & 2I_3 \\end{pmatrix}$. Giá trị của $\\det(M)$ bằng:",
+            options: ["$8$", "$-8$", "$4$", "$-4$"],
+            answer: 0,
+            explanation: "$\\det(-I_2) = (-1)^2 = 1$, $\\det(2I_3) = 2^3 = 8$, nên $\\det(M) = 1 \\cdot 8 = 8$."
+          },
+          {
+            id: 21, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.2,
+            question: "Cho $A$ vuông cấp $2$ có $\\operatorname{tr}(A) = 0$ và $\\det(A) = 1$. Khi đó $A^2$ bằng:",
+            options: ["$-I_2$", "$I_2$", "$0_2$", "$A$"],
+            answer: 0,
+            explanation: "Theo Cayley–Hamilton, $A^2 - 0 \\cdot A + 1 \\cdot I_2 = 0 \\implies A^2 = -I_2$."
+          },
+          {
+            id: 22, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.2,
+            question: "Trong $\\mathbb{R}^n$, bất đẳng thức Cauchy–Schwarz phát biểu rằng:",
+            options: ["$|u \\cdot v| \\le \\|u\\|\\|v\\|$", "$|u \\cdot v| \\ge \\|u\\|\\|v\\|$", "$\\|u + v\\| \\ge \\|u\\| + \\|v\\|$", "$u \\cdot v = \\|u\\| + \\|v\\|$"],
+            answer: 0,
+            explanation: "Trị tuyệt đối tích vô hướng luôn nhỏ hơn hoặc bằng tích hai chuẩn."
+          },
+          {
+            id: 23, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.2,
+            question: "Cho $A$ vuông cấp $n$ đối xứng thực. Nếu $A$ xác định dương thì mọi phần tử trên đường chéo chính $a_{ii}$:",
+            options: ["Đều dương ($a_{ii} > 0$)", "Đều bằng $0$", "Có thể âm", "Đều âm"],
+            answer: 0,
+            explanation: "Chọn vectơ chuẩn tắc $e_i \\neq 0$, ta có $a_{ii} = e_i^T A e_i > 0$."
+          },
+          {
+            id: 24, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.2,
+            question: "Nếu $\\{u_1, u_2, u_3\\}$ là một cơ sở trực chuẩn của $\\mathbb{R}^3$ và $v = 2u_1 + 2u_2 + u_3$, thì $\\|v\\|$ bằng:",
+            options: ["$3$", "$5$", "$9$", "$1$"],
+            answer: 0,
+            explanation: "$\\|v\\| = \\sqrt{2^2 + 2^2 + 1^2} = \\sqrt{9} = 3$."
+          },
+          {
+            id: 25, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.2,
+            question: "Cho $A = \\begin{pmatrix} -2 & 0 \\\\ 0 & 4 \\end{pmatrix}$. Giá trị của $\\operatorname{tr}(A^{-1})$ là:",
+            options: ["$-\\frac{1}{4}$", "$2$", "$\\frac{1}{4}$", "$-\\frac{3}{4}$"],
+            answer: 0,
+            explanation: "$A^{-1} = \\operatorname{diag}(-1/2, 1/4)$, nên $\\operatorname{tr}(A^{-1}) = -1/2 + 1/4 = -1/4$."
+          },
+
+          // --- PHẦN II: TRẮC NGHIỆM TRẢ LỜI NGẮN (8 CÂU - TĂNG ĐỘ KHÓ) ---
+          {
+            id: 26, section: "PHẦN II: TRẮC NGHIỆM TRẢ LỜI NGẮN", type: "short", points: 0.625,
+            question: "Cho $A$ vuông cấp $3$ có $\\det(A) = -3$. Tính giá trị của $\\det\\big(2 A^* A^{-1}\\big)$.",
+            answer: "-24",
+            explanation: "$\\det(A^*) = (-3)^2 = 9$, $\\det(A^{-1}) = -1/3$, nên $\\det(2 A^* A^{-1}) = 2^3 \\cdot 9 \\cdot (-1/3) = 8 \\cdot (-3) = -24$."
+          },
+          {
+            id: 27, section: "PHẦN II: TRẮC NGHIỆM TRẢ LỜI NGẮN", type: "short", points: 0.625,
+            question: "Cho ma trận $A = \\begin{pmatrix} 1 & 3 & 2 \\\\ 2 & 7 & 5 \\\\ 3 & 10 & m \\end{pmatrix}$. Tìm $m$ để $\\det(A) = 0$.",
+            answer: "7",
+            explanation: "Hàng 3 trừ (Hàng 1 + Hàng 2) được $(0, 0, m - 7)$, nên $\\det(A) = m - 7 = 0 \\implies m = 7$."
+          },
+          {
+            id: 28, section: "PHẦN II: TRẮC NGHIỆM TRẢ LỜI NGẮN", type: "short", points: 0.625,
+            question: "Cho $A$ vuông cấp $2$ có hai giá trị riêng là $1$ và $4$. Tính $\\operatorname{tr}(A^2 - A)$.",
+            answer: "12",
+            explanation: "Giá trị riêng của $A^2 - A$ là $1^2 - 1 = 0$ và $4^2 - 4 = 12$. Tổng vết bằng $0 + 12 = 12$."
+          },
+          {
+            id: 29, section: "PHẦN II: TRẮC NGHIỆM TRẢ LỜI NGẮN", type: "short", points: 0.625,
+            question: "Cho hệ $\\begin{cases} 3x + y - z = 4 \\\\ x - y + 5z = 2 \\\\ 4x + mz = 6 \\end{cases}$. Tìm $m$ để phương trình 3 là tổng của hai phương trình đầu.",
+            answer: "4",
+            explanation: "Cộng PT1 và PT2 được $4x + 4z = 6$, đối chiếu với PT3 suy ra $m = 4$."
+          },
+          {
+            id: 30, section: "PHẦN II: TRẮC NGHIỆM TRẢ LỜI NGẮN", type: "short", points: 0.625,
+            question: "Cho $A$ vuông cấp $3$ có các giá trị riêng là $2, -1, 3$. Tính $\\det(A - I_3)$.",
+            answer: "-4",
+            explanation: "Giá trị riêng của $A - I_3$ là $1, -2, 2$; tích bằng $1 \\cdot (-2) \\cdot 2 = -4$."
+          },
+          {
+            id: 31, section: "PHẦN II: TRẮC NGHIỆM TRẢ LỜI NGẮN", type: "short", points: 0.625,
+            question: "Cho dạng toàn phương $q(x, y) = x^2 + 2mxy + 36y^2$. Có bao nhiêu số nguyên $m$ để $q$ xác định dương?",
+            answer: "11",
+            explanation: "$\\Delta_1 = 1 > 0$ và $\\Delta_2 = 36 - m^2 > 0 \\iff -6 < m < 6$. Các số nguyên từ $-5$ đến $5$ có $11$ giá trị."
+          },
+          {
+            id: 32, section: "PHẦN II: TRẮC NGHIỆM TRẢ LỜI NGẮN", type: "short", points: 0.625,
+            question: "Cho $u = (3, 2, -1)$ và $v = (2, -2, 1)$ trong $\\mathbb{R}^3$. Tính $\\|u + v\\|^2$.",
+            answer: "25",
+            explanation: "$u + v = (5, 0, 0) \\implies \\|u + v\\|^2 = 5^2 + 0^2 + 0^2 = 25$."
+          },
+          {
+            id: 33, section: "PHẦN II: TRẮC NGHIỆM TRẢ LỜI NGẮN", type: "short", points: 0.625,
+            question: "Cho $A = \\operatorname{diag}(1, -2, 2)$. Tính $\\det(A^2 + 2I_3)$.",
+            answer: "108",
+            explanation: "$A^2 + 2I_3 = \\operatorname{diag}(3, 6, 6) \\implies \\det(A^2 + 2I_3) = 3 \\cdot 6 \\cdot 6 = 108$."
+          }
+        ]
       }
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 
 
