@@ -6965,7 +6965,868 @@
             explanation: "$A^2 + 2I_3 = \\operatorname{diag}(3, 6, 11) \\implies \\det(A^2 + 2I_3) = 3 \\cdot 6 \\cdot 11 = 198$."
           }
         ]
+      },
+            de32: {
+        title: "Đề 32 — Thống kê & Xác suất (40 TN · 60 phút)",
+        duration: 60,
+        questions: [
+          {
+            id: 1, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Hai biến cố $A, B$ có $P(A) > 0, P(B) > 0$. Nếu $A$ và $B$ xung khắc thì:",
+            options: ["Không thể độc lập", "Luôn độc lập", "$P(A \\cup B) = P(A)P(B)$", "$P(A|B) = P(A)$"],
+            answer: 0,
+            explanation: "Xung khắc nghĩa là $A \\cap B = \\emptyset \\implies P(AB) = 0 \\neq P(A)P(B)$, nên không độc lập."
+          },
+          {
+            id: 2, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Biến ngẫu nhiên $X \\sim B(n, p)$. Khẳng định nào **sai**?",
+            options: ["$\\operatorname{Var}(X) = np$", "$E(X) = np$", "$\\operatorname{Var}(X) = np(1-p)$", "$\\operatorname{Var}(X) \\le E(X)$"],
+            answer: 0,
+            explanation: "Phương sai nhị thức là $np(1-p)$, chỉ bằng $np$ khi $p = 0$."
+          },
+          {
+            id: 3, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Cho $X \\sim N(\\mu, \\sigma^2)$. Biến $Z = \\frac{X - \\mu}{\\sigma}$ có phân phối:",
+            options: ["$N(0, 1)$", "$N(\\mu, 1)$", "$t_{n-1}$", "$\\chi^2_1$"],
+            answer: 0,
+            explanation: "Chuẩn hóa biến ngẫu nhiên chuẩn đưa về phân phối chuẩn tắc $N(0, 1)$."
+          },
+          {
+            id: 4, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Với hai biến ngẫu nhiên $X, Y$ bất kỳ, đẳng thức nào **luôn đúng**?",
+            options: ["$E(2X - 3Y + 5) = 2E(X) - 3E(Y) + 5$", "$\\operatorname{Var}(X - Y) = \\operatorname{Var}(X) - \\operatorname{Var}(Y)$", "$E(XY) = E(X)E(Y)$", "$\\operatorname{Var}(2X) = 2\\operatorname{Var}(X)$"],
+            answer: 0,
+            explanation: "Kỳ vọng luôn tuyến tính; phương sai chỉ cộng/trừ khi độc lập và $\\operatorname{Var}(2X) = 4\\operatorname{Var}(X)$."
+          },
+          {
+            id: 5, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Phát biểu nào đúng về **mẫu ngẫu nhiên** kích thước $n$?",
+            options: ["Các $X_i$ độc lập và cùng phân phối với quần thể", "Các $X_i$ luôn có trung bình bằng $\\mu$ ở mọi mẫu", "Luôn lấy hoàn lại", "Không phụ thuộc cỡ mẫu"],
+            answer: 0,
+            explanation: "Mẫu ngẫu nhiên đơn giản gồm $n$ biến i.i.d. có cùng phân phối với quần thể."
+          },
+          {
+            id: 6, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Khi tăng cỡ mẫu $n$ lên $4$ lần (giữ nguyên $\\sigma$ và độ tin cậy), độ lệch chuẩn của $\\bar{X}$ thay đổi thế nào?",
+            options: ["Giảm $2$ lần", "Giảm $4$ lần", "Tăng $2$ lần", "Không đổi"],
+            answer: 0,
+            explanation: "$\\sigma_{\\bar{X}} = \\frac{\\sigma}{\\sqrt{n}}$, nên $n$ tăng $4$ lần thì $\\sigma_{\\bar{X}}$ giảm $2$ lần."
+          },
+          {
+            id: 7, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Số đo độ phân tán nào có **cùng đơn vị** với dữ liệu gốc?",
+            options: ["Độ lệch chuẩn mẫu $s$", "Phương sai mẫu $s^2$", "Hệ số xác định $R^2$", "Hệ số tương quan $r$"],
+            answer: 0,
+            explanation: "$s = \\sqrt{s^2}$ có cùng đơn vị với biến quan sát."
+          },
+          {
+            id: 8, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Trong xấp xỉ phân phối nhị thức $B(n, p)$ bằng phân phối chuẩn, điều kiện thường gặp là:",
+            options: ["$np$ và $n(1-p)$ đều đủ lớn", "$n < 10$", "$p = 0$", "$\\sigma^2 = 0$"],
+            answer: 0,
+            explanation: "Cần cả $np$ và $n(1-p)$ đủ lớn để phân phối cân đối gần chuẩn."
+          },
+          {
+            id: 9, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Cho $X \\sim B(10, 0.4)$. Giá trị phương sai $\\operatorname{Var}(X)$ là:",
+            options: ["$2,4$", "$4,0$", "$6,0$", "$1,6$"],
+            answer: 0,
+            explanation: "$\\operatorname{Var}(X) = 10 \\cdot 0,4 \\cdot 0,6 = 2,4$."
+          },
+          {
+            id: 10, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Khi ước lượng trung bình $\\mu$ của quần thể chuẩn với $\\sigma^2$ **chưa biết** và cỡ mẫu nhỏ ($n < 30$), ta dùng phân phối:",
+            options: ["Student $t_{n-1}$", "Chuẩn tắc $Z$", "Chi-bình phương $\\chi^2$", "Nhị thức"],
+            answer: 0,
+            explanation: "Mẫu nhỏ từ quần thể chuẩn có $\\sigma^2$ chưa biết dùng thống kê $t$ với bậc tự do $n - 1$."
+          },
+          {
+            id: 11, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Nếu tăng độ tin cậy từ $95\\%$ lên $99\\%$ (cùng $n, s$), khoảng tin cậy cho $\\mu$ sẽ:",
+            options: ["Rộng hơn", "Hẹp hơn", "Không đổi", "Mất tính đối xứng"],
+            answer: 0,
+            explanation: "Độ tin cậy cao hơn làm giá trị tới hạn lớn hơn nên bán kính sai số tăng."
+          },
+          {
+            id: 12, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Khi tính cỡ mẫu tối thiểu $n$ cho ước lượng tỷ lệ $p$ mà ra $n = 245,12$, ta làm tròn thành:",
+            options: ["$246$", "$245$", "$240$", "$250$"],
+            answer: 0,
+            explanation: "Cỡ mẫu cần làm tròn lên số nguyên gần nhất để đảm bảo sai số không vượt mức cho phép."
+          },
+          {
+            id: 13, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Trong khoảng ước lượng tỷ lệ $p$, nếu chưa có thông tin sơ bộ về $p$, giá trị $p^*$ thường dùng để chặn trên $p(1-p)$ là:",
+            options: ["$0,5$", "$0$", "$1$", "$0,25$"],
+            answer: 0,
+            explanation: "$p(1-p)$ đạt cực đại $0,25$ tại $p = 0,5$."
+          },
+          {
+            id: 14, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Khoảng tin cậy $95\\%$ cho $\\mu$ là $[18,4; 21,6]$. Điểm ước lượng $\\bar{x}$ bằng:",
+            options: ["$20,0$", "$1,6$", "$3,2$", "$40,0$"],
+            answer: 0,
+            explanation: "$\\bar{x} = (18,4 + 21,6)/2 = 20,0$."
+          },
+          {
+            id: 15, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Khi $n$ đủ lớn ($n \\ge 30$) và $\\sigma^2$ chưa biết, bán kính sai số ước lượng $\\mu$ dùng:",
+            options: ["$z_{\\alpha/2} \\frac{s}{\\sqrt{n}}$", "$t_{\\alpha/2, n} \\frac{\\sigma}{\\sqrt{n}}$", "$\\chi^2_{\\alpha/2} \\frac{s}{\\sqrt{n}}$", "$z_{\\alpha} s$"],
+            answer: 0,
+            explanation: "Mẫu lớn thay $\\sigma$ bằng $s$ và dùng phân phối chuẩn tắc."
+          },
+          {
+            id: 16, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Mẫu có $n = 100$, $\\bar{x} = 50$, $\\sigma = 10$. Bán kính sai số (lấy $z_{\\alpha/2} = 1,96$) để ước lượng $\\mu$ bằng:",
+            options: ["$1,96$", "$0,196$", "$19,6$", "$3,92$"],
+            answer: 0,
+            explanation: "$\\varepsilon = 1,96 \\cdot \\frac{10}{\\sqrt{100}} = 1,96$."
+          },
+          {
+            id: 17, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Phát biểu nào **sai** về ý nghĩa khoảng tin cậy $95\\%$ cho $\\mu$?",
+            options: ["Xác suất $\\mu$ nằm trong khoảng cụ thể vừa tính là $0,95$", "Khoảng $95\\%$ các khoảng lặp lại sẽ phủ $\\mu$", "Mức ý nghĩa tương ứng là $\\alpha = 0,05$", "Độ rộng phụ thuộc $n$ và độ biến thiên"],
+            answer: 0,
+            explanation: "$\\mu$ là hằng số chưa biết; xác suất $0,95$ thuộc về quy trình tạo khoảng."
+          },
+          {
+            id: 18, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Trong $n = 400$ sản phẩm có $84$ phế phẩm. Tỷ lệ mẫu $f$ bằng:",
+            options: ["$0,21$", "$0,84$", "$0,021$", "$0,16$"],
+            answer: 0,
+            explanation: "$f = 84 / 400 = 0,21$."
+          },
+          {
+            id: 19, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Sai lầm loại I ($\\alpha$) trong kiểm định giả thuyết là:",
+            options: ["Bác bỏ $H_0$ khi $H_0$ đúng", "Chấp nhận $H_0$ khi $H_0$ sai", "Bác bỏ $H_1$ khi $H_1$ đúng", "Chọn nhầm cỡ mẫu"],
+            answer: 0,
+            explanation: "$\\alpha = P(\\text{Bác bỏ } H_0 \\mid H_0 \\text{ đúng})$."
+          },
+          {
+            id: 20, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Khi giảm mức ý nghĩa $\\alpha$ từ $0,05$ xuống $0,01$ (cùng $n$), xác suất sai lầm loại II $\\beta$ thường:",
+            options: ["Tăng lên", "Giảm xuống", "Bằng $0$", "Không liên quan"],
+            answer: 0,
+            explanation: "Thu hẹp miền bác bỏ làm giảm $\\alpha$ nhưng tăng nguy cơ bỏ sót $H_1$ ($\\beta$ tăng)."
+          },
+          {
+            id: 21, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Kiểm định hai phía cho trung bình có cặp giả thuyết:",
+            options: ["$H_0: \\mu = \\mu_0$, $H_1: \\mu \\neq \\mu_0$", "$H_0: \\mu \\le \\mu_0$, $H_1: \\mu > \\mu_0$", "$H_0: \\mu \\ge \\mu_0$, $H_1: \\mu < \\mu_0$", "$H_0: \\mu \\neq \\mu_0$, $H_1: \\mu = \\mu_0$"],
+            answer: 0,
+            explanation: "Dấu $\\neq$ ở đối thuyết $H_1$ đặc trưng cho kiểm định hai phía."
+          },
+          {
+            id: 22, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Trong kiểm định 1 mẫu cho tỷ lệ $p$ với $H_0: p = p_0$, mẫu cỡ $n$ có tần suất $f$, thống kê kiểm định là:",
+            options: ["$Z = \\frac{f - p_0}{\\sqrt{p_0(1-p_0)/n}}$", "$Z = \\frac{f - p_0}{\\sqrt{f(1-f)/n}}$", "$T = \\frac{f - p_0}{s/\\sqrt{n}}$", "$Z = \\frac{p_0 - f}{n}$"],
+            answer: 0,
+            explanation: "Dưới $H_0$, phương sai của $f$ tính theo $p_0$: $p_0(1-p_0)/n$."
+          },
+          {
+            id: 23, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Miền bác bỏ của kiểm định phía phải mức $\\alpha$ với thống kê $Z$ là:",
+            options: ["$Z > z_\\alpha$", "$Z < -z_\\alpha$", "$|Z| > z_{\\alpha/2}$", "$Z < z_\\alpha$"],
+            answer: 0,
+            explanation: "Kiểm định phía phải đặt toàn bộ vùng $\\alpha$ ở đuôi phải."
+          },
+          {
+            id: 24, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Kiểm định $H_0: \\mu = 120$ với $n = 64, \\bar{x} = 123, \\sigma = 12$. Giá trị thống kê $Z$ bằng:",
+            options: ["$2$", "$1,5$", "$0,5$", "$3$"],
+            answer: 0,
+            explanation: "$Z = \\frac{123 - 120}{12 / 8} = \\frac{3}{1,5} = 2$."
+          },
+          {
+            id: 25, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Khi so sánh hai trung bình $\\mu_1 - \\mu_2$ của hai mẫu chuẩn độc lập có $\\sigma_X = \\sigma_Y = \\sigma$ chưa biết, phương sai gộp $s_p^2$ có bậc tự do:",
+            options: ["$n_1 + n_2 - 2$", "$n_1 + n_2 - 1$", "$\\min(n_1, n_2) - 1$", "$n_1 + n_2$"],
+            answer: 0,
+            explanation: "Mỗi mẫu mất $1$ bậc tự do khi ước lượng trung bình, tổng cộng $n_1 + n_2 - 2$."
+          },
+          {
+            id: 26, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Trong kiểm định so sánh hai tỷ lệ $p_1, p_2$ dưới $H_0: p_1 = p_2$, tỷ lệ gộp $\\hat{p}$ bằng:",
+            options: ["$\\frac{n_1 f_1 + n_2 f_2}{n_1 + n_2}$", "$\\frac{f_1 + f_2}{2}$", "$f_1 - f_2$", "$\\frac{n_1 + n_2}{f_1 + f_2}$"],
+            answer: 0,
+            explanation: "Tỷ lệ gộp là tổng số cá thể thuận lợi chia tổng cỡ mẫu."
+          },
+          {
+            id: 27, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Hai mẫu có $n_1 = 50, f_1 = 0,3$ và $n_2 = 50, f_2 = 0,2$. Tỷ lệ gộp $\\hat{p}$ bằng:",
+            options: ["$0,25$", "$0,50$", "$0,10$", "$0,20$"],
+            answer: 0,
+            explanation: "$\\hat{p} = (50 \\cdot 0,3 + 50 \\cdot 0,2)/100 = 0,25$."
+          },
+          {
+            id: 28, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Nếu $p\\text{-value} = 0,018$ và $\\alpha = 0,05$, kết luận đúng là:",
+            options: ["Bác bỏ $H_0$", "Chưa đủ cơ sở bác bỏ $H_0$", "Chấp nhận $H_1$ chắc chắn 100%", "Tăng $\\alpha$ lên $0,10$"],
+            answer: 0,
+            explanation: "$p\\text{-value} < \\alpha$ nên bác bỏ $H_0$ ở mức ý nghĩa $\\alpha$."
+          },
+          {
+            id: 29, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Không bác bỏ $H_0$ có nghĩa là:",
+            options: ["Chưa đủ bằng chứng bác bỏ $H_0$", "$H_0$ đúng tuyệt đối", "Sai lầm loại I đã xảy ra", "Cỡ mẫu quá lớn"],
+            answer: 0,
+            explanation: "Kiểm định thống kê không chứng minh $H_0$ đúng tuyệt đối."
+          },
+          {
+            id: 30, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Khi so sánh hai trung bình có $\\sigma_1^2, \\sigma_2^2$ đã biết, mẫu số của thống kê $Z$ là:",
+            options: ["$\\sqrt{\\frac{\\sigma_1^2}{n_1} + \\frac{\\sigma_2^2}{n_2}}$", "$\\sqrt{\\frac{\\sigma_1^2 + \\sigma_2^2}{n_1 + n_2}}$", "$\\frac{\\sigma_1 + \\sigma_2}{\\sqrt{n_1 n_2}}$", "$\\sigma_1^2 + \\sigma_2^2$"],
+            answer: 0,
+            explanation: "$\\operatorname{Var}(\\bar{X}_1 - \\bar{X}_2) = \\frac{\\sigma_1^2}{n_1} + \\frac{\\sigma_2^2}{n_2}$ với hai mẫu độc lập."
+          },
+          {
+            id: 31, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Kiểm định hiệu hai trung bình với $\\bar{x}_1 = 25, \\bar{x}_2 = 22, \\sigma_1 = 3, \\sigma_2 = 4, n_1 = n_2 = 100$. Giá trị $Z$ bằng:",
+            options: ["$6$", "$3$", "$0,6$", "$12$"],
+            answer: 0,
+            explanation: "$Z = \\frac{25 - 22}{\\sqrt{9/100 + 16/100}} = \\frac{3}{0,5} = 6$."
+          },
+          {
+            id: 32, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Trong kiểm định so sánh hai tỷ lệ với $H_0: p_1 = p_2$, nếu $f_1 = f_2$ thì giá trị thống kê kiểm định $Z$ bằng:",
+            options: ["$0$", "$1$", "$-1$", "Không xác định"],
+            answer: 0,
+            explanation: "Tử số là $f_1 - f_2 = 0$ nên $Z = 0$."
+          },
+          {
+            id: 33, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Trong mô hình hồi quy tuyến tính đơn $Y = \\beta_0 + \\beta_1 X + \\varepsilon$, hệ số $\\beta_1$ cho biết:",
+            options: ["Lượng thay đổi trung bình của $Y$ khi $X$ tăng $1$ đơn vị", "Giá trị của $Y$ khi $X = 0$ mọi lúc", "Độ lớn sai số ngẫu nhiên", "Tỷ lệ phương sai giải thích"],
+            answer: 0,
+            explanation: "$\\beta_1$ là độ dốc đường hồi quy trung bình."
+          },
+          {
+            id: 34, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Trong hồi quy tuyến tính đơn với $n$ cặp quan sát, bậc tự do của ước lượng phương sai sai số $\\hat{\\sigma}^2 = \\frac{SSE}{n-2}$ là:",
+            options: ["$n - 2$", "$n - 1$", "$n$", "$2$"],
+            answer: 0,
+            explanation: "Ước lượng đồng thời $\\beta_0$ và $\\beta_1$ làm mất $2$ bậc tự do."
+          },
+          {
+            id: 35, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Với cùng mức tin cậy và cùng $x_0$, so với khoảng tin cậy cho $E(Y \\mid x_0)$, khoảng dự báo cho giá trị cá thể $Y_0$ tại $x_0$:",
+            options: ["Luôn rộng hơn", "Luôn hẹp hơn", "Bằng nhau", "Không phụ thuộc $\\hat{\\sigma}^2$"],
+            answer: 0,
+            explanation: "Khoảng dự báo cộng thêm $\\hat{\\sigma}^2$ của biến cá thể nên luôn rộng hơn."
+          },
+          {
+            id: 36, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Nếu hệ số tương quan mẫu $r = -0,85$, thì hệ số góc $\\hat{\\beta}_1$ của đường hồi quy OLS:",
+            options: ["Âm", "Dương", "Bằng $0$", "Bằng $-0,85$"],
+            answer: 0,
+            explanation: "$\\hat{\\beta}_1 = r \\frac{s_y}{s_x}$ luôn cùng dấu với $r$."
+          },
+          {
+            id: 37, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Đường hồi quy OLS luôn đi qua điểm:",
+            options: ["$(\\bar{x}, \\bar{y})$", "$(0, 0)$", "$(1, 1)$", "$(\\hat{\\beta}_0, \\hat{\\beta}_1)$"],
+            answer: 0,
+            explanation: "Điều kiện cực tiểu tổng bình phương phần dư cho $\\bar{y} = \\hat{\\beta}_0 + \\hat{\\beta}_1 \\bar{x}$."
+          },
+          {
+            id: 38, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Trong khoảng tin cậy cho $\\sigma^2$ của mô hình hồi quy đơn, phân phối sử dụng là:",
+            options: ["Chi-bình phương $\\chi^2_{n-2}$", "Chuẩn tắc $Z$", "Student $t_{n-2}$", "Bernoulli"],
+            answer: 0,
+            explanation: "$\\frac{(n-2)\\hat{\\sigma}^2}{\\sigma^2} \\sim \\chi^2_{n-2}$."
+          },
+          {
+            id: 39, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Cho mô hình hồi quy $\\hat{y} = 12,5 + 1,8x$. Dự báo $\\hat{y}$ tại $x = 10$ là:",
+            options: ["$30,5$", "$14,3$", "$19,8$", "$180,0$"],
+            answer: 0,
+            explanation: "$\\hat{y} = 12,5 + 1,8(10) = 30,5$."
+          },
+          {
+            id: 40, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Mẫu hồi quy có $n = 18$ và $SSE = 34$. Ước lượng $\\hat{\\sigma}^2$ bằng:",
+            options: ["$2,125$", "$1,889$", "$2,000$", "$3,400$"],
+            answer: 0,
+            explanation: "$\\hat{\\sigma}^2 = \\frac{SSE}{n - 2} = \\frac{34}{16} = 2,125$."
+          }
+        ]
+      },
+            de33: {
+        title: "Đề 33 — Thống kê & Xác suất (40 TN · 60 phút)",
+        duration: 60,
+        questions: [
+          {
+            id: 1, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Cho hai biến cố độc lập $A, B$ có $P(A) = 0,4$ và $P(B) = 0,5$. Xác suất $P(A \\cup B)$ bằng:",
+            options: ["$0,7$", "$0,9$", "$0,2$", "$0,6$"],
+            answer: 0,
+            explanation: "$P(AB) = 0,4 \\cdot 0,5 = 0,2$, suy ra $P(A \\cup B) = 0,4 + 0,5 - 0,2 = 0,7$."
+          },
+          {
+            id: 2, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Trong dãy phép thử Bernoulli độc lập với xác suất thành công $p = 0,25$, kỳ vọng số lần thành công sau $12$ phép thử là:",
+            options: ["$3$", "$2,25$", "$4$", "$6$"],
+            answer: 0,
+            explanation: "$E(X) = np = 12 \\cdot 0,25 = 3$."
+          },
+          {
+            id: 3, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Biến ngẫu nhiên liên tục $X$ có hàm mật độ $f(x)$. Điều kiện nào **bắt buộc** đúng?",
+            options: ["$\\int_{-\\infty}^{+\\infty} f(x)\\,dx = 1$", "$f(x) \\le 1$ với mọi $x$", "$P(X = a) > 0$", "$E(X) = \\operatorname{Var}(X)$"],
+            answer: 0,
+            explanation: "Tổng diện tích dưới đường cong mật độ bằng $1$; với biến liên tục thì $P(X = a) = 0$."
+          },
+          {
+            id: 4, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Nếu $X$ và $Y$ độc lập với $\\operatorname{Var}(X) = 3$ và $\\operatorname{Var}(Y) = 4$, thì $\\operatorname{Var}(2X - Y)$ bằng:",
+            options: ["$16$", "$8$", "$2$", "$10$"],
+            answer: 0,
+            explanation: "$\\operatorname{Var}(2X - Y) = 2^2 \\operatorname{Var}(X) + (-1)^2 \\operatorname{Var}(Y) = 12 + 4 = 16$."
+          },
+          {
+            id: 5, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Lấy mẫu **không hoàn lại** từ quần thể hữu hạn có kích thước nhỏ thường làm cho:",
+            options: ["Các quan sát hơi phụ thuộc nhau", "Kỳ vọng mẫu thay đổi", "Phương sai quần thể tăng", "Cỡ mẫu bằng $0$"],
+            answer: 0,
+            explanation: "Không hoàn lại làm thay đổi xác suất ở các lần rút sau nên mất tính độc lập tuyệt đối."
+          },
+          {
+            id: 6, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Trung bình mẫu $\\bar{X}$ là ước lượng không chệch của $\\mu$ nghĩa là:",
+            options: ["$E(\\bar{X}) = \\mu$", "$\\bar{X} = \\mu$ ở mọi mẫu", "$\\operatorname{Var}(\\bar{X}) = 0$", "$\\bar{X}$ luôn là số nguyên"],
+            answer: 0,
+            explanation: "Ước lượng không chệch có kỳ vọng đúng bằng tham số cần ước lượng."
+          },
+          {
+            id: 7, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Trong biểu đồ thân-lá (stem-and-leaf), ưu điểm chính so với bảng tần số ghép nhóm là:",
+            options: ["Giữ được giá trị dữ liệu gốc", "Không cần sắp xếp số liệu", "Luôn chuẩn hóa về $N(0,1)$", "Loại bỏ mọi ngoại lệ"],
+            answer: 0,
+            explanation: "Vừa thấy phân bố vừa đọc lại được từng quan sát ban đầu."
+          },
+          {
+            id: 8, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Cho $X \\sim N(100, 225)$. Độ lệch chuẩn của $X$ là:",
+            options: ["$15$", "$225$", "$10$", "$50$"],
+            answer: 0,
+            explanation: "$\\sigma = \\sqrt{\\sigma^2} = \\sqrt{225} = 15$."
+          },
+          {
+            id: 9, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Khi $n = 16$ lấy từ quần thể chuẩn có $\\sigma^2$ chưa biết, bậc tự do của phân phối Student $t$ là:",
+            options: ["$15$", "$16$", "$14$", "$17$"],
+            answer: 0,
+            explanation: "$df = n - 1 = 16 - 1 = 15$."
+          },
+          {
+            id: 10, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Nếu muốn giảm bán kính sai số $\\varepsilon$ của khoảng ước lượng $\\mu$ xuống còn **một nửa** (giữ nguyên độ tin cậy và $\\sigma$), cần:",
+            options: ["Tăng cỡ mẫu $n$ lên $4$ lần", "Tăng cỡ mẫu $n$ lên $2$ lần", "Giảm cỡ mẫu $n$ đi $2$ lần", "Đổi sang kiểm định 1 phía"],
+            answer: 0,
+            explanation: "$\\varepsilon \\propto 1/\\sqrt{n}$, nên $\\varepsilon$ giảm $2$ lần đòi hỏi $n$ tăng $4$ lần."
+          },
+          {
+            id: 11, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Trong ước lượng tỷ lệ $p$, nếu $n = 200$ và có $50$ cá thể đạt tiêu chuẩn, tỷ lệ mẫu $f$ là:",
+            options: ["$0,25$", "$0,50$", "$0,20$", "$0,05$"],
+            answer: 0,
+            explanation: "$f = 50 / 200 = 0,25$."
+          },
+          {
+            id: 12, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Khoảng tin cậy $90\\%$ cho $p$ là $[0,36; 0,44]$. Bán kính sai số $\\varepsilon$ bằng:",
+            options: ["$0,04$", "$0,08$", "$0,40$", "$0,80$"],
+            answer: 0,
+            explanation: "$\\varepsilon = (0,44 - 0,36)/2 = 0,04$."
+          },
+          {
+            id: 13, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Khi ước lượng $\\mu$ với $\\sigma = 6$, $n = 36$, $z_{\\alpha/2} = 1,96$, bán kính sai số bằng:",
+            options: ["$1,96$", "$0,98$", "$3,92$", "$11,76$"],
+            answer: 0,
+            explanation: "$\\varepsilon = 1,96 \\cdot \\frac{6}{\\sqrt{36}} = 1,96$."
+          },
+          {
+            id: 14, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Với cùng một mẫu, khoảng tin cậy $99\\%$ so với khoảng tin cậy $90\\%$ có:",
+            options: ["Độ dài lớn hơn", "Độ dài nhỏ hơn", "Cùng trung điểm và cùng độ dài", "Trung điểm khác nhau"],
+            answer: 0,
+            explanation: "Cả hai đều có tâm là $\\bar{x}$, nhưng $z_{0,005} > z_{0,05}$ nên khoảng $99\\%$ rộng hơn."
+          },
+          {
+            id: 15, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Biến số nào sau đây là **biến định lượng liên tục**?",
+            options: ["Khối lượng sản phẩm (gam)", "Số lỗi trên mỗi lô", "Xếp loại chất lượng", "Mã ca sản xuất"],
+            answer: 0,
+            explanation: "Khối lượng đo được trên thang liên tục; số lỗi là rời rạc, còn xếp loại và mã ca là định tính."
+          },
+          {
+            id: 16, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Trong kiểm định 1 mẫu cho trung bình, nếu $H_1: \\mu < \\mu_0$, ta đang thực hiện:",
+            options: ["Kiểm định phía trái", "Kiểm định phía phải", "Kiểm định hai phía", "Ước lượng khoảng"],
+            answer: 0,
+            explanation: "Dấu $<$ ở đối thuyết $H_1$ đặt miền bác bỏ ở đuôi trái."
+          },
+          {
+            id: 17, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Sai lầm loại II ($\\beta$) xảy ra khi:",
+            options: ["Không bác bỏ $H_0$ trong khi $H_1$ đúng", "Bác bỏ $H_0$ khi $H_0$ đúng", "Tính sai $\\bar{x}$", "Chọn nhầm mức tin cậy"],
+            answer: 0,
+            explanation: "$\\beta = P(\\text{Không bác bỏ } H_0 \\mid H_0 \\text{ sai})$."
+          },
+          {
+            id: 18, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Trong kiểm định hai phía mức $\\alpha = 0,05$ với thống kê chuẩn tắc $Z$, miền bác bỏ là:",
+            options: ["$|Z| > 1,96$", "$Z > 1,645$", "$Z < -1,96$", "$|Z| < 1,96$"],
+            answer: 0,
+            explanation: "Mỗi đuôi nhận $\\alpha/2 = 0,025$, ứng với giá trị tới hạn $z_{0,025} = 1,96$."
+          },
+          {
+            id: 19, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Kiểm định $H_0: p = 0,5$ với $n = 100$, $f = 0,6$. Giá trị thống kê $Z$ bằng:",
+            options: ["$2$", "$1$", "$0,2$", "$4$"],
+            answer: 0,
+            explanation: "$Z = \\frac{0,6 - 0,5}{\\sqrt{0,5 \\cdot 0,5 / 100}} = \\frac{0,1}{0,05} = 2$."
+          },
+          {
+            id: 20, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Khi kiểm định trung bình 1 mẫu với $\\sigma^2$ đã biết, $n = 49$, $\\sigma = 7$, $\\bar{x} = 52$, $\\mu_0 = 50$, giá trị $Z$ là:",
+            options: ["$2$", "$1$", "$14$", "$0,5$"],
+            answer: 0,
+            explanation: "$Z = \\frac{52 - 50}{7/7} = 2$."
+          },
+          {
+            id: 21, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Trong so sánh hai trung bình mẫu chuẩn độc lập có $\\sigma_X = \\sigma_Y = \\sigma$ chưa biết, công thức phương sai gộp $s_p^2$ là:",
+            options: ["$\\frac{(n_1-1)s_1^2 + (n_2-1)s_2^2}{n_1 + n_2 - 2}$", "$\\frac{s_1^2 + s_2^2}{2}$", "$\\frac{n_1 s_1^2 + n_2 s_2^2}{n_1 + n_2}$", "$s_1^2 - s_2^2$"],
+            answer: 0,
+            explanation: "Trung bình gia quyền theo bậc tự do của hai mẫu."
+          },
+          {
+            id: 22, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Nếu $n_1 = 40, f_1 = 0,25$ và $n_2 = 60, f_2 = 0,25$, tỷ lệ gộp $\\hat{p}$ bằng:",
+            options: ["$0,25$", "$0,50$", "$0,20$", "$0,30$"],
+            answer: 0,
+            explanation: "Hai mẫu có cùng tỷ lệ $0,25$ nên tỷ lệ gộp cũng bằng $0,25$."
+          },
+          {
+            id: 23, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Nếu $p\\text{-value} = 0,14$ và $\\alpha = 0,05$, kết luận là:",
+            options: ["Chưa đủ cơ sở bác bỏ $H_0$", "Bác bỏ $H_0$", "Bác bỏ $H_1$", "Sai lầm loại I chắc chắn xảy ra"],
+            answer: 0,
+            explanation: "$p\\text{-value} > \\alpha$ nên chưa đủ bằng chứng bác bỏ $H_0$."
+          },
+          {
+            id: 24, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Trong kiểm định so sánh hai trung bình có $\\sigma_1^2, \\sigma_2^2$ đã biết, nếu $\\bar{x}_1 - \\bar{x}_2 = 0$ thì thống kê $Z$ bằng:",
+            options: ["$0$", "$1$", "Chưa xác định", "$\\sigma_1 + \\sigma_2$"],
+            answer: 0,
+            explanation: "Tử số bằng $0$ nên $Z = 0$ (với $H_0: \\mu_1 = \\mu_2$)."
+          },
+          {
+            id: 25, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Phát biểu nào đúng về **mức ý nghĩa $\\alpha$**?",
+            options: ["Là ngưỡng tối đa của xác suất mắc sai lầm loại I", "Là xác suất $H_0$ đúng", "Là độ dài khoảng tin cậy", "Luôn bằng $0,01$"],
+            answer: 0,
+            explanation: "$\\alpha$ khống chế xác suất bác bỏ nhầm $H_0$ khi $H_0$ đúng."
+          },
+          {
+            id: 26, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Trong kiểm định so sánh hai tỷ lệ với $n_1 = n_2 = 100$, $f_1 = 0,4$, $f_2 = 0,3$, hiệu $f_1 - f_2$ bằng:",
+            options: ["$0,1$", "$0,7$", "$0,35$", "$-0,1$"],
+            answer: 0,
+            explanation: "$0,4 - 0,3 = 0,1$."
+          },
+          {
+            id: 27, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Trong mô hình hồi quy tuyến tính đơn $Y = \\beta_0 + \\beta_1 X + \\varepsilon$, giả thiết cơ bản về $\\varepsilon$ là:",
+            options: ["$E(\\varepsilon) = 0$ và phương sai không đổi", "$\\varepsilon$ luôn bằng $0$", "$\\varepsilon$ phụ thuộc tuyến tính vào $X$", "$\\operatorname{Var}(\\varepsilon) = \\beta_1$"],
+            answer: 0,
+            explanation: "Sai số ngẫu nhiên có kỳ vọng $0$ và phương sai thuần nhất $\\sigma^2$."
+          },
+          {
+            id: 28, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Nếu mẫu hồi quy có $n = 12$, bậc tự do để tìm giá trị tới hạn $t_{\\alpha/2, n-2}$ cho $\\beta_1$ là:",
+            options: ["$10$", "$11$", "$12$", "$9$"],
+            answer: 0,
+            explanation: "$n - 2 = 12 - 2 = 10$."
+          },
+          {
+            id: 29, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Khoảng tin cậy cho hệ số góc $\\beta_1$ trong hồi quy đơn dùng phân phối:",
+            options: ["Student $t_{n-2}$", "Chuẩn tắc $Z$", "Chi-bình phương $\\chi^2_{n-2}$", "Nhị thức"],
+            answer: 0,
+            explanation: "$\\frac{\\hat{\\beta}_1 - \\beta_1}{SE(\\hat{\\beta}_1)} \\sim t_{n-2}$."
+          },
+          {
+            id: 30, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Nếu hệ số tương quan mẫu $r = 0,92$, khi $X$ tăng thì $Y$ có xu hướng:",
+            options: ["Tăng mạnh", "Giảm mạnh", "Không đổi", "Dao động ngẫu nhiên quanh $0$"],
+            answer: 0,
+            explanation: "$r$ dương và gần $1$ biểu thị tương quan tuyến tính đồng biến mạnh."
+          },
+          {
+            id: 31, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Tổng các phần dư $e_i = y_i - \\hat{y}_i$ của mô hình hồi quy tuyến tính OLS luôn:",
+            options: ["Bằng $0$", "Bằng $n$", "Luôn dương", "Bằng $\\bar{y}$"],
+            answer: 0,
+            explanation: "Phương trình chuẩn đầu tiên của OLS cho $\\sum e_i = 0$."
+          },
+          {
+            id: 32, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Khoảng tin cậy cho $\\sigma^2$ của mô hình hồi quy đơn là:",
+            options: ["Không đối xứng quanh $\\hat{\\sigma}^2$", "Luôn đối xứng quanh $\\hat{\\sigma}^2$", "Dùng phân phối $t_{n-1}$", "Không phụ thuộc $SSE$"],
+            answer: 0,
+            explanation: "Phân phối $\\chi^2_{n-2}$ lệch phải nên khoảng tin cậy cho $\\sigma^2$ không đối xứng."
+          },
+          {
+            id: 33, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Cho đường hồi quy $\\hat{y} = 5 + 2,5x$. Nếu $x$ tăng thêm $4$ đơn vị, $\\hat{y}$ tăng thêm:",
+            options: ["$10$", "$15$", "$5$", "$2,5$"],
+            answer: 0,
+            explanation: "$\\Delta \\hat{y} = \\hat{\\beta}_1 \\Delta x = 2,5 \\cdot 4 = 10$."
+          },
+          {
+            id: 34, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Mẫu hồi quy có $n = 22$ và $SSE = 80$. Ước lượng $\\hat{\\sigma}^2$ bằng:",
+            options: ["$4$", "$3,636$", "$3,810$", "$8$"],
+            answer: 0,
+            explanation: "$\\hat{\\sigma}^2 = \\frac{SSE}{n - 2} = \\frac{80}{20} = 4$."
+          },
+          {
+            id: 35, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Hệ số chặn $\\hat{\\beta}_0$ của đường hồi quy OLS được tính theo công thức:",
+            options: ["$\\bar{y} - \\hat{\\beta}_1 \\bar{x}$", "$\\bar{x} - \\hat{\\beta}_1 \\bar{y}$", "$\\frac{\\bar{y}}{\\bar{x}}$", "$r \\cdot \\bar{y}$"],
+            answer: 0,
+            explanation: "Đường hồi quy đi qua $(\\bar{x}, \\bar{y})$ nên $\\hat{\\beta}_0 = \\bar{y} - \\hat{\\beta}_1 \\bar{x}$."
+          },
+          {
+            id: 36, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Trong khoảng dự báo cho $Y_0$ tại $x_0$, khi $x_0$ càng xa $\\bar{x}$ thì độ rộng khoảng dự báo:",
+            options: ["Càng lớn", "Càng nhỏ", "Không đổi", "Bằng $0$"],
+            answer: 0,
+            explanation: "Thành phần $\\frac{1}{n} + \\frac{(x_0 - \\bar{x})^2}{S_{xx}}$ tăng khi $|x_0 - \\bar{x}|$ tăng."
+          },
+          {
+            id: 37, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Nếu $S_{xy} = 0$ trong hồi quy tuyến tính đơn thì hệ số góc $\\hat{\\beta}_1$ bằng:",
+            options: ["$0$", "$1$", "$-1$", "Không xác định"],
+            answer: 0,
+            explanation: "$\\hat{\\beta}_1 = \\frac{S_{xy}}{S_{xx}} = 0$."
+          },
+          {
+            id: 38, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Trong hai khoảng cùng mức tin cậy tại $x_0 = \\bar{x}$, khoảng tin cậy cho $E(Y \\mid x_0)$ so với khoảng dự báo cho $Y_0$:",
+            options: ["Hẹp hơn", "Rộng hơn", "Bằng nhau", "Không tồn tại"],
+            answer: 0,
+            explanation: "Giá trị trung bình ít biến động hơn giá trị cá thể nên khoảng tin cậy luôn hẹp hơn."
+          },
+          {
+            id: 39, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Cho mô hình $\\hat{y} = 20 - 1,2x$. Tại $x = 5$, giá trị dự báo $\\hat{y}$ bằng:",
+            options: ["$14$", "$26$", "$6$", "$18,8$"],
+            answer: 0,
+            explanation: "$\\hat{y} = 20 - 1,2(5) = 14$."
+          },
+          {
+            id: 40, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Nếu $r^2 = 0,64$ và $\\hat{\\beta}_1 < 0$, hệ số tương quan $r$ bằng:",
+            options: ["$-0,8$", "$0,8$", "$-0,64$", "$0,36$"],
+            answer: 0,
+            explanation: "$|r| = \\sqrt{0,64} = 0,8$, và dấu của $r$ trùng dấu với $\\hat{\\beta}_1$ nên $r = -0,8$."
+          }
+        ]
+      },
+            de34: {
+        title: "Đề 34 — Thống kê & Xác suất (40 TN · 60 phút)",
+        duration: 60,
+        questions: [
+          {
+            id: 1, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Cho $P(A) = 0,6$, $P(B) = 0,5$ và $P(A \\cap B) = 0,3$. Khi đó $A$ và $B$:",
+            options: ["Độc lập", "Xung khắc", "Đối nhau", "Có $P(A \\cup B) = 1,1$"],
+            answer: 0,
+            explanation: "$P(A)P(B) = 0,6 \\cdot 0,5 = 0,3 = P(A \\cap B)$, nên hai biến cố độc lập."
+          },
+          {
+            id: 2, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Nếu $X \\sim B(20, 0.2)$, kỳ vọng $E(X)$ bằng:",
+            options: ["$4$", "$3,2$", "$16$", "$0,2$"],
+            answer: 0,
+            explanation: "$E(X) = np = 20 \\cdot 0,2 = 4$."
+          },
+          {
+            id: 3, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Với biến ngẫu nhiên liên tục $X$, xác suất $P(a < X < b)$ so với $P(a \\le X \\le b)$:",
+            options: ["Bằng nhau", "Luôn nhỏ hơn", "Luôn lớn hơn", "Bằng $0$"],
+            answer: 0,
+            explanation: "Biến liên tục có $P(X = a) = P(X = b) = 0$ nên hai xác suất này bằng nhau."
+          },
+          {
+            id: 4, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Cho $E(X) = 5$ và $\\operatorname{Var}(X) = 2$. Giá trị của $E(X^2)$ bằng:",
+            options: ["$27$", "$25$", "$23$", "$7$"],
+            answer: 0,
+            explanation: "$E(X^2) = \\operatorname{Var}(X) + [E(X)]^2 = 2 + 25 = 27$."
+          },
+          {
+            id: 5, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Trong quy trình nghiên cứu thống kê, bước **thu thập dữ liệu** nhằm mục đích:",
+            options: ["Đo lường đại diện cho quần thể theo đúng mục tiêu", "Thay đổi giả thuyết sau khi tính $p\\text{-value}$", "Loại bỏ mọi phân phối chuẩn", "Bỏ qua sai số chọn mẫu"],
+            answer: 0,
+            explanation: "Chất lượng mẫu quyết định độ tin cậy của ước lượng và kiểm định."
+          },
+          {
+            id: 6, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Phương sai mẫu hiệu chỉnh $s^2 = \\frac{1}{n-1}\\sum (x_i - \\bar{x})^2$ chia cho $n - 1$ để:",
+            options: ["Là ước lượng không chệch của $\\sigma^2$", "Làm $s^2$ luôn nhỏ hơn $\\bar{x}$", "Bỏ qua giá trị ngoại lệ", "Chuyển về phân phối nhị thức"],
+            answer: 0,
+            explanation: "Mất $1$ bậc tự do do dùng $\\bar{x}$ nên chia $n - 1$ cho $E(s^2) = \\sigma^2$."
+          },
+          {
+            id: 7, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Đại lượng nào là **số đo giá trị trung tâm** ít nhạy cảm với giá trị ngoại lệ hơn trung bình mẫu?",
+            options: ["Trung vị", "Phương sai mẫu", "Độ lệch chuẩn", "Khoảng biến thiên"],
+            answer: 0,
+            explanation: "Trung vị dựa vào thứ tự nên ít bị kéo lệch bởi giá trị cực đoan."
+          },
+          {
+            id: 8, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Trong phân phối chuẩn $N(\\mu, \\sigma^2)$, đường cong mật độ có tính chất:",
+            options: ["Đối xứng qua trục $x = \\mu$", "Lệch phải với mọi $\\sigma$", "Nhận giá trị âm ở đuôi", "Phụ thuộc vào $n$"],
+            answer: 0,
+            explanation: "Phân phối chuẩn cân đối quanh trung bình $\\mu$."
+          },
+          {
+            id: 9, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Khi $n = 25$ lấy từ quần thể chuẩn có $\\sigma^2$ chưa biết, bậc tự do của thống kê $t$ là:",
+            options: ["$24$", "$25$", "$23$", "$26$"],
+            answer: 0,
+            explanation: "$df = n - 1 = 25 - 1 = 24$."
+          },
+          {
+            id: 10, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Khoảng tin cậy $95\\%$ cho $\\mu$ là $[46,2; 53,8]$. Độ rộng của khoảng bằng:",
+            options: ["$7,6$", "$3,8$", "$50,0$", "$100,0$"],
+            answer: 0,
+            explanation: "Độ rộng bằng cận trên trừ cận dưới: $53,8 - 46,2 = 7,6$."
+          },
+          {
+            id: 11, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Nếu tăng cỡ mẫu $n$ từ $64$ lên $256$ (cùng $\\sigma$ và mức tin cậy), độ rộng khoảng tin cậy cho $\\mu$:",
+            options: ["Giảm một nửa", "Tăng gấp đôi", "Giảm $4$ lần", "Không đổi"],
+            answer: 0,
+            explanation: "$\\sqrt{256/64} = 2$, nên độ rộng giảm $2$ lần."
+          },
+          {
+            id: 12, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Khi tính cỡ mẫu ước lượng tỷ lệ $p$ với $p^* = 0,5$, giá trị $p^*(1 - p^*)$ bằng:",
+            options: ["$0,25$", "$0,50$", "$1,00$", "$0,75$"],
+            answer: 0,
+            explanation: "$0,5 \\cdot (1 - 0,5) = 0,25$."
+          },
+          {
+            id: 13, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Trong khoảng ước lượng tỷ lệ $p$, nếu $n = 500$ và có $120$ cá thể đạt, tỷ lệ mẫu $f$ bằng:",
+            options: ["$0,24$", "$0,12$", "$0,48$", "$0,024$"],
+            answer: 0,
+            explanation: "$f = 120 / 500 = 0,24$."
+          },
+          {
+            id: 14, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Khi $\\sigma^2$ đã biết, $\\sigma = 8$, $n = 64$, $z_{\\alpha/2} = 1,96$, bán kính sai số ước lượng $\\mu$ bằng:",
+            options: ["$1,96$", "$0,98$", "$3,92$", "$7,84$"],
+            answer: 0,
+            explanation: "$\\varepsilon = 1,96 \\cdot \\frac{8}{\\sqrt{64}} = 1,96$."
+          },
+          {
+            id: 15, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Nếu khoảng tin cậy $95\\%$ cho $\\mu$ là $[11,5; 14,5]$, giá trị $\\mu = 15,0$ có phù hợp ở mức $\\alpha = 0,05$ không?",
+            options: ["Không, nằm ngoài khoảng tin cậy", "Có, vì $15,0$ gần $14,5$", "Chưa thể kết luận", "Chỉ đúng khi $n < 30$"],
+            answer: 0,
+            explanation: "$15,0 \\notin [11,5; 14,5]$ nên bác bỏ $H_0: \\mu = 15,0$ ở mức $\\alpha = 0,05$."
+          },
+          {
+            id: 16, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Trong kiểm định 1 mẫu cho trung bình, nếu $H_1: \\mu > \\mu_0$, ta đang dùng:",
+            options: ["Kiểm định phía phải", "Kiểm định phía trái", "Kiểm định hai phía", "Ước lượng điểm"],
+            answer: 0,
+            explanation: "Dấu $>$ ở $H_1$ đặt miền bác bỏ ở đuôi phải."
+          },
+          {
+            id: 17, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Nếu tăng cỡ mẫu $n$ (giữ nguyên $\\alpha$), xác suất sai lầm loại II $\\beta$ thường:",
+            options: ["Giảm xuống", "Tăng lên", "Bằng $1$", "Không đổi"],
+            answer: 0,
+            explanation: "Mẫu lớn hơn tăng lực kiểm định nên giảm $\\beta$."
+          },
+          {
+            id: 18, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Trong kiểm định phía trái mức $\\alpha = 0,05$ với thống kê chuẩn tắc $Z$, miền bác bỏ là:",
+            options: ["$Z < -1,645$", "$Z > 1,645$", "$|Z| > 1,96$", "$Z > -1,645$"],
+            answer: 0,
+            explanation: "Đuôi trái diện tích $0,05$ ứng với $-z_{0,05} = -1,645$."
+          },
+          {
+            id: 19, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Kiểm định $H_0: p = 0,4$ với $n = 100$, $f = 0,48$. Tử số của thống kê $Z$ bằng:",
+            options: ["$0,08$", "$0,48$", "$0,40$", "$0,88$"],
+            answer: 0,
+            explanation: "$f - p_0 = 0,48 - 0,40 = 0,08$."
+          },
+          {
+            id: 20, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Kiểm định $H_0: \\mu = 80$ với $n = 36, \\sigma = 6, \\bar{x} = 83$. Giá trị $Z$ bằng:",
+            options: ["$3$", "$1,5$", "$0,5$", "$6$"],
+            answer: 0,
+            explanation: "$Z = \\frac{83 - 80}{6/6} = 3$."
+          },
+          {
+            id: 21, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Khi so sánh hai trung bình của hai mẫu chuẩn độc lập có $n_1 = 12, n_2 = 14$ và $\\sigma_X = \\sigma_Y = \\sigma$ chưa biết, bậc tự do của $s_p^2$ là:",
+            options: ["$24$", "$25$", "$26$", "$11$"],
+            answer: 0,
+            explanation: "$n_1 + n_2 - 2 = 12 + 14 - 2 = 24$."
+          },
+          {
+            id: 22, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Hai mẫu có $n_1 = 100, f_1 = 0,2$ và $n_2 = 300, f_2 = 0,4$. Tỷ lệ gộp $\\hat{p}$ bằng:",
+            options: ["$0,35$", "$0,30$", "$0,25$", "$0,60$"],
+            answer: 0,
+            explanation: "$\\hat{p} = (100 \\cdot 0,2 + 300 \\cdot 0,4)/400 = (20 + 120)/400 = 0,35$."
+          },
+          {
+            id: 23, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Nếu $p\\text{-value} = 0,049$ và $\\alpha = 0,05$, kết luận là:",
+            options: ["Bác bỏ $H_0$", "Chưa đủ cơ sở bác bỏ $H_0$", "Không có kết luận", "Bác bỏ $H_1$"],
+            answer: 0,
+            explanation: "$0,049 < 0,05$ nên bác bỏ $H_0$."
+          },
+          {
+            id: 24, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Trong kiểm định so sánh hai trung bình có $\\sigma_1 = 5, \\sigma_2 = 5, n_1 = n_2 = 25$, phương sai của $\\bar{X}_1 - \\bar{X}_2$ là:",
+            options: ["$2$", "$1$", "$4$", "$0,5$"],
+            answer: 0,
+            explanation: "$\\frac{25}{25} + \\frac{25}{25} = 1 + 1 = 2$."
+          },
+          {
+            id: 25, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Nếu $p\\text{-value} = 0,05$ đúng bằng $\\alpha = 0,05$, quy tắc chuẩn thường kết luận:",
+            options: ["Bác bỏ $H_0$", "Chấp nhận $H_0$ tuyệt đối", "Phải tăng $n$", "Không thể so sánh"],
+            answer: 0,
+            explanation: "Theo quy tắc chuẩn $p\\text{-value} \\le \\alpha$, ta bác bỏ $H_0$."
+          },
+          {
+            id: 26, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Trong kiểm định hai tỷ lệ với $H_0: p_1 = p_2$, nếu $f_1 = 0,55$ và $f_2 = 0,45$, hiệu $f_1 - f_2$ bằng:",
+            options: ["$0,10$", "$0,00$", "$0,50$", "$-0,10$"],
+            answer: 0,
+            explanation: "$0,55 - 0,45 = 0,10$."
+          },
+          {
+            id: 27, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Trong mô hình hồi quy tuyến tính đơn $Y = \\beta_0 + \\beta_1 X + \\varepsilon$, hệ số $\\beta_0$ là:",
+            options: ["Giá trị trung bình của $Y$ khi $X = 0$ (nếu miền $X$ có $0$)", "Độ dốc đường hồi quy", "Phương sai của $X$", "Hệ số xác định"],
+            answer: 0,
+            explanation: "$\\beta_0$ là tung độ gốc của đường hồi quy trung bình."
+          },
+          {
+            id: 28, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Nếu mẫu hồi quy có $n = 15$, bậc tự do của ước lượng $\\hat{\\sigma}^2 = \\frac{SSE}{n-2}$ là:",
+            options: ["$13$", "$14$", "$15$", "$12$"],
+            answer: 0,
+            explanation: "$n - 2 = 15 - 2 = 13$."
+          },
+          {
+            id: 29, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Khoảng tin cậy cho hệ số chặn $\\beta_0$ trong hồi quy đơn dùng phân phối:",
+            options: ["Student $t_{n-2}$", "Chuẩn tắc $Z$", "Chi-bình phương $\\chi^2_{n-1}$", "Bernoulli"],
+            answer: 0,
+            explanation: "Sai số chuẩn của $\\hat{\\beta}_0$ dùng phân phối $t$ với $n - 2$ bậc tự do."
+          },
+          {
+            id: 30, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Hệ số tương quan mẫu $r$ luôn nằm trong đoạn:",
+            options: ["$[-1; 1]$", "$[0; 1]$", "$(-\\infty; +\\infty)$", "$[-2; 2]$"],
+            answer: 0,
+            explanation: "Theo bất đẳng thức Cauchy–Schwarz, $-1 \\le r \\le 1$."
+          },
+          {
+            id: 31, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Nếu mọi điểm $(x_i, y_i)$ nằm chính xác trên một đường thẳng có độ dốc dương, thì $r$ bằng:",
+            options: ["$1$", "$0$", "$-1$", "$0,5$"],
+            answer: 0,
+            explanation: "Tương quan tuyến tính đồng biến tuyệt đối cho $r = 1$."
+          },
+          {
+            id: 32, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Trong khoảng tin cậy cho $\\sigma^2$ của mô hình hồi quy đơn, hai giá trị tới hạn $\\chi^2_{1-\\alpha/2, n-2}$ và $\\chi^2_{\\alpha/2, n-2}$ thỏa mãn:",
+            options: ["$\\chi^2_{1-\\alpha/2, n-2} < \\chi^2_{\\alpha/2, n-2}$", "$\\chi^2_{1-\\alpha/2, n-2} > \\chi^2_{\\alpha/2, n-2}$", "Bằng nhau", "Luôn âm"],
+            answer: 0,
+            explanation: "Phân vị đuôi trái nhỏ hơn phân vị đuôi phải."
+          },
+          {
+            id: 33, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Cho $\\hat{y} = 8 + 3x$. Nếu $x$ giảm $2$ đơn vị, $\\hat{y}$ thay đổi:",
+            options: ["Giảm $6$", "Tăng $6$", "Giảm $2$", "Không đổi"],
+            answer: 0,
+            explanation: "$\\Delta \\hat{y} = 3(-2) = -6$."
+          },
+          {
+            id: 34, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Mẫu hồi quy có $n = 12$ và $SSE = 50$. Ước lượng $\\hat{\\sigma}^2$ bằng:",
+            options: ["$5$", "$4,167$", "$4,545$", "$10$"],
+            answer: 0,
+            explanation: "$\\hat{\\sigma}^2 = \\frac{50}{12 - 2} = 5$."
+          },
+          {
+            id: 35, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Cho $\\bar{x} = 10$, $\\bar{y} = 28$ và $\\hat{\\beta}_1 = 1,5$. Hệ số chặn $\\hat{\\beta}_0$ bằng:",
+            options: ["$13$", "$43$", "$18$", "$1,5$"],
+            answer: 0,
+            explanation: "$\\hat{\\beta}_0 = 28 - 1,5 \\cdot 10 = 13$."
+          },
+          {
+            id: 36, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Trong khoảng tin cậy cho $E(Y \\mid x_0)$, nếu $S_{xx}$ tăng lên (cùng $n, \\hat{\\sigma}^2, x_0$), khoảng tin cậy sẽ:",
+            options: ["Hẹp hơn", "Rộng hơn", "Không đổi", "Bằng $0$"],
+            answer: 0,
+            explanation: "$S_{xx}$ nằm ở mẫu số của phương sai ước lượng nên tăng $S_{xx}$ làm khoảng hẹp lại."
+          },
+          {
+            id: 37, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Nếu $S_{xy} = 120$ và $S_{xx} = 40$, hệ số góc $\\hat{\\beta}_1$ bằng:",
+            options: ["$3$", "$1/3$", "$80$", "$4800$"],
+            answer: 0,
+            explanation: "$\\hat{\\beta}_1 = 120 / 40 = 3$."
+          },
+          {
+            id: 38, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Mục đích chính của **khoảng dự báo** cho $Y_0$ tại $x_0$ là:",
+            options: ["Chặn một quan sát mới đơn lẻ tại $x_0$", "Ước lượng tham số $\\beta_1$", "Kiểm định tính chuẩn của $X$", "Tính tổng bình phương phần dư"],
+            answer: 0,
+            explanation: "Khoảng dự báo áp dụng cho giá trị cá thể $Y_0$, không phải trung bình $E(Y \\mid x_0)$."
+          },
+          {
+            id: 39, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Cho mô hình $\\hat{y} = 4,5 + 2,2x$. Tại $x = 5$, giá trị $\\hat{y}$ bằng:",
+            options: ["$15,5$", "$11,0$", "$6,7$", "$16,5$"],
+            answer: 0,
+            explanation: "$\\hat{y} = 4,5 + 2,2(5) = 15,5$."
+          },
+          {
+            id: 40, section: "PHẦN I: TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN", type: "mcq", points: 0.25,
+            question: "Nếu $r = 0,6$, tỷ lệ biến thiên của $Y$ được giải thích bởi mô hình hồi quy tuyến tính đơn là:",
+            options: ["$36\\%$", "$60\\%$", "$6\\%$", "$40\\%$"],
+            answer: 0,
+            explanation: "$R^2 = r^2 = 0,6^2 = 0,36 = 36\\%$."
+          }
+        ]
       }
+
+
+
 
 
 
